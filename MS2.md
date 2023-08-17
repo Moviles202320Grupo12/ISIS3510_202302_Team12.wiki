@@ -38,6 +38,83 @@ If the interviewee answer yes:
 # 3. B. Audio and transcript of the interview
 ## DIEGO GONZALEZ
 [INTERVIEW AUDIO](https://youtu.be/GH5mARDy-WE)  
+ME: So here we are again. My name is Diego González and we're going to do the interview about the carpooling app or the WHEELS between cities. So I'm identify with the code 202110240. Then we are going to do an interview. So do you want to interview in Spanish or in English?  
+
+INTERVIEWEE: Español.  
+
+ME: Listo. Está usted de acuerdo con que se grabe la entrevista?  
+
+INTERVIEWEE: Sí, completamente de acuerdo.  
+
+ME: Vale, entonces, primero unas preguntas de identificación. Cómo te llamas? Y cuántos años tienes?  
+
+INTERVIEWEE: Hola, soy Felipe Rueda. Tengo 21 años.  
+
+ME: A qué te dedicas?  
+
+INTERVIEWEE: Soy estudiante de la Universidad de Los Andes con la carrera de Ingeniería de Sistemas.  
+
+ME: Cuántos viajes has hecho en el último año al interior del país?  
+
+INTERVIEWEE: Alrededor de unos siete viajes.  
+
+ME: Cuando viajas al interior del país, viajas por tierra o en avión?  
+
+INTERVIEWEE: Normalmente por tierra, ya que normalmente esos viajes yo me los pago y pues son un poco más económicos.  
+
+ME: Cuando viajas por tierra usas carro propio o bus Y por qué?  
+
+INTERVIEWEE: El carro propio no? Porque no tengo. Sería hablar con mi familia para que me lo prestaran. Y cuando son viajes tan largos pues no me lo prestan. Normalmente uso transporte público, bus, lo que surja. Sí.  
+
+ME: Vale. Cuando utilizas transporte público te sientes seguro usándolo?  
+
+INTERVIEWEE: Normalmente sí. Sin embargo, siempre hay ciertos momentos o horas de la noche, ciertos lugares en los que me gustaría evitarlos.  
+
+ME: Qué ventajas tiene para ti viajar en bus?  
+
+INTERVIEWEE: Es económico y si es con cierta empresa de transporte que ya tiene una buena trayectoria, me da cierta saber eso, me da cierta seguridad.  
+
+ME: Y qué problemas tiene para ti viajar en bus?  
+
+INTERVIEWEE: A veces los trayectos son largos cuando justamente cuando los trayectos son demasiado largos no hacen ninguna parada. Y es un poco incómodo estar siete, ocho o diez horas seguidas sentado. No puedes escoger tus rutas y a veces los asientos no son tan cómodos como no le gustaría.  
+
+ME: Vale, en ese orden de ideas, estarías dispuesto a viajar en el carro de un extraño por una tarifa más económica que la del bus?  
+
+INTERVIEWEE: Sí, es algo bien planeado. Sí. Estaría dispuesto.  
+
+ME: Qué ventajas podría tener?  
+
+INTERVIEWEE: En primer lugar, podría saber. Exacto. Podría decir exactamente a donde quiero llegar. Normalmente los buses cogen una vía bastante genérica cogiendo las principales ciudades para ciertos viajes demasiado específicos. Me sería bastante útil o acortar la hora. También puedo tener sería yo un asiento mucho más cómodo, si es que va a ser solamente el conductor y yo y el equipaje y pues siento que sería un viaje encima. Habrían también más paradas y en general siento que sería un poco más cómodo.  
+
+ME: Y qué ventajas podría tener viajar con un extraño?  
+
+INTERVIEWEE: No sabría cuáles son las rutas que con ese extraño. Sería chévere que antes de viajar, conocer las rutas que esa persona escogiera. A ver si estamos de acuerdo también, pues siempre está el tema de la seguridad, así que estaría chévere de antes. Antes de tener ese viaje con ese extraño, sería chévere conocer sus datos, más o menos, saber que ha hecho cosas parecidas para sentirme un poco más seguro y creo que en general serían las únicas dos desventajas que encuentro.  
+
+ME: Hay algún elemento adicional que consideras que debería tener un viaje por tierra para poder hacerlo más cómodo.  
+
+INTERVIEWEE: Que antes de planear el viaje? Ya se sepa la ruta, ya se sepan las paradas y en dado caso que fuera con un conductor particular, que ya se supieran los datos de ese conductor antes del viaje.  
+
+ME: Vale? Considera que una app de celular que reúna todas estas funcionalidades y otras más y que brinde ese tipo de servicios de carpooling entre ciudades sería útil para usted?  
+
+INTERVIEWEE: Completamente útil. La usaría todo el tiempo.  
+
+ME: Qué elementos consideras importantes para esta aplicación?  
+
+INTERVIEWEE: Y como ya había mencionado anteriormente, me gustaría saber los datos del conductor antes de comenzar el viaje. Me gustaría conocer su ruta y sus paradas. En lo personal, para mí sería lo fundamental.  
+
+ME: Vale, qué elementos podrían ser negativos en la construcción de esta aplicación?  
+
+INTERVIEWEE: Horas tarde, falta de espacio o falta organización por parte del particular que va a conducir el vehículo?  
+
+ME: Conoces alguna aplicación parecida o alguna funcionalidad similar para celular actualmente?  
+
+INTERVIEWEE: De hecho, sé que en Europa existe una aplicación muy conocida llamada BlaBlaCar, que allá sí es muy útil y funciona perfectamente. Me encantaría que esa aplicación existiera. Acá en Colombia no se ha implementado y creo que es el momento.  
+
+ME: Si yo tuviera ya un link de descarga para la aplicación, la descargaría?  
+
+INTERVIEWEE: De una, si  
+
+ME: Vale. Muchas gracias.  
 
 
 
