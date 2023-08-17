@@ -36,4 +36,9 @@ If the interviewee answer yes:
 
 # 3. A. The 5min highlights of the interview
 # 3. B. Audio and transcript of the interview
+## DIEGO GONZALEZ
+[INTERVIEW AUDIO](https://youtu.be/GH5mARDy-WE)  
+
+
+
 
