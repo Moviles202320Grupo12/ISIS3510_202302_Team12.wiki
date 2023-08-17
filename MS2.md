@@ -74,6 +74,31 @@ Ok, when was the latest time you eaten something in any restaurant or food local
 
 12. ¿Do you think that is a good option for the new establishments?  General question for know the opinion of the person about how util would be this solution for the new establishments or the establishments in general.
 
+## Juan Pablo Hidalgo
+
+1.	Objective: 
+This interview was created with the purpose of gathering information to ensure that the app idea of an interactive map for navigating our campus and adjourning areas with ease for current students, faculty, support staff and visitors. 
+2.	Potential users
+As stated in the objective, our targeted users are the wider Uniandes community and potential visitors to the different classes, making it easier to be on time for the various activities Uniandes offers.
+3.	Questions: 
+a.	Can you describe your typical experience navigating the campus and finding places to eat or study?
+Understanding users' typical navigation experiences provides valuable insight into their existing strategies and pain points. This question uncovers the user's thought process, highlighting any challenges they encounter while searching for locations, thus enabling us to identify areas where our app can streamline their navigation and improve their overall campus experience.
+b.	What are some difficulties you faced when trying to locate a specific building or area?
+This question delves into specific instances of user struggle, pinpointing real-world challenges they face on campus. By gathering concrete examples, we gain a deeper understanding of the obstacles they encounter, allowing us to address these issues directly in our app's design and functionality.
+c.	Have you ever had trouble finding a suitable place to study or relax? Could you tell me more about that?
+Identifying moments when users struggle to find suitable study or relaxation spots sheds light on their comfort and productivity needs. Their experiences help us comprehend the nuances of their preferences, which in turn allows us to design features that guide them toward optimal locations for their activities.
+d.	How do you currently go about finding a good place to have lunch or coffee?
+Exploring users' current decision-making process when it comes to meals and refreshments reveals their information sources and criteria for selection. This information is pivotal for designing an app that not only provides relevant dining options but also integrates seamlessly with their established habits and preferences.
+e.	What features or information do you think would make navigating the campus easier for newcomers?
+Asking for users' input on desired features empowers them to contribute to the app's development. Their suggestions and ideas offer a firsthand perspective on what would truly enhance their campus navigation experience. By incorporating their feedback, we ensure that the app addresses the specific needs and expectations of newcomers effectively.
+4.	Structure
+a.	Introduction
+b.	General questions about the interviewee 
+c.	Prepared questions
+d.	Encourage context for the responses.
+
+
+
 
 # 3. A. The 5min highlights of the interview
 # 3. B. Audio and transcript of the interview
