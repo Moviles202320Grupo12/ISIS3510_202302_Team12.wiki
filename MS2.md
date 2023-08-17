@@ -1,6 +1,6 @@
 Welcome to the MovilesGrupo12 MS2 wiki!
 
-Here you will find the answers to each of the taks due for this week
+Here you will find the answers to each of the tasks due this week
 
 # 1. The list of 4 problems selected
 
@@ -34,6 +34,6 @@ If the interviewee answer yes:
 14. Do you know something similar? The question was intentionally presented to gather comprehensive insights into a particular subject relevant to a potential target audience for a mobile application. This inquiry aimed to uncover information from the interviewee regarding any similar solutions they might be aware of. It's important to note that this question aligns with the predefined question categories and falls under the "open-ended" question type, categorized as part of the "general curiosity" segment. The primary intention behind formulating this question was to explore a specific area of interest and to encourage the interviewee to share their knowledge about any analogous solutions. By utilizing this approach, the interview aimed to uncover potential alternatives or similar concepts that the interviewee might be familiar with, but which the interviewer might not have considered. The information sought through this question aimed to gain insights into existing solutions that could be relevant to the application's domain and to potentially identify gaps or unique aspects that the proposed mobile application could incorporate to distinguish itself. This insight is crucial for the enhancement and innovation of the application idea, ensuring that it provides a distinctive value proposition to its intended users.
 15. If I had a download link already, would you download it? The question was strategically introduced to attain further insights into a particular subject that could be relevant to a potential target audience for a mobile application. This inquiry aimed to extract information from the interviewee about their willingness to download an application with a specific context. It's notable that this question falls within the predefined question categories and is categorized as a "leading" question, specifically aligned with the "confrontational curiosity" segment. The primary intent behind posing this question was to probe a specific area of interest and to challenge the interviewee with a direct call to action. By employing this approach, the interview sought to assess the credibility and authenticity of the interviewee's responses provided earlier in the interview. The information sought through this question aimed to validate the interviewee's responses by gauging their readiness to take action based on the given scenario. This approach aimed to ensure the reliability of the insights gained from the interview and to ascertain the genuine interest and alignment of the interviewee with the application concept discussed earlier.
 
-# 3.A. The 5min highlights of the interview
-# 3.B. Audio and transcript of the interview
+# 3. A. The 5min highlights of the interview
+# 3. B. Audio and transcript of the interview
 
