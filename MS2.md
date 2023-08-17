@@ -114,7 +114,7 @@ Asking for users' input on desired features empowers them to contribute to the a
 - General questions about the interviewee
 - Prepared questions
 - Encourage context for the responses.
-
+- Thank the interviewee
 
 
 # 3. A. The 5min highlights of the interview
