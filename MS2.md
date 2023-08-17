@@ -36,7 +36,7 @@ If the interviewee answer yes:
 
 ## JAIME ESTEBAN ALFONSO RUIZ
 
-UNIVERSITY GASTONOMIC OFFER  
+UNIVERSITY GASTRONOMIC OFFER  
 
 First, before starting with the questions, the interviewer did the 2 tasks mentioned in class:
 * Ask for the language preferences of the person to be interviewed.
