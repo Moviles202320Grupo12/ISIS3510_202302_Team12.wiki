@@ -6,7 +6,7 @@ Here you will find the answers to each of the tasks due this week
 
 # 2. Interviews structure and argumentation
 ## DIEGO ALEJANDRO GONZALEZ VARGAS
-PREGUNTAS PARA CARPOOLING
+CARPOOLING
 First, before starting with the questions, the interviewer did the 2 tasks mentioned in class:
 * Ask for the language preferences of the person to be interviewed.
 * Ask for permission to record the interview: By doing this, I ensure that I have the informed consent of the person to be interviewed to start with the interview.  
