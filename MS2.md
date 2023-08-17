@@ -201,6 +201,55 @@ ME: Vale. Muchas gracias.
 
 ## JAIME ALFONSO
 [INTERVIEW AUDIO](https://youtu.be/e323DHPaumU)  
+ME: Do you want an interview in English or in Spanish?
+INTERVIEWEE: I'd rather to have it in English.
+ME: And, are you okay if I record this interaction?
+INTERVIEWEE: Yeah, I'm okay with That. 
+ME: Okay.Hi Miguel.Tell me, how are you?
+INTERVIEWEE: Hello.I'm as you have introduced me before.My name is Miguel Ruiz and I am really good.Thank you for asking.
+ME: Tell me, how old are you?
+INTERVIEWEE: I'm 21 years old.
+ME: And what is your occupation?
+INTERVIEWEE: I'm actually a systems engineering student.
+ME: Okay.Tell me, what is your economy situation? like, It's good or normal or bad?
+INTERVIEWEE: Well, at the moment it's currently really tough.
+ME: So when was the last time you eaten somethingin any restaurant or food local around university?
+INTERVIEWEE: The last time? Yesterday.
+ME: Yesterday, okay.And was there any problem with that experience?
+INTERVIEWEE: No problem at all. 
+ME: Okay.All fine. And do you have friends that like eat near to the university? 
+INTERVIEWEE: Yes.
+ME: And these friends are eating in different locals?
+INTERVIEWEE: Yeah, they don't normally go to one specific place.
+ME: Okay, you go to one specific place.How many times do you eat around the university,In a month?
+INTERVIEWEE: In a month?I don't know. Normally a day, two times. So it'll be around 50 and 60 times.
+ME: In your opinion, when is thebest day to search for food?And the Hour?
+INTERVIEWEE: Yes. In our university?Searching for the best day? Yes, like a weekday, if it's a Mondayor a Friday or what you mean? 
+ME: Yes
+INTERVIEWEE: I think the best day, I think is Tuesday.Until the hour.The time. What time?The middle of the day or between themiddle of the day and the early afternoon Before 06:00 p.m.
+ME: Okay.When you are searching for food, what is the maximum distance between university and establishment to you consider go there?
+INTERVIEWEE: Well, distance, I don't know exactlyhow much I could say.Less than a kilometer.
+ME: Okay, less than a kilometer, is important foryou the popularity of the restaurant for visit it?
+INTERVIEWEE: No, not at all. No.
+ME:And how important is the atmosphereinside and outside the restaurant?
+INTERVIEWEE: Well, outside is not that important for me,but in the inside it's really important.
+ME:Okay, why?
+INTERVIEWEE: Because well, if I'm eating something, I want to be in aplace where I can enjoy my food not only in the taste,but in the environment I am being in that moment.
+ME:Okay, and how important is the price?
+INTERVIEWEE: Well, it is important.It has to be a good how do I say this?Like a good maintenance between taste, theenvironment, the internal environment and the price.So it has to be congruent. Okay.A mix of things.
+ME:How do you find the new options?Like, you are searching for foodand you search new how?
+INTERVIEWEE: I get new places to eat? Yes.Well, it is mainly because of my friends advices.So I'm not the one who looks for a place.But normally I could maybe advise my friends if I see aplace while I'm walking around or going to some place I needto go and I see a place where I could eat or I could enjoy the food, I could go there.
+ME:Okay.If you have the possibilities of know more aboutthe Gastronomic offer around the university, do you increaseyour visits to the establishments in general?
+INTERVIEWEE: Well, I think so, but as I told you before,I have to acquire that is, congruent price with theinner environment and the taste of the food.As I told you before, if I likeit, I would definitely increase my visits. 
+ME: Okay.And for new places that you don't be?
+INTERVIEWEE: Yeah. As well.I think it would be the same.
+ME: Okay. What do you think about an application to see the Gastronomic offer around the university?
+INTERVIEWEE: I don't know, honestly, I wouldn't care very much, becauseas I told you before, I'm not the one wholooks for the food, so I think or the places,I wouldn't use it that much, but I think thereis a lot of people who would enjoy that idea.Okay, 
+ME: then you wouldn't use this application. 
+INTERVIEWEE: Yeah.Wouldn't use it very much.
+ME: Okay.Do you think that this application isa good option for the new establishment?
+INTERVIEWEE: Yeah, for the new establishment, I think itprovides wider branch or a wider I don'tknow, option for the new customers.New customers could look or could discoverplaces that they didn't even know existed.So I think it's good for the for those places. 
+ME: Okay.Thank you very much.Bye.
 
 
 
