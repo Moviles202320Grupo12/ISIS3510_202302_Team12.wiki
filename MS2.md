@@ -8,8 +8,8 @@ Here you will find the answers to each of the taks due for this week
 ## DIEGO ALEJANDRO GONZALEZ VARGAS
 PREGUNTAS PARA CARPOOLING
 First, before starting with the questions, the interviewer did the 2 tasks mentioned in class:
-	Ask for the language preferences of the person to be interviewed.
-	Ask for permission to record the interview: By doing this, I ensure that I have the informed consent of the person to be interviewed to start with the interview.
+* Ask for the language preferences of the person to be interviewed.
+* Ask for permission to record the interview: By doing this, I ensure that I have the informed consent of the person to be interviewed to start with the interview.  
 Also, before doing the interview, it was important to state the objective of the interview. It means that I tell about the app idea and about the need of having feedback from potential users to identify that it is indeed a potential market for the app.
 1. What is your name? The question was posed to identify the interviewee based on the discovery of publicly available personal information. It is important to note that this question falls within the predefined categories of questions and is classified as a closed-ended question, specifically under the "general curiosity" category. This type of question aims to provide a clearer context about the interviewee's identity, utilizing publicly known details to enrich the conversation and offer a more comprehensive view of their profile.
 2. How old are you? The question was presented to ascertain the identity of the interviewee by leveraging publicly accessible personal information. It's worth noting that this particular question falls under the predetermined question categories and is categorized as a closed-ended question, specifically labeled as falling within the "general curiosity" category. This type of inquiry is designed to provide additional context regarding the interviewee's identity, utilizing publicly available particulars to enhance the discussion and provide a more holistic understanding of their background.
