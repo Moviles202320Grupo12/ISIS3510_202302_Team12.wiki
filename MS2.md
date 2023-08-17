@@ -50,29 +50,29 @@ Hi, Miguel, tell me, how old are you?, age?, ocupation?: First approximation to 
 Economic situation: situation of the person for visit different restaurants, possibilities of enjoying all the gastronomic offer. 
 Ok, when was the latest time you eaten something in any restaurant or food local around the university? Have an idea of the activity of the person relative to gastronomic experiences, maybe how much knows about the new establishment, if have a favorite place, if was a break, a launch, etc. This is like an introduction question to the topic that we are going to deal with.
 
-1.¿ Was there any problem with that experience? Try to deepen in any experience that can be improved, and if this experience was in relation whit the problem that the app solves. 
+1. ¿ Was there any problem with that experience? Try to deepen in any experience that can be improved, and if this experience was in relation whit the problem that the app solves. 
 
-2.¿Do you have Friends that like eat near to the university? The principal objective of this question is learn about the market size, and Known about experiences of people near to the interviewee (Trying to discover for different experiences)
+2. ¿Do you have Friends that like eat near to the university? The principal objective of this question is learn about the market size, and Known about experiences of people near to the interviewee (Trying to discover for different experiences)
 
-3.¿How many times you eat around the university in a month? Know about the interest of the person around the thematic and what is his position in the objective public spectrum. Find if the visits are in Varied establishments, or just in a few of options. 
+3. ¿How many times you eat around the university in a month? Know about the interest of the person around the thematic and what is his position in the objective public spectrum. Find if the visits are in Varied establishments, or just in a few of options. 
 
-4.¿When is the best day to search for food (with this app) for you? ¿Hour? : to know, approximately, what would be the days and hours which the app would be used by the people. It’s a specific question.
+4. ¿When is the best day to search for food (with this app) for you? ¿Hour? : to know, approximately, what would be the days and hours which the app would be used by the people. It’s a specific question.
 
-5.¿What is the maximum distance between the university and the establishment for you consider go there?  ¿Frequently? ¿a few times? Question to have an idea of which should be the initial range of the app. This is a Specific question.
+5. ¿What is the maximum distance between the university and the establishment for you consider go there?  ¿Frequently? ¿a few times? Question to have an idea of which should be the initial range of the app. This is a Specific question.
 
-6.¿It’s important for you Know the popularity of the restaurant for visit it? Think about the characteristics of an restaurant for be recommended and the importance of these. This is an General question
+6. ¿It’s important for you Know the popularity of the restaurant for visit it? Think about the characteristics of an restaurant for be recommended and the importance of these. This is an General question
 
-7.¿How important is the atmosphere inside or outside? Price? Think about the characteristics of a restaurant for be recommended and the importance of these. This is a general question.
+7. ¿How important is the atmosphere inside or outside? Price? Think about the characteristics of a restaurant for be recommended and the importance of these. This is a general question.
 
-8.¿How do you find new options? General question for introduce the topic of search the different gastronomic offer in the university. Have an idea of how useful and necessary the proposed solution is.
+8. ¿How do you find new options? General question for introduce the topic of search the different gastronomic offer in the university. Have an idea of how useful and necessary the proposed solution is.
 
-9.¿If you have the possibility of known more about the gastronomic offer around the university, do you increase your visits to the establishments? Know if the app Incentivizes the person to explore more different options of food an places.
+9. ¿If you have the possibility of known more about the gastronomic offer around the university, do you increase your visits to the establishments? Know if the app Incentivizes the person to explore more different options of food an places.
  
-10.¿What do you think about an application to see the gastronomic offer around the university?  Question specifically related to the Mobile App, searching for the opinion of the person about the idea of solution, and if this idea is a great option for a lot of people. 
+10. ¿What do you think about an application to see the gastronomic offer around the university?  Question specifically related to the Mobile App, searching for the opinion of the person about the idea of solution, and if this idea is a great option for a lot of people. 
 
-11.¿Would you use this application? Specifically question to know if the person (and only the interviewee) would consider use the application and if this use would be occasional or not.
+11. ¿Would you use this application? Specifically question to know if the person (and only the interviewee) would consider use the application and if this use would be occasional or not.
 
-12.¿Do you think that is a good option for the new establishments?  General question for know the opinion of the person about how util would be this solution for the new establishments or the establishments in general.
+12. ¿Do you think that is a good option for the new establishments?  General question for know the opinion of the person about how util would be this solution for the new establishments or the establishments in general.
 
 
 # 3. A. The 5min highlights of the interview
