@@ -117,20 +117,21 @@ Asking for users' input on desired features empowers them to contribute to the a
 - Thank the interviewee
 
 ## SANTIAGO PAERES GONZALEZ
-Reduce Food Waste App:
- 
-## Interview structure:
- 
+# Reduce Food Waste App Interview
+### Interview structure:
 * Part 1: 
-> * Introduction of the interviewer and interviewee and asking for permission to record. 
-> * The interview language preferences.
-> * State the purpose of the interview to let the interviewee know which topic will be the center of the interview, in this case the reduce food waste app, as well as the need of having feedback from potential users to be able to identify challenges, opportunities and a potential market for the app.
+  * Introduction of the interviewer and interviewee and asking for permission to record. 
+  * The interview language preferences.
+  * State the purpose of the interview to let the interviewee know which topic will be the center of the interview, in this case the reduce 
+  food waste app, as well as the need of having feedback from potential users to be able to identify challenges, opportunities and a 
+  potential market for the app.
  
-* Part 2: Asking the questions planned to the interviewee.
+* Part 2: 
+  * Asking the questions planned to the interviewee.
  
-* Part 3: Final question to conclude the whole interview and discover some final thoughts.
- 
-## Interview Questions
+* Part 3: 
+  * Final question to conclude the whole interview and discover some final thoughts.
+### Interview Questions
 
 1. In a nutshell, who are you and what do you do for a living? This is a question that belongs to the general curiosity category. The point of doing this question is to know about the background and basic information of the interviewee. Furthermore, the point of this question is also to build trust for the rest of the interview, know the interviewee background and generate empathy with him.
 
