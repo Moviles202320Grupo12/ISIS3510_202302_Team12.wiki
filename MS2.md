@@ -12,8 +12,8 @@ Here you will find the answers to each of the tasks due this week
 
 # 2. Interviews structure and argumentation
 ---
-### DIEGO ALEJANDRO GONZALEZ VARGAS
-CARPOOLING  
+### CARPOOLING by Diego Alejandro Gonzalez Vargas
+
 First, before starting with the questions, the interviewer did the 2 tasks mentioned in class:
 * Ask for the language preferences of the person to be interviewed.
 * Ask for permission to record the interview: By doing this, I ensure that I have the informed consent of the person to be interviewed to start with the interview.  
@@ -41,9 +41,9 @@ If the interviewee answer yes:
 5.  Do you know something similar? The question was intentionally presented to gather comprehensive insights into a particular subject relevant to a potential target audience for a mobile application. This inquiry aimed to uncover information from the interviewee regarding any similar solutions they might be aware of. It's important to note that this question aligns with the predefined question categories and falls under the "open-ended" question type, categorized as part of the "general curiosity" segment. The primary intention behind formulating this question was to explore a specific area of interest and to encourage the interviewee to share their knowledge about any analogous solutions. By utilizing this approach, the interview aimed to uncover potential alternatives or similar concepts that the interviewee might be familiar with, but which the interviewer might not have considered. The information sought through this question aimed to gain insights into existing solutions that could be relevant to the application's domain and to potentially identify gaps or unique aspects that the proposed mobile application could incorporate to distinguish itself. This insight is crucial for the enhancement and innovation of the application idea, ensuring that it provides a distinctive value proposition to its intended users.
 6.  If I had a download link already, would you download it? The question was strategically introduced to attain further insights into a particular subject that could be relevant to a potential target audience for a mobile application. This inquiry aimed to extract information from the interviewee about their willingness to download an application with a specific context. It's notable that this question falls within the predefined question categories and is categorized as a "leading" question, specifically aligned with the "confrontational curiosity" segment. The primary intent behind posing this question was to probe a specific area of interest and to challenge the interviewee with a direct call to action. By employing this approach, the interview sought to assess the credibility and authenticity of the interviewee's responses provided earlier in the interview. The information sought through this question aimed to validate the interviewee's responses by gauging their readiness to take action based on the given scenario. This approach aimed to ensure the reliability of the insights gained from the interview and to ascertain the genuine interest and alignment of the interviewee with the application concept discussed earlier.
 
-## JAIME ESTEBAN ALFONSO RUIZ
+## University Gastronomic Offer by Jaime Esteban Alfonso Ruiz
 
-UNIVERSITY GASTRONOMIC OFFER  
+
 
 First, before starting with the questions, the interviewer did the 2 tasks mentioned in class:
 * Ask for the language preferences of the person to be interviewed.
@@ -81,9 +81,8 @@ Ok, when was the latest time you eaten something in any restaurant or food local
 
 12. ¿Do you think that is a good option for the new establishments?  General question for know the opinion of the person about how util would be this solution for the new establishments or the establishments in general.
 
-## Juan Pablo Hidalgo
+## Interactive Campus Map App by Juan Pablo Hidalgo
 
-# Interview for Interactive Campus Map App
 
 ## Objective
 
@@ -123,8 +122,8 @@ Asking for users' input on desired features empowers them to contribute to the a
 - Encourage context for the responses.
 - Thank the interviewee
 
-## SANTIAGO PAERES GONZALEZ
-# Reduce Food Waste App Interview
+###  Reduce Food Waste App Interview by Santiago Paeres Gonzalez 
+
 ### Interview Structure
 * Part 1: 
   * Introduction of the interviewer and interviewee and asking for permission to record. 
