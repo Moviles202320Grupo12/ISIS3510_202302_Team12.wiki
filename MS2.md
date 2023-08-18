@@ -171,6 +171,10 @@ Asking for users' input on desired features empowers them to contribute to the a
 
 15. Finally, do you think this would be an app you would use regularly or it’s not for you? This inquiry was carried out with the intention of concluding the topic and understanding in greater depth and sincerely if the interviewee would use the application or if, on the other hand, they do not find value or interest in this mobile app proposal. For this reason, this question belongs to the category of leading questions and the segment of confrontational curiosity.
 
+# Audio of the interview:
+
+[AUDIO INTERVIEW REDUCE WASTE FOOD APP](https://soundcloud.com/santiago-paeres/interview-reduce-food-waste-app)
+
 # 3. A. The 5min highlights of the interview
 # 3. B. Audio and transcript of the interview
 ## DIEGO GONZALEZ
