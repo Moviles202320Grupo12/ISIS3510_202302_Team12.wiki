@@ -369,10 +369,13 @@ ME: Okay.Thank you very much.Bye.
 # 4. Identified situations for each interview
 --- 
 ## DIEGO GONZALEZ
-| Situación | What? | How? | Why? | Who? |
+| Situation | What? | How? | Why? | Who? |
 |-----------|-----------|-----------|-----------|-----------|
-| 1 | Fila 1, C2 | Fila 1, C3 | Fila 1, C4 | Fila 1, C5 |
-| 2 | Fila 2, C2 | Fila 2, C3 | Fila 2, C4 | Fila 2, C5 |
+| 1 | Travel within the country | He is excited, he is happy because he is in his free time | You are probably on vacation, you do it purely for leisure | Young university man, is moving within the country (Colombia) |
+| 2 | Take the bus | Is stressed, it makes him feel insecure and have laziness from the fact of needing to go to the station | As the user expressed, he does it since he does not have the resources to assume another means of transportation | Young university man, is moving within the country (Colombia) |
+| 3 | Retain fluids | He is anguished, he is worried since he cannot know when the next stop will be | As the interviewee expressed, each driver or each mass transport company has defined stops, which are often not known to customers, which means that they have to adapt. | Young university man, is moving within the country (Colombia) |
+| 4 | Take main routes | He is confident, although it bothers him a bit to have to take longer | As mentioned by the person interviewed, this is due to the fact that buses and inter-municipal transport companies have heavy vehicles that cannot travel through all the streets of the country, in addition to having previously established routes. | Young university man, is moving within the country (Colombia) |
+
 
 
 
