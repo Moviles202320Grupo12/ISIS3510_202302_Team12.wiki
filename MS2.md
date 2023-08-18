@@ -134,25 +134,25 @@ Reduce Food Waste App:
 
 1. In a nutshell, who are you and what do you do for a living? This is a question that belongs to the general curiosity category. The point of doing this question is to know about the background and basic information of the interviewee. Furthermore, the point of this question is also to build trust for the rest of the interview, know the interviewee background and generate empathy with him.
 
-2. Do you think that the food waste is a significant problem nowadays? The objective of this question is to determine the interviewee's thinking about the problem that the application intends to solve. This question falls under the category of general curiosity and open curiosity as it seeks to maximize curiosity and obtain general information about the topic without biases.
+2. Do you think that the food waste is a significant problem nowadays? The objective of this question is to determine the interviewee's thinking about the problem that the application intends to solve. This question falls under the category of general curiosity and open curiosity as it seeks to maximize curiosity and obtain general information about the topic without biases.
 
-**If the answer is yes:**
+> **If the answer is yes:**
 
-3. And how do you fell about food waste? As a probing question that belongs to the focused curiosity category this question is a follow-up question to the previous question and its goal is to get more information about the thoughts and feelings that food waste generates in the interviewee. This question is relevant to determine the attitude that the users could have towards the problem and if it’s something that is worth to be solved or not, according to their believes.
+3. And how do you fell about food waste? As a probing question that belongs to the focused curiosity category this question is a follow-up question to the previous question and its goal is to get more information about the thoughts and feelings that food waste generates in the interviewee. This question is relevant to determine the attitude that the users could have towards the problem and if it’s something that is worth to be solved or not, according to their believes.
 
-**If the answer is no:**
+> **If the answer is no:**
 
 4. World hunger and food waste are very well knowing issues. Why do you think food waste is not a significant problem? This question is a way to confront the interviewee with facts to understand why according to his believes the problem is not worth of being solve. Also gives some insight about the reasons why users could think that the app proposition of value is pointless. Therefore, this question belongs to the leading questions category and because it confronts the interviewee with some real facts belongs to the confrontational curiosity segment. 
 
 5. Do you personally try to avoid food waste somehow? This question is an open gateway to know if the users are aware or not of the problem that the app is trying to solve. Therefore, this question belongs to the general curiosity segment and open questions category.
 
-**If the answer is yes:**
+> **If the answer is yes:**
 
 6. And how do you try to avoid food waste? This question belongs to the category of focused curiosity and probing questions, this is because we deep into the strategies that users use currently to avoid food waste. If we can understand and compare the different strategies that users implement to avoid food waste, then we will be able to identify the most efficient ones to increase the app’s value.
 
 7. Will you be willing to share the food that you don’t want to other people that need it? Discovering the point of view that users can have about some possible functionalities that app will have, is extremely important. This way we are able to identify valuable designed functionalities, like knowing if sharing the food with people that needs it is something that users find valuable. For these reasons, this question belongs to the general curiosity, open questions.
 
-**If the answer is yes:**
+> **If the answer is yes:**
 
 8. According to this the food that you would gift would be free. Right? This question is intended to confirm information about a possible functionality that the application would have, based on the previous question, therefore this question belongs to the category of checking questions and focused curiosity. This gives us an idea of how to possibly implement the solution according to the users’ ideas.
 
