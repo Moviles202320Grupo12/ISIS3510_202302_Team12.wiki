@@ -366,5 +366,13 @@ ME: Okay.Thank you very much.Bye.
 
 [INTERVIEW AUDIO - REDUCE WASTE FOOD APP](https://soundcloud.com/santiago-paeres/interview-reduce-food-waste-app)
 
+# 4. Identified situations for each interview
+--- 
+## DIEGO GONZALEZ
+| Situación | What? | How? | Why? | Who? |
+|-----------|-----------|-----------|-----------|-----------|
+| 1 | Fila 1, C2 | Fila 1, C3 | Fila 1, C4 | Fila 1, C5 |
+| 2 | Fila 2, C2 | Fila 2, C3 | Fila 2, C4 | Fila 2, C5 |
+
 
 
