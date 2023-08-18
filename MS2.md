@@ -41,7 +41,7 @@ If the interviewee answer yes:
 5.  Do you know something similar? The question was intentionally presented to gather comprehensive insights into a particular subject relevant to a potential target audience for a mobile application. This inquiry aimed to uncover information from the interviewee regarding any similar solutions they might be aware of. It's important to note that this question aligns with the predefined question categories and falls under the "open-ended" question type, categorized as part of the "general curiosity" segment. The primary intention behind formulating this question was to explore a specific area of interest and to encourage the interviewee to share their knowledge about any analogous solutions. By utilizing this approach, the interview aimed to uncover potential alternatives or similar concepts that the interviewee might be familiar with, but which the interviewer might not have considered. The information sought through this question aimed to gain insights into existing solutions that could be relevant to the application's domain and to potentially identify gaps or unique aspects that the proposed mobile application could incorporate to distinguish itself. This insight is crucial for the enhancement and innovation of the application idea, ensuring that it provides a distinctive value proposition to its intended users.
 6.  If I had a download link already, would you download it? The question was strategically introduced to attain further insights into a particular subject that could be relevant to a potential target audience for a mobile application. This inquiry aimed to extract information from the interviewee about their willingness to download an application with a specific context. It's notable that this question falls within the predefined question categories and is categorized as a "leading" question, specifically aligned with the "confrontational curiosity" segment. The primary intent behind posing this question was to probe a specific area of interest and to challenge the interviewee with a direct call to action. By employing this approach, the interview sought to assess the credibility and authenticity of the interviewee's responses provided earlier in the interview. The information sought through this question aimed to validate the interviewee's responses by gauging their readiness to take action based on the given scenario. This approach aimed to ensure the reliability of the insights gained from the interview and to ascertain the genuine interest and alignment of the interviewee with the application concept discussed earlier.
 
-## University Gastronomic Offer by Jaime Esteban Alfonso Ruiz
+### University Gastronomic Offer by Jaime Esteban Alfonso Ruiz
 
 
 
@@ -81,7 +81,7 @@ Ok, when was the latest time you eaten something in any restaurant or food local
 
 12. ¿Do you think that is a good option for the new establishments?  General question for know the opinion of the person about how util would be this solution for the new establishments or the establishments in general.
 
-## Interactive Campus Map App by Juan Pablo Hidalgo
+### Interactive Campus Map App by Juan Pablo Hidalgo
 
 
 ## Objective
@@ -137,7 +137,7 @@ Asking for users' input on desired features empowers them to contribute to the a
  
 * Part 3: 
   * Final question to conclude the whole interview and discover some final thoughts.
-### Interview Questions
+## Interview Questions
 
 1. In a nutshell, who are you and what do you do for a living? This is a question that belongs to the general curiosity category. The point of doing this question is to know about the background and basic information of the interviewee. Furthermore, the point of this question is also to build trust for the rest of the interview, know the interviewee background and generate empathy with him.
 
@@ -176,6 +176,37 @@ Asking for users' input on desired features empowers them to contribute to the a
 14.  Do you know any similar applications? This query pursues the goal of uncovering information from the users regarding any similar solutions they might know of. It is important to note that this question aligns with the general curiosity category and belongs to the open-ended question type. The reason for asking this question was to delve into a particular area of curiosity and to prompt the user to share their expertise regarding any similar approaches or solutions. In this manner, the interview sought to reveal potential substitutes or akin ideas within the user’s knowledge, which the interviewer may not have previously contemplated or that have never heard of. With this knowledge is possible to determine different differentiating elements that could increase the value of the app proposition, as well as identifying aspects that can make it unique.
 
 15. Finally, do you think this would be an app you would use regularly or it’s not for you? This inquiry was carried out with the intention of concluding the topic and understanding in greater depth and sincerely if the interviewee would use the application or if, on the other hand, they do not find value or interest in this mobile app proposal. For this reason, this question belongs to the category of leading questions and the segment of confrontational curiosity.
+
+
+### Interactive Campus Map App by Mateo Gutierrez Melo
+
+Before to start with the interview, I made the next tasks mentioned in class: 
+  1. Ask for the language preferences of the person to be interviewed.
+  2. Introduce myself
+  3. Tell the propouse of the interview and tell the app idea.
+  4. Ask for the pemission to record the interview.
+  
+The questions that planned for the interview were: 
+
+1. ***"What is your name, and what are you studying?"*** These questions were asked to gather basic information about the interviewee and to determine how to direct the interview based on these details. These questions are classified as open-ended questions since the person can respond freely, which enhances the interviewer's curiosity.
+
+
+
+2. ***"How do you feel when you need to locate specific buildings or classrooms within the university campus?"*** This is an open-probing question used to gather information about how the person feels when faced with the issue we've identified at the university. Additionally, it was designed to determine whether the person has attempted to solve the problem.
+
+3. ***"Have you attempted to solve this issue on your own??"*** This open-ended probing question aims to gain insight into the user's feelings regarding the problem and their personal efforts in finding a solution. Additionally, it serves as a way to uncover and probe the existence of a challenge within the university related to locating specific classrooms.
+
+4. ***"Would you download an app to solve that problem?"*** This question is designed to delve into her perspective on the proposed solution and gather insights into her thoughts and emotions regarding app usage. The intention is to gauge her openness to utilizing a specialized app as a means of addressing the identified challenge. Her response will provide valuable indications of the perceived efficacy and desirability of this technological approach. Moreover, any reservations or positive expectations she may hold about the app's functionality and potential impact on her university experience would be enlightening.
+
+5. ***"Is the size of the application's memory a concern for you?"*** This open-ended question is intended to collect insights into the user's thought regarding the hardware requirements necessary for the installation and utilization of the app.
+
+6. **"After the first weeks of the semester would you still use the app?** This probing question aims to validate how students intend to use the app after the initial weeks of the semester. Also, It serves as an open-ended question, to invate users to share their insights and ideas for potential app enhancements that would encourage continued usage.
+
+7. ***"How would you feel if the application sent you notifications about announcements or discounts in stores near the university?"*** This serves as a probing question designed to inquire about the user's feelings regarding a specific feature.
+
+8. **"Would you use the app in your home?"** This probing question seeks to collect information about the specific times of day when users would utilize the app.
+
+
 
 # 3. Interview Summary
 ---
