@@ -197,11 +197,23 @@ Asking for users' input on desired features empowers them to contribute to the a
 
 ### Interactive Campus Map App by Mateo Gutierrez Melo
 
-Before to start with the interview, I made the next tasks mentioned in class: 
-  1. Ask for the language preferences of the person to be interviewed.
-  2. Introduce myself
-  3. Tell the propouse of the interview and tell the app idea.
-  4. Ask for the pemission to record the interview.
+#### Objetive
+
+This interview was created with the purpose of gather essential information about the user profile, specifically Uniandes students, and to validate the preliminary concepts surrounding both the identified issue and the proposed app features.
+
+#### Potential Users
+
+As mentioned above, this project is aimed at both students and staff of UniAndes.
+
+#### Structure
+  1. Inquire about the interviewee's language preferences.
+  2. Provide a brief introduction about myself.
+  3. Outline the interview's purpose and introduce the concept of the app.
+  4. Seek permission to record the interview.
+  5. Proceed with the interview questions.
+   
+#### Questions
+
   
 The questions that planned for the interview were: 
 
