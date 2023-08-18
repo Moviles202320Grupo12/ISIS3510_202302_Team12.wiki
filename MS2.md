@@ -118,7 +118,7 @@ Asking for users' input on desired features empowers them to contribute to the a
 
 ## SANTIAGO PAERES GONZALEZ
 # Reduce Food Waste App Interview
-### Interview structure:
+### Interview Structure
 * Part 1: 
   * Introduction of the interviewer and interviewee and asking for permission to record. 
   * The interview language preferences.
