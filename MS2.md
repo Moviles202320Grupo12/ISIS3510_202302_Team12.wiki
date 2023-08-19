@@ -747,7 +747,8 @@ vez al mes en tacos
 | 4 | going to a restaurant with some friends  | They are walking around the campus going to an restaurant that was recommended by a friend of the group, they look so animated and without preocupations   | They want a good experience and his frien says that the restaurant is very good, but a little expensive, but is near to the university | Friends of various ages, owners of the restaurant. |
 
 # 5. 2 JOURNEY MAPS
-<iframe width="768" height="432" src="https://miro.com/app/live-embed/uXjVMsjb2qo=/?moveToViewport=-2207,-1023,3671,1735&embedId=807438241040" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
+<img width="718" alt="image" src="https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/e7a45a39-f18e-4380-a665-4a31e5aa3b3e">
+
 
 # 6. EVIDENCE OF THE BRAINSTORM (LIST OF 30+ IDEAS)
 | NUMBER | IDEA |
