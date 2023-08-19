@@ -663,7 +663,7 @@ Alisson: Dale, gracias
 
 # 4. Identified situations for each interview
 --- 
-## DIEGO GONZALEZ
+### Diego Gonzalez 
 | Situation | What? | How? | Why? | Who? |
 |-----------|-----------|-----------|-----------|-----------|
 | 1 | Travel within the country | He is excited, he is happy because he is in his free time | You are probably on vacation, you do it purely for leisure | Young university man, is moving within the country (Colombia) |
@@ -671,7 +671,7 @@ Alisson: Dale, gracias
 | 3 | Retain fluids | He is anguished, he is worried since he cannot know when the next stop will be | As the interviewee expressed, each driver or each mass transport company has defined stops, which are often not known to customers, which means that they have to adapt. | Young university man, is moving within the country (Colombia) |
 | 4 | Take main routes | He is confident, although it bothers him a bit to have to take longer | As mentioned by the person interviewed, this is due to the fact that buses and inter-municipal transport companies have heavy vehicles that cannot travel through all the streets of the country, in addition to having previously established routes. | Young university man, is moving within the country (Colombia) |
 
-## Juan Pablo
+### Juan Pablo
 | Situation | What? | How? | Why? | Who? |
 |-----------|-----------|-----------|-----------|-----------|
 | 1 | Making efficient ruoutes | Finding how to get from one classroom to another point in the university | You are rushed to use your limited time | Professor at the university Javeriana |
@@ -680,7 +680,7 @@ Alisson: Dale, gracias
 | 4 | Optimize the route | He does not believe the "optimal" route in terms of distance traveled is always the best, as there can be congestion | he has coustom routes for each class | Professor at the university Javeriana |
 
 
-## SANTIAGO PAERES
+### Santiago Paeres 
 | Situation| **What?** | **How?** | **Why?**| **Who?**|
 |-----------|-----------|-----------|-----------|-----------|
 | 1 | The users have to dump their reaming unused food|As was mentioned in the interview throw away food that may have been used makes them feel frustrated and sad|Lack of inventory tracking and expiration reminders| Individuals and families|
@@ -688,7 +688,7 @@ Alisson: Dale, gracias
 | 3 | Reduce food waste, streamline operations| Inventory management, insights and analytics| Minimize wastage, improve efficiency | Restaurant owners and chefs |                                                 |                                               |
 | 4 | Connect with customers, promote fresh produce | List available produce, engage directly with customers | Promote local produce, minimize food miles | Farmers' market vendors seeking customer  engagement |
 
-## Jaime Alfonso
+### Jaime Alfonso
 
 | Situation| **What?** | **How?** | **Why?**| **Who?**|
 |-----------|-----------|-----------|-----------|-----------|
