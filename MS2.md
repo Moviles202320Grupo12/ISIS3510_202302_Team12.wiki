@@ -697,6 +697,10 @@ Alisson: Dale, gracias
 | 3 | Eating in a stablichment that not is good (for him)| He look to be stressed, because the place have bad atmosphere, is very noisy and have´nt a good service | dont waste time searching for a good place and going for the first restaurant with few people in his area  | Restaurant owners, chefs, service employees, bussy people |                                                 |                                               |
 | 4 | going to a restaurant with some friends  | They are walking around the campus going to an restaurant that was recommended by a friend of the group, they look so animated and without preocupations   | They want a good experience and his frien says that the restaurant is very good, but a little expensive, but is near to the university | Friends of various ages, owners of the restaurant. |
 
+# 5. 2 JOURNEY MAPS
+
+<img width="718" alt="image" src="https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/e8a31a6a-4585-4ede-a34e-2261e15b565e">
+
 
 # 6. EVIDENCE OF THE BRAINSTORM (LIST OF 30+ IDEAS)
 | NUMBER | IDEA |
