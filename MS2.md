@@ -702,6 +702,11 @@ Alisson: Dale, gracias
 <img width="718" alt="image" src="https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/e8a31a6a-4585-4ede-a34e-2261e15b565e">
 
 
+### Reduce Food Waste Journey Map:
+
+<img width="1359" alt="Captura de pantalla 2023-08-19 a la(s) 2 55 54 p m" src="https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/69610038/d95d1714-fd63-431b-a166-62e423f2f2ac">
+
+
 # 6. EVIDENCE OF THE BRAINSTORM (LIST OF 30+ IDEAS)
 | NUMBER | IDEA |
 |--------|------|
