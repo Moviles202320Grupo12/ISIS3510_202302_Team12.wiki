@@ -748,4 +748,9 @@ Alisson: Dale, gracias
 
 If something goes wrong with the link above, try this:
 https://youtu.be/9Kov_jOZt3I
+FOR EVIDENCE OF EVERYONE WORKING ON THE PROTOTYPE, WE RECORD A VIDEO OF THE MEETING WERE THE PROTOTYPE BORNS
 
+[EVIDENCE OF TEAM WORK](https://youtu.be/IRW7d4LebuQ) 
+
+If something goes wrong with the link above, try this:
+https://youtu.be/IRW7d4LebuQ
