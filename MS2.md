@@ -426,6 +426,80 @@ ME: Okay.Thank you very much.Bye.
 
 [INTERVIEW AUDIO - REDUCE WASTE FOOD APP](https://soundcloud.com/santiago-paeres/interview-reduce-food-waste-app)
 
+## Juan Pablo Hidalgo
+
+[Interview for interactive campus map](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/36314124/606b27ac-38ea-4385-a6dd-88abc2ad1b2f)
+
+
+
+## Interview Transcript
+
+**00:00 Speaker: 1**  
+Hello, I'm Juan Pablo Hidalgo, eh, we'll be conducting an interview about an idea for, uh, a mobile app that creates an interactive map of different universities. In this case, Universidad de los Andes, uh, to ease the eh, trans, the transit problem, eh, between different classes and locations in the university. I will be interviewing Dario Hidalgo, my father, and he's gonna give a brief introduction himself.
+
+**00:30 Speaker: 2**  
+Hello, I'm Dario Hidalgo. I'm Professor at Universidad Javeriana and I teach, uh, transport and Logistics, and I'm very interested in this app because, uh, some students arrive late to my classes.
+
+**00:42 Speaker: 1**  
+Okay. Uh, some, some que some brief questions about general user experience that a, um, personally like a professor would have. Uh, can you describe your typical experience navigating the campus and places to eat or, uh, prepare your classes or study in the students' cases?
+
+**01:01 Speaker: 2**  
+Well, um, first thing I have to do every semester is find, find a way and then a way finding. But I have to way find in different, uh, different pathways to, uh, across the campus because I really don't know how to arrive in the, in the best, in the best, uh, uh, way possible. So, so it, it takes me two or three classes to really find the way I want, uh, to then I repeat the way every time and I start understanding what, uh, the amount of time and the congestion in different points.
+
+**01:38 Speaker: 2**  
+Uh, so the experience is, is not very pleasant at the beginning.
+
+**01:45 Speaker: 1**  
+Do you think that you, you find the optimal way every time? Or no, just your optimal way?
+
+**01:49 Speaker: 2**  
+No, no. I, I really don't know if it is an optimal way. It's just a way to get around campus and, and, and get to the, to my destination, uh, avoiding traffic or eh, taking the shortest path. But I, I, I never know if it is the shortest path or not.
+
+**02:07 Speaker: 1**  
+Have you had any specific experiences, uh, with difficulty allocating a specific building or an area? What, uh, what you have got there
+
+**02:15 Speaker: 2**  
+At the, be, at the beginning of every quarter, I, I, I do have, uh, to look at the map and find which building is it. I, uh, and then, uh, sometimes I arrive late to my first classes because I, I don't know the way to navigate the buildings.
+
+**02:32 Speaker: 1**  
+Okay. This question might need a, a bit of tweaking, but since you have an office, what have you had trouble finding to double place to study or relax? Can you tell me more about that?
+
+**02:43 Speaker: 2**  
+Hmm. I have, I have my own office and, but it is very cold, so sometimes I, I, I try to get to different places. One place I really like is, uh, along the football field because it's, it's when it is sunny, uh, but sometimes it's raining and so I, I, I try to get to other places where they sell fruit. I really like that because I like fruit at the, in the middle of the morning. Um, and sometimes, well, those places, because I am, I'm very familiar with the campus, I, I know how to get there.
+
+**03:18 Speaker: 2**  
+So probably for eating it is not, it is not that useful once you, you have been in the campus more than a year.
+
+**03:26 Speaker: 1**  
+Okay. Yeah, that was the next question. Have you ever, uh, have, how do you currently go about finding a good place to have lunch or coffee or in this case fruit,
+
+**03:35 Speaker: 2**  
+Uh, eh, no, well, that's trial and error at the beginning, and then you repeat yourself as a routine.
+
+**03:45 Speaker: 1**  
+Would it be useful to have like, uh, a trip advisor style points between faculty and students?
+
+**03:52 Speaker: 2**  
+I do think it is, it is useful and it is good to know what things, uh, do, uh, faculty like more than students. Uh, that's probably, that's probably one area where the app needs to have different, different ways of telling, uh, the ratings of the different places. And also, eh, providing the menu bit. Sometimes you ask for the same things because you don't know if there are other things available.
+
+**04:22 Speaker: 1**  
+Okay. And for the last question we have for the interview is what features or information that will help navigating the campus specifically for newcomers? Eh, either faculty or students?
+
+**04:33 Speaker: 2**  
+First thing is, uh, learning which building is it and then, uh, the, the different pathways and probably the shortest route or the less steep, uh, less stairs, uh, where are congestion points, uh, if, if they, uh, don't help you get, get to your destination on time. Um, and also, uh, well providing, providing instructions as they do for waze or Google maps, uh, within the campus.
+
+**05:05 Speaker: 2**  
+I, I do have, uh, difficulties at the beginning of every semester, especially with buildings that are far away. I, I, I get lost the first time, so it's good to have the, the, the app.
+
+**05:17 Speaker: 1**  
+I just thought of another question. Uh, Google recently released accessibility features of in their routes and different things for wheelchair users and, uh, people that have visual, uh, problems on visual aids. Uh, do you think this app would be useful for people with those? Uh, yeah.
+
+**05:35 Speaker: 2**  
+Tell devices, yes, of course. Uh, in universities that are steep and have a lot of, uh, stairways, uh, and also, uh, how steep are the ramps? Having accessibility features will help also, if there are elevators or escalators that help you, uh, change, uh, altitude, it's also helpful.
+
+**06:00 Speaker: 1**  
+Okay. Thank you for your time.
+
 # 4. Identified situations for each interview
 --- 
 ## DIEGO GONZALEZ
