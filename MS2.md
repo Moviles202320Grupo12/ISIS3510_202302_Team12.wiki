@@ -516,17 +516,16 @@ Okay. Thank you for your time.
 | 1 | Making efficient ruoutes | Finding how to get from one classroom to another point in the university | You are rushed to use your limited time | Professor at the university Javeriana |
 | 2 | Find somewhere to relax | Finding relaxing spots nearby |His office is not confortable to be in all the time | Professor at the university Javeriana|
 | 3 | Students are late for class | he is worried they might miss out on valuable information| he has limited time to impart knowledge to the students |Professor at the university Javeriana|
-| 4 | Optimize the route | He does not belive the "optimal" route in terms of distance traveled is always the best, as there can be congestion | he has coustom routes for each class | Professor at the university Javeriana |
+| 4 | Optimize the route | He does not believe the "optimal" route in terms of distance traveled is always the best, as there can be congestion | he has coustom routes for each class | Professor at the university Javeriana |
 
 
 ## SANTIAGO PAERES
-
 | Situation| **What?** | **How?** | **Why?**| **Who?**|
 |-----------|-----------|-----------|-----------|-----------|
-| 1 | Manage kitchen inventory, reduce food waste| Inventory tracking, expiration reminders | Minimize waste, save money, efficient meal planning| Individuals and families|
-| 2 | Optimize groceries, prevent wastage | Inventory tracking, quick recipes | Reduce waste, save time and money               | College students with busy schedules |                                                                                       
+| 1 | The users have to dump their reaming unused food|As was mentioned in the interview throw away food that may have been used makes them feel frustrated and sad|Lack of inventory tracking and expiration reminders| Individuals and families|
+| 2 | Fin ways to prevent wastage at the same time that prepare quick recipes| He is worried about the food he had to throw away while he's on a rush to get to collage| It's difficult for him to find tools that help him to plan the proper amount of food that each quick recipe require | College student with busy schedules |                                                                                       
 | 3 | Reduce food waste, streamline operations| Inventory management, insights and analytics| Minimize wastage, improve efficiency | Restaurant owners and chefs |                                                 |                                               |
-| 4 | Connect with customers, promote fresh produce | List available produce, engage directly with  customers   | Promote local produce, minimize food miles | Farmers' market vendors seeking customer  engagement |
+| 4 | Connect with customers, promote fresh produce | List available produce, engage directly with customers | Promote local produce, minimize food miles | Farmers' market vendors seeking customer  engagement |
 
 
 # 6. EVIDENCE OF THE BRAINSTORM (LIST OF 30+ IDEAS)
