@@ -510,6 +510,14 @@ Okay. Thank you for your time.
 | 3 | Retain fluids | He is anguished, he is worried since he cannot know when the next stop will be | As the interviewee expressed, each driver or each mass transport company has defined stops, which are often not known to customers, which means that they have to adapt. | Young university man, is moving within the country (Colombia) |
 | 4 | Take main routes | He is confident, although it bothers him a bit to have to take longer | As mentioned by the person interviewed, this is due to the fact that buses and inter-municipal transport companies have heavy vehicles that cannot travel through all the streets of the country, in addition to having previously established routes. | Young university man, is moving within the country (Colombia) |
 
+## Juan Pablo
+| Situation | What? | How? | Why? | Who? |
+|-----------|-----------|-----------|-----------|-----------|
+| 1 | Making efficient ruoutes | Finding how to get from one classroom to another point in the university | You are rushed to use your limited time | Professor at the university Javeriana |
+| 2 | Find somewhere to relax | Finding relaxing spots nearby |His office is not confortable to be in all the time | Professor at the university Javeriana|
+| 3 | Students are late for class | he is worried they might miss out on valuable information| he has limited time to impart knowledge to the students |Professor at the university Javeriana|
+| 4 | Optimize the route | He does not belive the "optimal" route in terms of distance traveled is always the best, as there can be congestion | he has coustom routes for each class | Professor at the university Javeriana |
+
 # 6. EVIDENCE OF THE BRAINSTORM (LIST OF 30+ IDEAS)
 | NUMBER | IDEA |
 |--------|------|
