@@ -640,75 +640,26 @@ la gente lenta cuando camina. Entonces sería para buena mí.
 Mateo : Muy bien y digamos que la aplicación la usarías como las primeras dos semanas sientes que después de esas dos semanas de inicio de clases que ya te sabes más o menos como las rutas la seguirias usando o ya no ?
 
 **3:32**
-Alisson: Ya pues tal vez no la desinstalaria la aplicación porque me da pereza ponerme a organizar el celular y sé que el otro semestre probablemente la use. Entonces no la dejaria de usari sí digamos muestra tipo
-3:44
-No sé hay un evento en un edificio que
-3:48
-yo nunca he estado y me muestra la ruta
-3:50
-de Cómo llegar a qué horas va a ser el
-3:52
-evento todo esto no la desinstalaría e
-3:55
-incluso la seguiría usando Entonces el
-3:57
-semestre de acuerdo al último
-4:00
-notificaciones por ejemplo restaurantes
-4:02
-cáncer de la universidad con descuentos
-4:04
-o sea tipo que el jueves ahí no sé el
-4:06
-jueves de tacos o algo así te sentirás
-4:08
-como o sea como que te llegan
-4:10
-notificaciones de ese tipo O sí claro
-4:12
-porque lo hacen a uno ahorra plata y
-4:14
-pues tiempo no
-4:16
-recuerdo donde tú estás ubicado en la
-4:19
-universidad y tal vez sí está Digamos si
-4:22
-hay mucha fila si hay poquita fila para
-4:23
-uno también ahorrar tiempo eso
-4:28
-para llegar a la universidad
-4:33
-la aplicación te gira por dónde llegar o
-4:35
-directamente desde el inicio o sea te
-4:38
-gustaría que la aplicación te dijera
-4:39
-Perdón probablemente la O sea
-4:43
-probablemente en la casa no mire la
-4:45
-aplicación sino solamente la mira acá en
-4:48
-la universidad digamos estaba aburrida
-4:49
-no sé qué comer ese día no traje
-4:52
-almuerzo y Mirar los descuentos o
-4:54
-incluso que no se hagan como
-4:58
-como asociaciones con los restaurantes y
-5:02
-que puedan dar un Bono una vez dos veces
-5:04
-al mes para ir las personas que tengan
-5:07
-la aplicación no sé 10% de descuento una
-5:10
-vez al mes en tacos
+Alisson: Ya pues tal vez no la desinstalaria la aplicación porque me da pereza ponerme a organizar el celular y sé que el otro semestre probablemente la use. Entonces no la dejaria de usar sí digamos muestra tipo no sé hay un evento en un edificio que yo nunca he estado y me muestra la ruta de cómo llegar y a qué horas va a ser el evento y por eso no la desinstalaría e incluso la seguiría usando.
+
+**4:00**
+Mateo : Te gustaria que te dieran notificaciones por ejemplo de restaurantes cercanos de la universidad con descuentos o sea tipo que el jueves haya no sé el jueves de tacos o algo así te sentirás
+
+**4:08**
+Alisson: Sí claro me gustaria, porque le hacen a uno ahorrar plata y pues tiempo. Digamos si sirve si hay mucha fila si hay poquita fila para
+uno también ahorrar tiempo.
+
+**4:28**
+Mateo : Usarías la aplicación desde tu casa?
+
+**4:30**
+Alison: Probablemente en la casa no mire la aplicación sino solamente la mira acá en la universidad. Digamos que estaba aburrida no sé qué comer o ese día no traje almuerzo y mirar los descuentos o incluso que no se hagan como como asociaciones con los restaurantes y que puedan dar un Bono una vez dos veces al mes para ir las personas que tengan la aplicación no sé 10% de descuento una vez al mes en tacos.
+
+**5:00**
+Mateo: Muchas gracias Alisson, hasta luego
+
+**5:02**
+Alisson: Dale, gracias
 
 # 4. Identified situations for each interview
 --- 
@@ -745,9 +696,6 @@ vez al mes en tacos
 | 2 | Eating in a establishment, enjoyng his food before a class or an new activity. | he look happy and relaxed, while is served by a waiter or a chef | The food is really good and the service too, and is in his free time.  | chefs, service employees, students or employees of the university. |                                                                                       
 | 3 | Eating in a stablichment that not is good (for him)| He look to be stressed, because the place have bad atmosphere, is very noisy and have´nt a good service | dont waste time searching for a good place and going for the first restaurant with few people in his area  | Restaurant owners, chefs, service employees, bussy people |                                                 |                                               |
 | 4 | going to a restaurant with some friends  | They are walking around the campus going to an restaurant that was recommended by a friend of the group, they look so animated and without preocupations   | They want a good experience and his frien says that the restaurant is very good, but a little expensive, but is near to the university | Friends of various ages, owners of the restaurant. |
-
-# 5. 2 JOURNEY MAPS
-<img width="718" alt="image" src="https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/e7a45a39-f18e-4380-a665-4a31e5aa3b3e">
 
 
 # 6. EVIDENCE OF THE BRAINSTORM (LIST OF 30+ IDEAS)
