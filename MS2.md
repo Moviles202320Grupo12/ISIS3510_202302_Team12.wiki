@@ -746,6 +746,8 @@ vez al mes en tacos
 | 3 | Eating in a stablichment that not is good (for him)| He look to be stressed, because the place have bad atmosphere, is very noisy and have´nt a good service | dont waste time searching for a good place and going for the first restaurant with few people in his area  | Restaurant owners, chefs, service employees, bussy people |                                                 |                                               |
 | 4 | going to a restaurant with some friends  | They are walking around the campus going to an restaurant that was recommended by a friend of the group, they look so animated and without preocupations   | They want a good experience and his frien says that the restaurant is very good, but a little expensive, but is near to the university | Friends of various ages, owners of the restaurant. |
 
+# 5. 2 JOURNEY MAPS
+<iframe width="768" height="432" src="https://miro.com/app/live-embed/uXjVMsjb2qo=/?moveToViewport=-2207,-1023,3671,1735&embedId=807438241040" frameborder="0" scrolling="no" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen></iframe>
 
 # 6. EVIDENCE OF THE BRAINSTORM (LIST OF 30+ IDEAS)
 | NUMBER | IDEA |
