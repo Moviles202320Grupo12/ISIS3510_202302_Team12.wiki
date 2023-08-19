@@ -194,6 +194,30 @@ Asking for users' input on desired features empowers them to contribute to the a
 
 15. Finally, do you think this would be an app you would use regularly or it’s not for you? This inquiry was carried out with the intention of concluding the topic and understanding in greater depth and sincerely if the interviewee would use the application or if, on the other hand, they do not find value or interest in this mobile app proposal. For this reason, this question belongs to the category of leading questions and the segment of confrontational curiosity.
 
+### Carpooling by Sergio Ramírez 
+
+#### Objective
+
+This interview was created with the purpose of gathering information about the people who use car as means of transportation and how can we reduce the pollution in the city, the average time and how a person can reduce it and if they will be willing to share rides with another person. 
+
+#### Structure
+
+- General questions.
+- Prepared questions.
+- Encourage context for the responses.
+- Thank the interview.
+
+#### Questions
+
+1.	When you travel between cities do you usually use land transportation? If yes, which type? Car, bus?
+
+2.	How much money does the journey normally cost, or what expenses do you have to take into account?
+
+3.	Do you usually take into the account the emissions of the transportation you use when choosing the mode of transport?
+
+4.	Would you be open to sharing your mode of transportation to reduce costs and helping the environment?
+
+5.	What would make you think twice about using carpooling for loving between cities?
 
 ### Interactive Campus Map App by Mateo Gutierrez Melo
 
@@ -661,6 +685,35 @@ Mateo: Muchas gracias Alisson, hasta luego
 **5:02**
 Alisson: Dale, gracias
 
+### Sergio Ramirez 
+
+ME Hi, Sofía, how are you? Tell us a little bit more about you.
+
+ME: we are doing this interview with the purpose of knowing your principal mean of transportation and if it is by car, we want to know if you are willing to share the ride with other people.
+
+ME: When you travel between cities do you usually use land transportation? If yes, which type? Car, bus?
+
+SOFIA: If the city I’m going to is relatively close yes, land transport is often a lot cheaper. And I normally use a car. 
+
+ME: How much money does the journey normally cost, or what expenses do you have to take into account?
+
+SOFIA: Depends on the place you’re going to but you have to take into account the cost of the tolls of the roads you choose and the cost of the gas. 
+
+ME: Do you usually take into the account the emissions of the transportation you use when choosing the mode of transport?
+
+SOFIA: Not as actively as I’d like, when traveling with big groups of friends or family I do try to use as less cars as possible, but it’s difficult to do that when you are traveling alone. 
+
+ME: Would you be open to sharing your mode of transportation to reduce costs and helping the environment?
+
+SOFIA: Of course, I think if it was easier to manage from both ends, booking and also posting about a trip, I would definitely use it, it’s more comfortable than using a bus. 
+
+ME: What would make you think twice about using carpooling for loving between cities?
+
+SOFIA: I think my only concern would be safety, so it would be good if there could be a rating system like on Ubers
+
+
+
+#### Interview transcript
 # 4. Identified situations for each interview
 --- 
 ### Diego Gonzalez 
