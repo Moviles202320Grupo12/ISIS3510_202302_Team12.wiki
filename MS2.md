@@ -227,7 +227,7 @@ People that travel by car and are willing to travel using carpooling with other 
 
 5. Would you be open to sharing your mode of transportation to reduce costs and helping the environment? This is a probing question with the purpose of identifying if the user empathized enough with the problematic to adjust the way they normally do things.
 
-6. What would make you think twice about using carpooling for travelling between cities?
+6. What would make you think twice about using carpooling for travelling between cities? This an open ended question used to understand possible stoppers of the application. Using this information can help understand further functionalities the app may need to have to be robust solution for the end users.
 
 ### Interactive Campus Map App by Mateo Gutierrez Melo
 
