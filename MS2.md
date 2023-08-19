@@ -512,37 +512,38 @@ Okay. Thank you for your time.
 
 # 6. EVIDENCE OF THE BRAINSTORM (LIST OF 30+ IDEAS)
 | NUMBER | IDEA |
-|-----------|-----------|
-| 1 | notificacion de eventos |
-| 2 | feed de promos para restaurantes |
-| 3 | tiempo estimado entre trayectos |
-| 4 | reconocimiento de trafico (de personas) |
-|5 | reconocimiento de horas pico|
-|6 | rutas de evacuacion.|
-|7 | geolocalizacion|
-|8 | Login|
-|9 | Avatar personalizable|
-|10 | Feed de lugares recientes visitados|
-|11 | Feed de lugares frecuentes visitados|
-|12 | lugares accesibles por discapacitados.|
-|13 | Conectarlo con Seneca|
-|14 | Indices de ocupacion de salones|
-|15 | Indices de ocupacion de espacios deportivos|
-|16 | Reservas de bookeau desde la app|
-|17 | Ajuste a eventos institucionales|
-|18 | Calendario de eventos con localizacion|
-|19 | Compartir localización con los amigos|
-|20 |  Triangularización con los AP para resolver la ubicacion de altura (piso en un edificio)|
-|21 | Mapa D&D|
-|22 | Realidad aumentada|
-|23 | Mapas en 3D.|
-|24 |  Sistemas de cupones por uso.|
-|25 | Sistema de puntos por caminar largar distancias.|
-|26 | Sistema de puntos por concentración(Implementar un modo concentracion).|
-|27 | Recordatorios y advertencias de prestamos con Biblioteca|
-|28 | Anclar con el horario de las materias|
-|29 | Calificaciones a los salones |
-|30 |  Seccion de comentarios |
-|31 | Seccion de Objetos perdidos.|
+|--------|------|
+| 1 | Event notifications |
+| 2 | Restaurant promos feed |
+| 3 | Estimated travel time between routes |
+| 4 | Traffic recognition (people) |
+| 5 | Peak hours recognition |
+| 6 | Evacuation routes |
+| 7 | Geolocation |
+| 8 | Login |
+| 9 | Customizable avatar |
+| 10 | Recently visited places feed |
+| 11 | Frequently visited places feed |
+| 12 | Accessibility for disabled individuals |
+| 13 | Integration with Seneca |
+| 14 | Classroom occupancy indices |
+| 15 | Sports facility occupancy indices |
+| 16 | Classroom booking reservations from the app |
+| 17 | Adaptation to institutional events |
+| 18 | Event calendar with location |
+| 19 | Share location with friends |
+| 20 | AP triangulation for height location (floor in a building) |
+| 21 | D&D (Dungeons & Dragons) map |
+| 22 | Augmented reality |
+| 23 | 3D maps |
+| 24 | Coupon systems based on usage |
+| 25 | Points system for walking long distances |
+| 26 | Points system for concentration (Implement a concentration mode) |
+| 27 | Reminders and alerts for library loans |
+| 28 | Linkage with class schedules |
+| 29 | Ratings for classrooms |
+| 30 | Comments section |
+| 31 | Lost and found section |
+
 
 
