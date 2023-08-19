@@ -200,6 +200,10 @@ Asking for users' input on desired features empowers them to contribute to the a
 
 This interview was created with the purpose of gathering information about the people who use car as means of transportation and how can we reduce the pollution in the city, the average time and how a person can reduce it and if they will be willing to share rides with another person. 
 
+#### Potential Users
+
+People that travel by car and are willing to travel using carpooling with other people. Focused on students of University of Los Andes.
+
 #### Structure
 
 - General questions.
@@ -740,6 +744,14 @@ SOFIA: I think my only concern would be safety, so it would be good if there cou
 | 2 | Fin ways to prevent wastage at the same time that prepare quick recipes| He is worried about the food he had to throw away while he's on a rush to get to collage| It's difficult for him to find tools that help him to plan the proper amount of food that each quick recipe require | College student with busy schedules |                                                                                       
 | 3 | Reduce food waste, streamline operations| Inventory management, insights and analytics| Minimize wastage, improve efficiency | Restaurant owners and chefs |                                                 |                                               |
 | 4 | Connect with customers, promote fresh produce | List available produce, engage directly with customers | Promote local produce, minimize food miles | Farmers' market vendors seeking customer  engagement |
+
+### Sergio Ramírez
+| Situation | What? | How? | Why? | Who? |
+|-----------|-----------|-----------|-----------|-----------|
+| 1 | Worried about the environment | He is worried about all the polution that the cars make yearly. | We are destroying our world | A young man that study at the university.|
+| 2 | Go to his work | She is stressed because she doesn´t want take a bus because of the risk of being robbed | She can´t afford another mean of trasnportation | Middle age woman that works far from home.|
+| 3 | Get fast to his work | He is confindent he is going to be on time | He is going to take the public bus that take him to his work and since him works close to his work his going to be on time. | Man that works at a shop. |
+| 4 | Be comfortable in the main of trasnportation | He is worried about all the people that get to the bus and since he is tired he can´t rest on the bus. | He can´t afford a better mean of transportation that could be more comfortable. | Grandfather with work. |
 
 ### Jaime Alfonso
 
