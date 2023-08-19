@@ -220,20 +220,31 @@ The questions that planned for the interview were:
 1. ***"What is your name, and what are you studying?"*** These questions were asked to gather basic information about the interviewee and to determine how to direct the interview based on these details. These questions are classified as open-ended questions since the person can respond freely, which enhances the interviewer's curiosity.
 
 
-
 2. ***"How do you feel when you need to locate specific buildings or classrooms within the university campus?"*** This is an open-probing question used to gather information about how the person feels when faced with the issue we've identified at the university. Additionally, it was designed to determine whether the person has attempted to solve the problem.
 
 3. ***"Have you attempted to solve this issue on your own??"*** This open-ended probing question aims to gain insight into the user's feelings regarding the problem and their personal efforts in finding a solution. Additionally, it serves as a way to uncover and probe the existence of a challenge within the university related to locating specific classrooms.
 
 4. ***"Would you download an app to solve that problem?"*** This question is designed to delve into her perspective on the proposed solution and gather insights into her thoughts and emotions regarding app usage. The intention is to gauge her openness to utilizing a specialized app as a means of addressing the identified challenge. Her response will provide valuable indications of the perceived efficacy and desirability of this technological approach. Moreover, any reservations or positive expectations she may hold about the app's functionality and potential impact on her university experience would be enlightening.
 
-5. ***"Is the size of the application's memory a concern for you?"*** This open-ended question is intended to collect insights into the user's thought regarding the hardware requirements necessary for the installation and utilization of the app.
+> If the answer is **Yes**:
+* ***"Is the size of the application's memory a concern for you?"*** This open-ended question is intended to collect insights into the user's thought regarding the hardware requirements necessary for the installation and utilization of the app.
 
-6. **"After the first weeks of the semester would you still use the app?** This probing question aims to validate how students intend to use the app after the initial weeks of the semester. Also, It serves as an open-ended question, to invate users to share their insights and ideas for potential app enhancements that would encourage continued usage.
+> If the answer is **No**:
+* **Which methods do you use to solve this problem?** This open-ended question pretends gather information about how the users resolve the problem whitout use an application. 
 
-7. ***"How would you feel if the application sent you notifications about announcements or discounts in stores near the university?"*** This serves as a probing question designed to inquire about the user's feelings regarding a specific feature.
+5. **"After the first weeks of the semester would you still use the app?** This probing question aims to validate how students intend to use the app after the initial weeks of the semester. Also, It serves as an open-ended question, to invate users to share their insights and ideas for potential app enhancements that would encourage continued usage.
 
-8. ***"Would you use the app in your home?"*** This probing question seeks to collect information about the specific times of day when users would utilize the app.
+> If the answer is **Yes**:
+
+* **"Why do you still use the app?"** This open-ended question is designed to know how the users feels about the use of the app weeks after to know how to go to their classrooms. Also, is a question created to know possible features that the users could wanted. 
+
+* ***"How would you feel if the application sent you notifications about announcements or discounts in stores near the university?"*** This serves as a probing question designed to inquire about the user's feelings regarding a specific feature.
+
+> If the answer is **No**:
+
+* **Do you think that download this app would be necessary to you for solve this problem?** This is a validation question created to gather information about if the app is necessary for the users or not.
+
+6. ***"Would you use the app in your home?"*** This probing question seeks to collect information about the specific times of day when users would utilize the app.
 
 
 
