@@ -603,101 +603,44 @@ Okay. Thank you for your time.
 [Interview for Campus Map App](https://www.youtube.com/watch?v=0DoFN72IkyQ)
 #### Interview transcript
 
-Gutiérrez
 **0:03**
 Mateo : Hi, My name is Mateo Gutierrez and I'm student at Universidad de los Andes I'm Going To do an interview with Alisson
+
 **0:06**
 Mateo : Hola, dime quién eres y qué estudias?
+
 **0:16**
 Alisson: Hola mi nombre es Alisson Fernández, estudio administración de empresas, en tiempo diría que estoy en séptimo semestre sin embargo aplace mi carrera dos años, entonces hasta ahora vuelvo, soy como una primipara y voy en cuarto semestre.
+
 **0:32**
 Mateo : Digamos que con Allison ya tuvimos una especie de contexto sobre más o menos que es la aplicación, entonces Pues digamos que Allison es como un perfil diferente porque es primipara de cierta manera y pues también tiene como sus añitos acá en la universidad
+
 **0:46**
 Mateo : Entonces yo quería preguntarte, ¿ Cómo te sientes respecto digamos encontrar los salones ahorita en tu nuevo como ingreso a la universidad ? 
+
 **0:55**
 Alisson : Pues desde que Yo comencé a estudiar en  2020-1 la universidad era muy diferente, porque eso primero fue antes de pandemia. Entonces cuando volví han habido muchos cambios en la universidad, por ejemplo, en la caneca que es como el centro deportivo cuando tú subes antes era un espacio totalmente diferente no había nada de portería o algo así entonces quedé muy perdida cuando volví y me tocó obviamente comenzar a preguntarle a la gente que cómo podía subir entonces en cierta manera perdida por lo que han hecho muchos avances en la infraestructura como tal Y también hay nuevos edificios que pues cuando yo estaba no habían construido.
 
 **1:37**
 Mateo : ¿Tú ves viable que exista una aplicación en tu celular que te dijera como la ruta para ir a los salones ?
+
 **1:47**
 Pues yo sabía que entraba como primípara y no me acordaba absolutamente nada de cómo se llamaban los edificios ni en donde estaban entonces lo que hice fue descargar un mapa desde la desde el website de la universidad y ahí marqué la ubicación de los salones. Entonces ponía digamos tengo mi primera clase en el O-101 por ejemplo. Y allá más o menos me ubicaba pero con el mapa. Entonces tengo como cinco mapas de lunes a viernes de en donde están mis clases.
 
-2:22
-digamos que nosotros planteamos una
-2:24
-aplicación para
-2:25
-mostrar como la ruta más óptima porque
-2:27
-digamos que tú me comentas que hay como
-2:30
-a veces como Bueno yo he visto que como
-2:31
-construcciones Tú crees que eso es
-2:33
-óptimo o bueno Tú cómo te sientes
-2:35
-respecto a descargar una aplicación o
-2:36
-sea de pronto se te llena la memoria
-2:38
-cómo te sientes respecto a eso no por
-2:40
-temas de Mariano no me preocupo
-2:42
-Sí o sea tal vez que no pese tanto como
-2:45
-un juego o algo así Y sí si la
-2:48
-descargaría porque a veces o Bueno al
-2:50
-menos a mí al principio da unas vueltas
-2:51
-muy tontas porque no sabía dónde eran o
-2:54
-sea sabía en el mapa donde eran los
-2:55
-edificios pero no sabía Cómo llegar a
-2:57
-ellos Entonces si me da como una mapa
-3:00
-como una guía como Maps de voltear a la
-3:03
-izquierda ahorita a la derecha pues
-3:04
-Sería mucho más fácil además si puede
-3:07
-prevenir que estén aglomeraciones que no
-3:10
-me gusta cuando hay cambio de clases y
-3:12
-la gente lenta cuando camina Entonces
-3:14
-sería
-3:16
-para mí muy bien
-3:19
-y digamos que bueno digamos que la
-3:21
-aplicación estaría es como las primeras
-3:22
-dos semanas sientes que después de esas
-3:24
-dos semanas de inicio de clases que ya
-3:26
-te sabes más o menos como las rutas la
-3:28
-seguiré usando o ya las Galerías No ahí
-3:32
-ya pues tal vez no Desinstalar la
-3:34
-aplicación porque me da pereza ponerme a
-3:36
-organizar el celular y sé que el otro se
-3:39
-Probablemente lo use no la usaría pero
-3:42
-sí digamos muestra tipo
+**2:22**
+Mateo : "Digamos que nosotros planteamos una aplicación para mostrar como la ruta más óptima porque digamos que tú me comentas que hay construcciones Tú crees que eso es óptimo y tú cómo te sientes
+respecto a descargar una aplicación?"
+
+**2:40**
+Alisson: Por temas de memoria no me preocupo, sí o sea tal vez que no pese tanto como un juego o algo así. Y sí si la descargaría. Porque a veces o Bueno al menos a mí al principio daba unas vueltas muy tontas porque no sabía dónde eran asi que miraba en el mapa donde eran los
+edificios. Pero no sabía Cómo llegar a ellos Entonces si me dan como una mapa como una guía como Maps de voltear a la izquierda ahorita a la derecha pues sería mucho más fácil. Además si puede prevenir que estén aglomeraciones que no me gusta cuando hay cambio de clases y
+la gente lenta cuando camina. Entonces sería para buena mí.
+
+**3:20**
+Mateo : Muy bien y digamos que la aplicación la usarías como las primeras dos semanas sientes que después de esas dos semanas de inicio de clases que ya te sabes más o menos como las rutas la seguirias usando o ya no ?
+
+**3:32**
+Alisson: Ya pues tal vez no la desinstalaria la aplicación porque me da pereza ponerme a organizar el celular y sé que el otro semestre probablemente la use. Entonces no la dejaria de usari sí digamos muestra tipo
 3:44
 No sé hay un evento en un edificio que
 3:48
