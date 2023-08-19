@@ -213,15 +213,21 @@ People that travel by car and are willing to travel using carpooling with other 
 
 #### Questions
 
-1.	When you travel between cities do you usually use land transportation? If yes, which type? Car, bus?
+1. What is your name, your age and what do you do for a living? This question is used to identify the basic information and background of the interviewee, this helps to understand the context in which the person if going to answer the interview questions and is important to take into account when gathering insights.
 
-2.	How much money does the journey normally cost, or what expenses do you have to take into account?
+2. When you travel between cities do you usually use land transportation? This question a probing question, and is used to set a context for the interview and begin redirecting the questions to what is relevant to the user, based on how often they use the mode of transport that is relevant to the specific problem.
 
-3.	Do you usually take into the account the emissions of the transportation you use when choosing the mode of transport?
+> If yes, which type of land transportation ex. Car, bus? This question is used to further inquiry about the way in which the interviewee faces the problematic and continue directing the interview to the information needed to identify the possible use of carpooling and its relevancy to the user.
 
-4.	Would you be open to sharing your mode of transportation to reduce costs and helping the environment?
+> If no, why makes you choose other modes of transport? This question is used to understand if some of the pain points that the application will be solving is a motivator for using other modes of transport apart from land transportation.
 
-5.	What would make you think twice about using carpooling for loving between cities?
+3. How much money does the journey normally cost, or what expenses do you have to take into account? This question is an open ended question, that doesn't force a specific response but can be used to understand possible pain points that a user may have when travelling between cities. This information will be relevant to further identify the need for a carpooling app.
+
+4. Do you usually take into the account the environmental impact of the transportation you use when choosing the mode of transport? This question aims to gain insight into how relevant the environment is in the decision making process of the interviewee and if its a problematic the user empathizes with or supports. This can help further understand if it can be an additional motivation for using the app.
+
+5. Would you be open to sharing your mode of transportation to reduce costs and helping the environment? This is a probing question with the purpose of identifying if the user empathized enough with the problematic to adjust the way they normally do things.
+
+6. What would make you think twice about using carpooling for travelling between cities?
 
 ### Interactive Campus Map App by Mateo Gutierrez Melo
 
