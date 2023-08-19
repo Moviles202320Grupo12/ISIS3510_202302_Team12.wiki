@@ -426,6 +426,85 @@ ME: Okay.Thank you very much.Bye.
 
 [INTERVIEW AUDIO - REDUCE WASTE FOOD APP](https://soundcloud.com/santiago-paeres/interview-reduce-food-waste-app)
 
+## Interview Transcript
+
+ME: So here we are with Mateo Baez, and we are going to do the interview about the reduce food waste app. So, my name is Santiago, hello Mateo.
+
+
+INTERVIEWEE: Ciao!
+
+
+ME: Do you prefer to do this interview in English or Spanish?
+
+
+INTERVIEWEE: Humm… Both are okay. It doesn’t matter. 
+
+ 
+ME: Okay entonces en español. ¿Me dejarías grabar esta entrevista? 
+
+
+INTERVIEWEE:  Si por supuesto.
+
+
+ME: Entonces el propósito de esta entrevista es hacer una serie de preguntas para recibir feedback de una aplicación que busca reducir el malgasto de comida. 
+Entonces, en pocas palabras que haces tu o a que te dedicas?
+
+INTERVIEWEE: Hola, mi nombre es Mateo Báez estudio ingeniería biomédica en la universidad de los andes y medicina en la universidad de los andes, también. 
+
+
+ME: Bueno, ¿tu piensas que el desperdicio de comida es un problema significativo hoy en día?
+
+INTERVIEWEE: Si es significativo porque debería haber una relación entre el gasto y producción de comida y también en el consumo en los hogares, especialmente que cada persona se haga responsable de los alimentos que consume y de los alimentos que tiene a su disposición. Con base en eso, las personas pueden entrar y entender las campañas que se hacen para reciclaje y consumo moderado de alimentos y consumo moderado para evitar desperdicios, sobre todo con los problemas sociales que tiene América Latina, que tiene muchos países en desarrollo que siempre es un problema muy complejo. Adicionalmente, pues también como problema de política pública que las personas tengan concientización y tengan los elementos para saber comer, saber desechar, saber comportarse también con estos elementos.
+
+
+ME: Okay y ¿cómo te hace sentir el desperdicio de comida?
+
+INTERVIEWEE: El desperdicio de comida genera emocionalmente impotencia, desilusión, tristeza, porque uno sabe que mucha gente que necesita los alimentos en este momento, no tiene que comer, que diariamente tiene que trabajar muy duro, no solo para alimentarse a si mismo sino también a su familia, entonces cuando uno piensa en todas estas cosas es bastante desilusionante. 
+
+ME: Okay y tu personalmente haces algo para evitar malgastar la comida?
+
+INTERVIEWEE: Si, la planificación de las comidas diarias y controlar las porciones que uno se va a comer, cuando uno tiene claro eso, eso le permite a uno no malgastar comida y adicionalmente saber las porciones que uno se come en todo momento, controlando antojos  y controlando gastos innecesarios. Entonces, le permite a uno saber cómo hacer conciencia de lo que uno va a comer. Entonces, uno le ayuda al ambiente, le ayuda a la gente y a uno mismo. Entonces, si uno depende económicamente toca estar cociente de que lo que se va a comer.
+
+ME: Okay, ¿tu estarías dispuesto a compartir la comida que no te comas con otras personas que la necesitaran?
+
+INTERVIEWEE: Si, siempre y cuando la comida este en buen estado y principalmente no se halla manipulado.
+
+ME: Okay, ¿de acuerdo con esto la comida que tu regalarías seria gratis verdad?
+
+INTERVIEWEE: Si.
+
+ME: Okay, ¿qué ventajas crees que hay en compartir la comida que no utilizarías?
+
+INTERVIEWEE: Principalmente que no se desperdicia y segundo que se buscarían a las personas que necesitan las porciones en el momento indicado y preferiblemente que sean alimentos que se puedan compartir, siempre pensando desde el punto de no dar de lo que me sobra, sino dar alimentos que yo consumiría desde un primer momento.
+
+ME: Okay, ¿tú crees que una aplicación móvil te ayudaría en este sentido la cantidad de comida que se desperdicia?
+
+INTERVIEWEE: Si claro que sí, siempre las aplicaciones y el internet de las cosas es muy útil para enseñarle a uno a adquirir hábitos y estar al tanto de campañas de concientización.
+
+ME: Adicionalmente, ¿tu piensas que esta aplicación podrías tener algún beneficio financiero para ti? Por ejemplo, reduciendo la cantidad de comida innecesaria que compras mensualmente o cuando vas a mercar.
+
+INTERVIEWEE: Puede ser, si la aplicación se desarrolla para generar algún sistema de compensación, si ¿por qué no? Si eso esta así pues bienvenido porque también es un incentivo. 
+
+ME: ¿Qué otras funcionalidades crees tu que ayudarían a la aplicación a minimizar el desperdicio de comida?
+
+INTERVIEWEE: Cuantificar lo que la gente consume y hacer un registro de lo que la gente semanalmente consume, de pronto puede ser un poco estricto, pero eso le permitiría a la gente saber que se está comiendo, inclusive le ayuda con sus hábitos. 
+
+ME: ¿Qué limitaciones crees que podría tener una aplicación de este tipo en lograr su objetivo de disminuir la comida que se malgasta?
+
+INTERVIEWEE: Que las personas se comprometan a llenar los datos en la aplicación, a hacer el registro oportuno las veces que se le pida, por día, o por semana. Pues, porque de estos datos dependen las estadísticas que genera la aplicación y es la manera en que la aplicación tiene un entono que es amigable y estimula a las personas a usarla. 
+
+ME: Okay ¿tu conoces alguna aplicación similar que haga esto mismo?
+
+INTERVIEWEE: No, en alimentación no.
+
+ME: Okay y finalmente, ¿tu piensas que esta sería una aplicación que usuarias regularmente o no piensas que sea una aplicación para ti?  
+
+INTERVIEWEE: Si la usuaria, lo que pienso es que esta aplicación se podría integrar con otras aplicaciones de organización semanal y de hábitos, porque eso facilitaría que uno no esté en tres, o cuatro aplicaciones llenando datos, sino en una sola, entonces si yo puedo importar los datos desde la aplicación a otra y uno simplemente abriría la aplicación general.
+
+
+ME: Vale gracias! 
+
+
 ## Juan Pablo Hidalgo
 
 [Interview for interactive campus map](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/36314124/606b27ac-38ea-4385-a6dd-88abc2ad1b2f)
