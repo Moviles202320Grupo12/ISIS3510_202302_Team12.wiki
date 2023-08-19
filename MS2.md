@@ -742,5 +742,10 @@ Alisson: Dale, gracias
 | 30 | Comments section |
 | 31 | Lost and found section |
 
+# 7. PROTOTYPE VIDEO
 
+[PROTOTYPE VIDEO](https://youtu.be/9Kov_jOZt3I)
+
+If something goes wrong with the link above, try this:
+https://youtu.be/9Kov_jOZt3I
 
