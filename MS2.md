@@ -527,6 +527,15 @@ Okay. Thank you for your time.
 | 3 | Reduce food waste, streamline operations| Inventory management, insights and analytics| Minimize wastage, improve efficiency | Restaurant owners and chefs |                                                 |                                               |
 | 4 | Connect with customers, promote fresh produce | List available produce, engage directly with customers | Promote local produce, minimize food miles | Farmers' market vendors seeking customer  engagement |
 
+## Jaime Alfonso
+
+| Situation| **What?** | **How?** | **Why?**| **Who?**|
+|-----------|-----------|-----------|-----------|-----------|
+| 1 |Searching for a a place to eat near to university  | He is tired and hungry, so he want to eat some delicios quickly for keep in his university activities (in the most of the times). | He do it for obtain energy and enjoy a good meal. | Students of de university, usually young people, that are searching for a break.|
+| 2 | Eating in a establishment, enjoyng his food before a class or an new activity. | he look happy and relaxed, while is served by a waiter or a chef | The food is really good and the service too, and is in his free time.  | chefs, service employees, students or employees of the university. |                                                                                       
+| 3 | Eating in a stablichment that not is good (for him)| He look to be stressed, because the place have bad atmosphere, is very noisy and have´nt a good service | dont waste time searching for a good place and going for the first restaurant with few people in his area  | Restaurant owners, chefs, service employees, bussy people |                                                 |                                               |
+| 4 | going to a restaurant with some friends  | They are walking around the campus going to an restaurant that was recommended by a friend of the group, they look so animated and without preocupations   | They want a good experience and his frien says that the restaurant is very good, but a little expensive, but is near to the university | Frinds of various ages, owners of the restaurant. |
+
 
 # 6. EVIDENCE OF THE BRAINSTORM (LIST OF 30+ IDEAS)
 | NUMBER | IDEA |
