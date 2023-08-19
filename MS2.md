@@ -510,6 +510,39 @@ Okay. Thank you for your time.
 | 3 | Retain fluids | He is anguished, he is worried since he cannot know when the next stop will be | As the interviewee expressed, each driver or each mass transport company has defined stops, which are often not known to customers, which means that they have to adapt. | Young university man, is moving within the country (Colombia) |
 | 4 | Take main routes | He is confident, although it bothers him a bit to have to take longer | As mentioned by the person interviewed, this is due to the fact that buses and inter-municipal transport companies have heavy vehicles that cannot travel through all the streets of the country, in addition to having previously established routes. | Young university man, is moving within the country (Colombia) |
 
-
+# 6. EVIDENCE OF THE BRAINSTORM (LIST OF 30+ IDEAS)
+| NUMBER | IDEA |
+|-----------|-----------|
+| 1 | notificacion de eventos |
+| 2 | feed de promos para restaurantes |
+| 3 | tiempo estimado entre trayectos |
+| 4 | reconocimiento de trafico (de personas) |
+|5 | reconocimiento de horas pico|
+|6 | rutas de evacuacion.|
+|7 | geolocalizacion|
+|8 | Login|
+|9 | Avatar personalizable|
+|10 | Feed de lugares recientes visitados|
+|11 | Feed de lugares frecuentes visitados|
+|12 | lugares accesibles por discapacitados.|
+|13 | Conectarlo con Seneca|
+|14 | Indices de ocupacion de salones|
+|15 | Indices de ocupacion de espacios deportivos|
+|16 | Reservas de bookeau desde la app|
+|17 | Ajuste a eventos institucionales|
+|18 | Calendario de eventos con localizacion|
+|19 | Compartir localización con los amigos|
+|20 |  Triangularización con los AP para resolver la ubicacion de altura (piso en un edificio)|
+|21 | Mapa D&D|
+|22 | Realidad aumentada|
+|23 | Mapas en 3D.|
+|24 |  Sistemas de cupones por uso.|
+|25 | Sistema de puntos por caminar largar distancias.|
+|26 | Sistema de puntos por concentración(Implementar un modo concentracion).|
+|27 | Recordatorios y advertencias de prestamos con Biblioteca|
+|28 | Anclar con el horario de las materias|
+|29 | Calificaciones a los salones |
+|30 |  Seccion de comentarios |
+|31 | Seccion de Objetos perdidos.|
 
 
