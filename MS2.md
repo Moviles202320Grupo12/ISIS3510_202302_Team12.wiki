@@ -627,8 +627,11 @@ Tell devices, yes, of course. Uh, in universities that are steep and have a lot 
 
 **06:00 Speaker: 1**  
 Okay. Thank you for your time.
+
 ### Mateo Gutiérrez Melo
+
 [Interview for Campus Map App](https://www.youtube.com/watch?v=0DoFN72IkyQ)
+
 #### Interview transcript
 
 **0:03**
@@ -758,6 +761,13 @@ SOFIA: I think my only concern would be safety, so it would be good if there cou
 | 2 | Fin ways to prevent wastage at the same time that prepare quick recipes| He is worried about the food he had to throw away while he's on a rush to get to collage| It's difficult for him to find tools that help him to plan the proper amount of food that each quick recipe require | College student with busy schedules |                                                                                       
 | 3 | Reduce food waste, streamline operations| Inventory management, insights and analytics| Minimize wastage, improve efficiency | Restaurant owners and chefs |                                                 |                                               |
 | 4 | Connect with customers, promote fresh produce | List available produce, engage directly with customers | Promote local produce, minimize food miles | Farmers' market vendors seeking customer  engagement |
+
+
+### Mateo Gutierrez 
+| Situation | What?                    | How?                                                        | Why?                                                                                              | Who?                 |
+|-----------|--------------------------|-------------------------------------------------------------|---------------------------------------------------------------------------------------------------|----------------------|
+| 1         | Optimize the route       | She sometimes takes different routes to find a classroom or goes to different places on campus like the library, gym, or restaurants | She believes that the routes can be optimized according to the times, places and the flow of people, but she does not know how to do it. | Student at university |
+
 
 ### Sergio Ramírez
 | Situation | What? | How? | Why? | Who? |
