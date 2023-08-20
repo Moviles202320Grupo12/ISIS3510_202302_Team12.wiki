@@ -770,10 +770,11 @@ SOFIA: I think my only concern would be safety, so it would be good if there cou
 
 
 ### Mateo Gutierrez 
-| Situation | What?                    | How?                                                        | Why?                                                                                              | Who?                 |
-|-----------|--------------------------|-------------------------------------------------------------|---------------------------------------------------------------------------------------------------|----------------------|
-| 1         | Optimize the route       | She sometimes takes different routes to find a classroom or goes to different places on campus like the library, gym, or restaurants | She believes that the routes can be optimized according to the times, places and the flow of people, but she does not know how to do it. | Student at university |
-
+| Situation | What?                                            | How?                                                                         | Why?                                                                                                                 | Who?                   |
+|-----------|--------------------------------------------------|------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|------------------------|
+| 1         | Optimize the route                               | She sometimes takes different routes to find a classroom or goes to different places on campus like the library, gym, or restaurants | She believes that the routes can be optimized according to the times, places and the flow of people, but she does not know how to do it. | Student at university |
+| 2         | Discounts for students                           | She wants to get discounts at some restaurants near the University for using the app.                | Using the app to make reservations and get discounts for being a current user | To save time and get lunch fast because the app can be a service to make reservations for restaurants. |
+| 3         | Receive notifications about important events    | Users can receive notifications according to the preferences and current location of the users | Some events in the university dont have enough publicity or sometimes go to that events can be difficult because the students dont know all the classrooms and buildings of the University |
 
 ### Sergio Ramírez
 | Situation | What? | How? | Why? | Who? |
