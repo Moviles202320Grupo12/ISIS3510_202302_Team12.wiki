@@ -842,7 +842,8 @@ ME: Thank you for time Sofía, and we will reach in case we develop this app.
 
 ### Reduce Food Waste Journey Map (SANTIAGO PAERES):
 
-<img width="1359" alt="Captura de pantalla 2023-08-19 a la(s) 2 55 54 p m" src="https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/69610038/d95d1714-fd63-431b-a166-62e423f2f2ac">
+<img width="1427" alt="JOURNEY MAP" src="https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/69610038/9d3dc550-a774-4bd3-872a-4acf6d0cd79c">
+
 
 
 # 6. EVIDENCE OF THE BRAINSTORM (LIST OF 30+ IDEAS)
