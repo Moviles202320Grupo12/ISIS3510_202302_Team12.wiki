@@ -156,7 +156,7 @@ Asking for users' input on desired features empowers them to contribute to the a
 
 ###  Reduce Food Waste App Interview by Santiago Paeres Gonzalez 
 
-#### Interview Objetive:
+#### Interview Objetive
 
 The objective is to understand the feasibility of the reducing food waste app, as well as the need for feedback from potential users to identify challenges, opportunities, and a potential market for the app.
 
@@ -833,7 +833,7 @@ ME: Thank you for time Sofía, and we will reach in case we develop this app.
 | 4 | going to a restaurant with some friends  | They are walking around the campus going to an restaurant that was recommended by a friend of the group, they look so animated and without preocupations   | They want a good experience and his frien says that the restaurant is very good, but a little expensive, but is near to the university | Friends of various ages, owners of the restaurant. |
 
 # 5. 2 JOURNEY MAPS
-
+---
 ### Carpooling App(DIEGO GONZALEZ):  
 
 
@@ -847,7 +847,7 @@ ME: Thank you for time Sofía, and we will reach in case we develop this app.
 
 
 # 6. EVIDENCE OF THE BRAINSTORM (LIST OF 30+ IDEAS)
---
+---
 | NUMBER | IDEA |
 |--------|------|
 | 1 | Event notifications |
@@ -883,7 +883,7 @@ ME: Thank you for time Sofía, and we will reach in case we develop this app.
 | 31 | Lost and found section |
 
 # 7. PROTOTYPE VIDEO
---
+---
 [PROTOTYPE VIDEO](https://youtu.be/9Kov_jOZt3I)
 
 If something goes wrong with the link above, try this:
