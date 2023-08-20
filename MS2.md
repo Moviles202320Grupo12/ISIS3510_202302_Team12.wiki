@@ -754,7 +754,7 @@ SOFIA: I think my only concern would be safety, so it would be good if there cou
 ### Juan Pablo
 | Situation | What? | How? | Why? | Who? |
 |-----------|-----------|-----------|-----------|-----------|
-| 1 | Making efficient ruoutes | Finding how to get from one classroom to another point in the university | You are rushed to use your limited time | Professor at the university Javeriana |
+| 1 | Making efficient routes | Finding how to get from one classroom to another point in the university | You are rushed to use your limited time | Professor at the university Javeriana |
 | 2 | Find somewhere to relax | Finding relaxing spots nearby |His office is not confortable to be in all the time | Professor at the university Javeriana|
 | 3 | Students are late for class | he is worried they might miss out on valuable information| he has limited time to impart knowledge to the students |Professor at the university Javeriana|
 | 4 | Optimize the route | He does not believe the "optimal" route in terms of distance traveled is always the best, as there can be congestion | he has coustom routes for each class | Professor at the university Javeriana |
@@ -773,8 +773,9 @@ SOFIA: I think my only concern would be safety, so it would be good if there cou
 | Situation | What?                                            | How?                                                                         | Why?                                                                                                                 | Who?                   |
 |-----------|--------------------------------------------------|------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|------------------------|
 | 1         | Optimize the route                               | She sometimes takes different routes to find a classroom or goes to different places on campus like the library, gym, or restaurants | She believes that the routes can be optimized according to the times, places and the flow of people, but she does not know how to do it. | Student at university |
-| 2         | Discounts for students                           | She wants to get discounts at some restaurants near the University for using the app.                | Using the app to make reservations and get discounts for being a current user | To save time and get lunch fast because the app can be a service to make reservations for restaurants. |
-| 3         | Receive notifications about important events    | Users can receive notifications according to the preferences and current location of the users | Some events in the university dont have enough publicity or sometimes go to that events can be difficult because the students dont know all the classrooms and buildings of the University |
+| 2         | Discounts for students                           | She wants to get discounts at some restaurants near the University for using the app.                |To save time and get lunch fast because the app can be a service to make reservations for restaurants. | Student and staff of the University and restaurants. | 
+| 3         | Receive notifications about important events    | Users can receive notifications according to the preferences and current location of the users | Some events in the university dont have enough publicity or sometimes go to that events can be difficult because the students dont know all the classrooms and buildings of the University | Student and staff of the University|
+| 4         | The size of the application must be small       | The user wants the app size to be small and not use many phone services all the time | The user wants the app size to be small and not use many phone services all the time.| Student at the University | 
 
 ### Sergio Ramírez
 | Situation | What? | How? | Why? | Who? |
