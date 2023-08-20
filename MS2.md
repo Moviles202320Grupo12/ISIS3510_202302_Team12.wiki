@@ -285,6 +285,13 @@ The questions that planned for the interview were:
 # 3. Interview Summary
 ---
 ## 3.1  The 5min highlights of the interview
+
+PAYING ATTENTION SPECIALLY TO THE MAPS APP INTERVIEWS, WE BUILD THIS HIGHLIGHTS VIDEO:  
+[HIGHLIGHTS AUDIO](https://youtu.be/OhY28MaBY4U)  
+
+
+https://youtu.be/OhY28MaBY4U
+
 ## 3. B. Audio and transcript of the interview
 
 ### Diego Gonzalez
