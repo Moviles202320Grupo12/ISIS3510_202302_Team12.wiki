@@ -14,6 +14,22 @@ Here you will find the answers to each of the tasks due this week
 ---
 ### Carpooling by Diego Alejandro Gonzalez Vargas
 
+#### Objetive
+
+This interview was created with the purpose of gather essential information about the user profile, and to validate the preliminary concepts surrounding both the identified issue and the proposed app features.
+
+#### Potential Users
+
+The potential users are all the people who move within Colombia using a bus or a private car.
+
+#### Structure
+  1. Ask some information to identify the interviewee (General Curiosity).
+  2. Ask questions about the problem which is attack with the app (Focused Curiosity)
+  3. Ask Specific Questions about the possible mobile app
+  4. Make a call to action to validate the answers
+   
+#### Questions
+
 First, before starting with the questions, the interviewer did the 2 tasks mentioned in class:
 * Ask for the language preferences of the person to be interviewed.
 * Ask for permission to record the interview: By doing this, I ensure that I have the informed consent of the person to be interviewed to start with the interview.  
