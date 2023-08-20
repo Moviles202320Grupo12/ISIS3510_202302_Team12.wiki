@@ -156,13 +156,19 @@ Asking for users' input on desired features empowers them to contribute to the a
 
 ###  Reduce Food Waste App Interview by Santiago Paeres Gonzalez 
 
+#### Interview Objetive:
+
+The objective is to understand the feasibility of the reducing food waste app, as well as the need for feedback from potential users to identify challenges, opportunities, and a potential market for the app.
+
+#### Potential Users
+
+Potential users are people who want to stop wasting food and find a better way to inventory their food.
+
 #### Interview Structure
 * Part 1: 
   * Introduction of the interviewer and interviewee and asking for permission to record. 
   * The interview language preferences.
-  * State the purpose of the interview to let the interviewee know which topic will be the center of the interview, in this case the reduce 
-  food waste app, as well as the need of having feedback from potential users to be able to identify challenges, opportunities and a 
-  potential market for the app.
+  * State the purpose of the interview to let the interviewee know which topic will be the center of the interview.
  
 * Part 2: 
   * Asking the questions planned to the interviewee.
