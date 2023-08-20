@@ -721,29 +721,42 @@ Friday's Classrooms
 
 ### Sergio Ramirez 
 
-ME Hi, Sofía, how are you? Tell us a little bit more about you.
+ME Hi, What is your name, your age and what do you do for a living?
 
-ME: we are doing this interview with the purpose of knowing your principal mean of transportation and if it is by car, we want to know if you are willing to share the ride with other people.
+SOFIA: Hi, my name is Sofía Sarmiento, my age is 23 years old and actually im an engineer at Microsoft.
+
+ME: When you travel between cities do you usually use land transportation? 
+
+SOFIA: Yes.
+
+ME: If yes, which type of land transportation ex. Car, bus? 
+
+SOFIA: I do it by car.
+
+ME: Well, let me tell you a little bit more about this. We are doing this interview with the purpose of knowing your principal mean of transportation and if it is by car, we want to know if you are willing to share the ride with other people.
 
 ME: When you travel between cities do you usually use land transportation? If yes, which type? Car, bus?
 
-SOFIA: If the city I’m going to is relatively close yes, land transport is often a lot cheaper. And I normally use a car. 
+SOFIA: If the city I’m going to is relatively close yes, land transport is often a lot cheaper. And I normally use a car.
 
 ME: How much money does the journey normally cost, or what expenses do you have to take into account?
 
-SOFIA: Depends on the place you’re going to but you have to take into account the cost of the tolls of the roads you choose and the cost of the gas. 
+SOFIA: Depends on the place you’re going to but you have to take into account the cost of the tolls of the roads you choose and the cost of the gas.
 
 ME: Do you usually take into the account the emissions of the transportation you use when choosing the mode of transport?
 
-SOFIA: Not as actively as I’d like, when traveling with big groups of friends or family I do try to use as less cars as possible, but it’s difficult to do that when you are traveling alone. 
+SOFIA: Not as actively as I’d like, when traveling with big groups of friends or family I do try to use as less cars as possible, but it’s difficult to do that when you are traveling alone.
 
 ME: Would you be open to sharing your mode of transportation to reduce costs and helping the environment?
 
-SOFIA: Of course, I think if it was easier to manage from both ends, booking and also posting about a trip, I would definitely use it, it’s more comfortable than using a bus. 
+SOFIA: Of course, I think if it was easier to manage from both ends, booking and also posting about a trip, I would definitely use it, it’s more comfortable than using a bus.
 
 ME: What would make you think twice about using carpooling for loving between cities?
 
 SOFIA: I think my only concern would be safety, so it would be good if there could be a rating system like on Ubers
+
+ME: Thank you for time Sofía, and we will reach in case we develop this app.
+
 
 
 
