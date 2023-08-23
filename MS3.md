@@ -15,6 +15,11 @@ you used one of the techniques taught in class
 map should correspond to a different prospective user. You should answer each
 question from the template accordingly and relate it to the prospective users. You
 must use the template provided by the course.
+## FEATURE 1: MAPS FOR NEWCOMERS [Diego Gonzalez]
+![1](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/3d86348b-5787-4ab0-8f79-d57ddf3f684c)
+## FEATURE 2: EVACUATION ROUTES [Diego Gonzalez]
+![2](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/3de6b981-5bf6-449e-b632-6e3fefb77793)
+
 
 # 4. PERSONAS
 [Max 3 points] You must identify YX personas following the guidelines explained
