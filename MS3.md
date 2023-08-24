@@ -29,3 +29,4 @@ provided by the course.
 # 5. SOLUTION EXPLANATION
 [Max 3 points] You must provide a description of the solution for the problem that
 you have selected. You must explain in a general way how it would be solved.
+![image](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/32333d8c-8fa2-4fbd-ab79-a58028641811)
