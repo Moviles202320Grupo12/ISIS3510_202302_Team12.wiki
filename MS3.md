@@ -25,8 +25,9 @@ must use the template provided by the course.
 [Max 3 points] You must identify YX personas following the guidelines explained
 in the C2 workshop. Describe each one of them. You must use the template
 provided by the course.
+![image](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/9b2a981c-3254-48a9-923b-f25a8c1bbd80)
+
 
 # 5. SOLUTION EXPLANATION
 [Max 3 points] You must provide a description of the solution for the problem that
 you have selected. You must explain in a general way how it would be solved.
-![image](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/32333d8c-8fa2-4fbd-ab79-a58028641811)
