@@ -19,6 +19,8 @@ must use the template provided by the course.
 ![1](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/3d86348b-5787-4ab0-8f79-d57ddf3f684c)
 ## FEATURE 2: EVACUATION ROUTES [Diego Gonzalez]
 ![2](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/3de6b981-5bf6-449e-b632-6e3fefb77793)
+## FEATURE 3: Functionality for Disabled [Jaime Alfonso]
+![3]()
 
 
 # 4. PERSONAS
