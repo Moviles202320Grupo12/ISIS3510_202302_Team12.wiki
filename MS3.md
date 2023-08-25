@@ -4,6 +4,24 @@ brainstorming process. You must describe your process and list the ideas derived
 from it. Include evidence (e.g., screenshots) of this task and apply the concepts
 taught in class
 
+The brainstorming process involved an exploration of ideas, discarding those that already had similar alternatives and didn't generate a higher value proposition, while embracing those that had no existing alternatives (making them innovative) or that complemented existing alternatives but with a value proposition that generated greater value.
+
+In these screenshots we can see the evidence of the group brainstorming:
+
+<img width="706" alt="BRAINSTORM 4" src="https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/69610038/2e3158ec-18a4-42df-91d3-ef584bfa2243">
+
+This idea was discarded due to the presence of an already highly similar existing alternative, and the proposed concept did not introduce any additional functionality to enhance its value proposition.
+
+<img width="710" alt="BRAINSTORM 3" src="https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/69610038/c44f4862-dd50-4daa-b59c-265a1ac8804f">
+
+<img width="687" alt="BRAINSTORM 2" src="https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/69610038/10a79cd7-cd87-494c-b45d-542df9ff5b7b">
+
+<img width="1049" alt="BRAINSTORM" src="https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/69610038/432d6202-f349-4744-b0ac-9a6cd9744365">
+
+
+
+
+
 # 2. HOW WE SELECT AN IDEA?
 [Max 1 points] You must explain the decision process based on what you have
 learned to select one idea (i.e., converge and divergence strategies). Include the
