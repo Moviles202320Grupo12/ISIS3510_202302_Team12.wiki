@@ -23,13 +23,13 @@ must use the template provided by the course.
 ## FEATURE 1: MAPS FOR NEWCOMERS [Diego Gonzalez]
 ![EMPATHY MAP 1](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/c84791dd-5a5f-40ac-8bf9-30c36e01a0e1)
 
-## FEATURE 2: EVACUATION ROUTES [Diego Gonzalez]
+## FEATURE 2: EVACUATION ROUTES by [Diego Gonzalez]
 ![EMPATHY MAP 2](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/3b6eb1e7-09d9-47c8-b4a2-aa549edd7f12)
 
-## FEATURE 3: Functionality for Disabled [Jaime Alfonso]
+## FEATURE 3: Functionality by Disabled [Jaime Alfonso]
 ![3](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/89108988/3b7939be-c8f2-4387-b4cc-99185c57e741)
 
-## FEATURE LOST PROPERTY [Mateo Gutiérrez Melo]
+## FEATURE LOST PROPERTY by [Mateo Gutiérrez Melo]
 ![4](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/72769799/4de5e94e-e976-4481-ba4c-5b38303d8e63)
  
 
