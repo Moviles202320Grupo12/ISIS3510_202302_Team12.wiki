@@ -43,9 +43,8 @@ provided by the course.
 
 
 # 5. SOLUTION EXPLANATION
-[Max 3 points] You must provide a description of the solution for the problem that
-you have selected. You must explain in a general way how it would be solved.
-(Made by: Diego Gonzalez)
+
+This section includes a persona map that outlines the various users of the app.
 
 ![1](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/12767e39-1f2b-4948-823f-1af881afdc9d)
 ![2](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/97ffea42-cd79-426c-b28d-b9de591c6f2e)
