@@ -6,21 +6,32 @@ taught in class
 
 The brainstorming process involved an exploration of ideas, discarding those that already had similar alternatives and didn't generate a higher value proposition, while embracing those that had no existing alternatives (making them innovative) or that complemented existing alternatives but with a value proposition that generated greater value.
 
+We used the Four Categories method,explained in class, that entails dividing ideas according to their relative abstractness, ranging from the most rational choice to the 'long shot'. 
+
+This method ensures that the team covers all grounds, from the most practical to the ideas with the most potential to deliver innovative solutions.
+
 In these screenshots we can see the evidence of the group brainstorming:
-
-<img width="706" alt="BRAINSTORM 4" src="https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/69610038/2e3158ec-18a4-42df-91d3-ef584bfa2243">
-
-This idea was discarded due to the presence of an already highly similar existing alternative, and the proposed concept did not introduce any additional functionality to enhance its value proposition.
-
-<img width="710" alt="BRAINSTORM 3" src="https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/69610038/c44f4862-dd50-4daa-b59c-265a1ac8804f">
-
-<img width="687" alt="BRAINSTORM 2" src="https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/69610038/10a79cd7-cd87-494c-b45d-542df9ff5b7b">
 
 <img width="1049" alt="BRAINSTORM" src="https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/69610038/432d6202-f349-4744-b0ac-9a6cd9744365">
 
+As we can see in the previous screenshot, the idea of parking assistant was discarded due to the presence of an already highly similar existing alternative, and the proposed concept did not introduce any additional functionality to enhance its value proposition.
 
+<img width="687" alt="BRAINSTORM 2" src="https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/69610038/10a79cd7-cd87-494c-b45d-542df9ff5b7b">
 
+As evident from the preceding screenshot, the concept of a maps navigation app falls under the category of rational choice and holds strong viability with a high value proposition.
 
+<img width="710" alt="BRAINSTORM 3" src="https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/69610038/c44f4862-dd50-4daa-b59c-265a1ac8804f">
+
+As can be observed, new ideas were proposed with a focus on suggesting high-value proposition concepts. These ideas either lacked existing alternatives or enhanced the value proposition of existing alternatives.
+
+<img width="706" alt="BRAINSTORM 4" src="https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/69610038/2e3158ec-18a4-42df-91d3-ef584bfa2243">
+
+After some discussion, we dicesed the main four ideas. The four categories and their corresponding idea: 
+
+* **The rational choice:** Interactive nagevation maps.
+* **The most likely to delight:** 
+* **The darling:**
+* **The long shot:** 
 
 # 2. HOW WE SELECT AN IDEA?
 [Max 1 points] You must explain the decision process based on what you have
