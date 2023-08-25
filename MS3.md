@@ -29,6 +29,11 @@ must use the template provided by the course.
 ## FEATURE 3: Functionality for Disabled [Jaime Alfonso]
 ![3](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/89108988/3b7939be-c8f2-4387-b4cc-99185c57e741)
 
+## FEATURE LOST PROPERTY [Mateo Gutiérrez Melo]
+![4](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/72769799/4de5e94e-e976-4481-ba4c-5b38303d8e63)
+ 
+
+
 
 # 4. PERSONAS
 [Max 3 points] You must identify YX personas following the guidelines explained
