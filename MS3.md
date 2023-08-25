@@ -28,10 +28,10 @@ As can be observed, new ideas were proposed with a focus on suggesting high-valu
 
 After some discussion, we dicesed the main four ideas. The four categories and their corresponding idea: 
 
-* **The rational choice:** Interactive nagevation maps.
-* **The most likely to delight:** 
-* **The darling:**
-* **The long shot:** 
+* **The rational choice:** Carpooling App.
+* **The most likely to delight:** Interactive Campus Map.
+* **The darling:** University Gastronomic Offer App.
+* **The long shot:** Reduce Food Waste App.
 
 # 2. HOW WE SELECT AN IDEA?
 [Max 1 points] You must explain the decision process based on what you have
