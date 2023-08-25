@@ -4,7 +4,6 @@ brainstorming process. You must describe your process and list the ideas derived
 from it. Include evidence (e.g., screenshots) of this task and apply the concepts
 taught in class
 
-<<<<<<< HEAD
 The brainstorming process involved an exploration of ideas, discarding those that already had similar alternatives and didn't generate a higher value proposition, while embracing those that had no existing alternatives (making them innovative) or that complemented existing alternatives but with a value proposition that generated greater value.
 
 We used the Four Categories method,explained in class, that entails dividing ideas according to their relative abstractness, ranging from the most rational choice to the 'long shot'. 
@@ -34,8 +33,6 @@ After some discussion, we dicesed the main four ideas. The four categories and t
 * **The darling:** University Gastronomic Offer App.
 * **The long shot:** Reduce Food Waste App.
 
-=======
->>>>>>> remoto
 # 2. HOW WE SELECT AN IDEA?
 [Max 1 points] You must explain the decision process based on what you have
 learned to select one idea (i.e., converge and divergence strategies). Include the
@@ -71,10 +68,6 @@ must use the template provided by the course.
 [Max 3 points] You must identify YX personas following the guidelines explained
 in the C2 workshop. Describe each one of them. You must use the template
 provided by the course.
-<<<<<<< HEAD
-![image](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/9b2a981c-3254-48a9-923b-f25a8c1bbd80)
-
-=======
 
 ## 1. Personas 
 
@@ -82,7 +75,6 @@ provided by the course.
 
 ## 2. Personas 
 
->>>>>>> remoto
 
 # 5. SOLUTION EXPLANATION
 
