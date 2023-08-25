@@ -16,18 +16,19 @@ Once we had agreed on the solution we felt most comfortable with, we started thi
 
 
 # 3. EMPATHY MAPS
-
+[Max 2 points] You must deliver XY empathy maps. Remember that each empathy
+map should correspond to a different prospective user. You should answer each
+question from the template accordingly and relate it to the prospective users. You
+must use the template provided by the course.
 ## FEATURE 1: MAPS FOR NEWCOMERS [Diego Gonzalez]
-![image](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/7888c4c6-8021-4e3e-88b5-8e28b6c7819d)
+![EMPATHY MAP 1](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/c84791dd-5a5f-40ac-8bf9-30c36e01a0e1)
 
 ## FEATURE 2: EVACUATION ROUTES [Diego Gonzalez]
-![2](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/3de6b981-5bf6-449e-b632-6e3fefb77793)
+![EMPATHY MAP 2](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/3b6eb1e7-09d9-47c8-b4a2-aa549edd7f12)
 
 ## FEATURE 3: Functionality for Disabled [Jaime Alfonso]
 ![3](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/89108988/3b7939be-c8f2-4387-b4cc-99185c57e741)
 
-## FEATURE LOST PROPERTY [Mateo Gutiérrez Melo]
-![4](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/72769799/4de5e94e-e976-4481-ba4c-5b38303d8e63)
 
 # 4. PERSONAS
 [Max 3 points] You must identify YX personas following the guidelines explained
@@ -39,3 +40,8 @@ provided by the course.
 # 5. SOLUTION EXPLANATION
 [Max 3 points] You must provide a description of the solution for the problem that
 you have selected. You must explain in a general way how it would be solved.
+(Made by: Diego Gonzalez)
+
+![1](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/12767e39-1f2b-4948-823f-1af881afdc9d)
+![2](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/97ffea42-cd79-426c-b28d-b9de591c6f2e)
+
