@@ -21,7 +21,8 @@ map should correspond to a different prospective user. You should answer each
 question from the template accordingly and relate it to the prospective users. You
 must use the template provided by the course.
 ## FEATURE 1: MAPS FOR NEWCOMERS [Diego Gonzalez]
-![1](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/3d86348b-5787-4ab0-8f79-d57ddf3f684c)
+![image](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/7888c4c6-8021-4e3e-88b5-8e28b6c7819d)
+
 ## FEATURE 2: EVACUATION ROUTES [Diego Gonzalez]
 ![2](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/3de6b981-5bf6-449e-b632-6e3fefb77793)
 ## FEATURE 3: Functionality for Disabled [Jaime Alfonso]
