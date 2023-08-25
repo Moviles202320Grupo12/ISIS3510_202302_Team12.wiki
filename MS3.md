@@ -16,18 +16,17 @@ Once we had agreed on the solution we felt most comfortable with, we started thi
 
 
 # 3. EMPATHY MAPS
-[Max 2 points] You must deliver XY empathy maps. Remember that each empathy
-map should correspond to a different prospective user. You should answer each
-question from the template accordingly and relate it to the prospective users. You
-must use the template provided by the course.
+
 ## FEATURE 1: MAPS FOR NEWCOMERS [Diego Gonzalez]
-![EMPATHY MAP 1](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/c84791dd-5a5f-40ac-8bf9-30c36e01a0e1)
+![image](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/7888c4c6-8021-4e3e-88b5-8e28b6c7819d)
 
 ## FEATURE 2: EVACUATION ROUTES [Diego Gonzalez]
-![EMPATHY MAP 2](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/3b6eb1e7-09d9-47c8-b4a2-aa549edd7f12)
+![2](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/3de6b981-5bf6-449e-b632-6e3fefb77793)
 
 ## FEATURE 3: Functionality for Disabled [Jaime Alfonso]
 ![3](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/89108988/3b7939be-c8f2-4387-b4cc-99185c57e741)
+
+## FEATURE LOST PROPERTY [Mateo Gutiérrez Melo]
 
 
 # 4. PERSONAS
