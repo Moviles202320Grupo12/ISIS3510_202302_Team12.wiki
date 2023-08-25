@@ -10,6 +10,11 @@ learned to select one idea (i.e., converge and divergence strategies). Include t
 process that you used to choose the idea for the semester. It must be clear that
 you used one of the techniques taught in class
 
+For the decision process, we first discussed four ideas and chose which ones caught our attention the most. These ideas were food wasting insdide the University, an app that gathers all the restaurants and places to eat around the campus and rate them, carpooling between cities and places around the cities and lastly an app that helps the students to get to a building, kind of a waze. After setting the four ideas we start doing interviews to different kind of people making questions about the ideas that we had and gathering a lot of information that could help us making a decision. Then, we took a vote and decided to focus only on the problem about the maps around the University. We started proposing different solutions to this problem and we had chosen and contributed pros and cons for the solution. 
+
+Once we had agreed on the solution we felt most comfortable with, we started thinking about how we could use the different sensors in mobile phones. We quickly decided that using GPS would be great for people to get to his building where they have class. Then, we continued proposing other ideas, including sensors, until we came up with the idea of using NFC sensors. With this last sensor we are trying to solve the issue of getting access to the app with the badge of the University.
+
+
 # 3. EMPATHY MAPS
 [Max 2 points] You must deliver XY empathy maps. Remember that each empathy
 map should correspond to a different prospective user. You should answer each
