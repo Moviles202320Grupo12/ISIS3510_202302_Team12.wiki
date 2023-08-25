@@ -24,7 +24,8 @@ must use the template provided by the course.
 ![image](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/7888c4c6-8021-4e3e-88b5-8e28b6c7819d)
 
 ## FEATURE 2: EVACUATION ROUTES [Diego Gonzalez]
-![2](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/3de6b981-5bf6-449e-b632-6e3fefb77793)
+![EMPATHY MAP 2](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/3b6eb1e7-09d9-47c8-b4a2-aa549edd7f12)
+
 ## FEATURE 3: Functionality for Disabled [Jaime Alfonso]
 ![3](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/89108988/3b7939be-c8f2-4387-b4cc-99185c57e741)
 
