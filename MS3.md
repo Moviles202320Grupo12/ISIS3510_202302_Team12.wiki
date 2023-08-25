@@ -21,7 +21,7 @@ map should correspond to a different prospective user. You should answer each
 question from the template accordingly and relate it to the prospective users. You
 must use the template provided by the course.
 ## FEATURE 1: MAPS FOR NEWCOMERS [Diego Gonzalez]
-![image](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/7888c4c6-8021-4e3e-88b5-8e28b6c7819d)
+![EMPATHY MAP 1](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/c84791dd-5a5f-40ac-8bf9-30c36e01a0e1)
 
 ## FEATURE 2: EVACUATION ROUTES [Diego Gonzalez]
 ![EMPATHY MAP 2](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/3b6eb1e7-09d9-47c8-b4a2-aa549edd7f12)
