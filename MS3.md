@@ -79,6 +79,8 @@ Once we had agreed on the solution we felt most comfortable with, we started thi
 
 ## Feature 5: Lost properties  by [Mateo Gutiérrez](https://github.com/MateoG404)
 ![4](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/72769799/4de5e94e-e976-4481-ba4c-5b38303d8e63)
+
+## Feature 6: Guest Lecturer by [Juan Pablo Hidalgo](https://github.com/jp-hidalgo)
  
 
 # 4. Personas
