@@ -81,6 +81,9 @@ Once we had agreed on the solution we felt most comfortable with, we started thi
 ## 5. Personas
 ![Fifth Personas](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/89108988/f6190001-86d8-4f92-aea0-76e7269aeec9)
 
+## 6. Personas
+![6th Persona](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/e44349a4-9815-473b-a55e-a4a91fc127a2)
+
 
 # 5. Solution Explanation
 
