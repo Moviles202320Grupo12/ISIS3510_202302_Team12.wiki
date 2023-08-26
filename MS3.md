@@ -42,20 +42,20 @@ Once we had agreed on the solution we felt most comfortable with, we started thi
 
 # 3. Empathy Maps
 
-## FEATURE 1: Maps for newcomers by [Diego Alejandro Gonzalez](https://github.com/Diego-Alejandro-Gonzalez-Vargas)
+## Feature 1: Maps for newcomers by [Diego Alejandro Gonzalez](https://github.com/Diego-Alejandro-Gonzalez-Vargas)
 ![EMPATHY MAP 1](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/c84791dd-5a5f-40ac-8bf9-30c36e01a0e1)
 
-## FEATURE 2: Evacuation routes by [Diego Alejandro Gonzalez](https://github.com/Diego-Alejandro-Gonzalez-Vargas)
+## Feature 2: Evacuation routes by [Diego Alejandro Gonzalez](https://github.com/Diego-Alejandro-Gonzalez-Vargas)
 ![EMPATHY MAP 2](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/3b6eb1e7-09d9-47c8-b4a2-aa549edd7f12)
 
-## FEATURE 3: Functionality by Disabled [Jaime Alfonso](https://github.com/JaimeAlfonsoR)
+## Feature 3: Functionality by Disabled [Jaime Alfonso](https://github.com/JaimeAlfonsoR)
 ![3](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/89108988/3b7939be-c8f2-4387-b4cc-99185c57e741)
 
-## FEATURE 4:Events near me by [Josue Rivera](https://github.com/jmRiveral)
+## Feature 4:Events near me by [Josue Rivera](https://github.com/jmRiveral)
 ![emp map_2023-08-26_00-02-26](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/60269766/7f0d0947-6841-4366-8881-cd0e61e4ad02)
 
 
-## FEATURE 5: Lost properties  by [Mateo Gutiérrez](https://github.com/MateoG404)
+## Feature 5: Lost properties  by [Mateo Gutiérrez](https://github.com/MateoG404)
 ![4](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/72769799/4de5e94e-e976-4481-ba4c-5b38303d8e63)
  
 
