@@ -23,3 +23,7 @@ Here's our fantastic team 🤘
 [Sergio Ramiréz](https://github.com/saramirezv)
 
 [Jaime Alfonso](https://github.com/JaimeAlfonsoR)
+
+[Luis Plazas](https://github.com/lplazasp)
+
+[Josue Rivera](https://github.com/jmRiveral)
