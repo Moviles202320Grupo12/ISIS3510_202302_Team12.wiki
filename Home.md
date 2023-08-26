@@ -8,7 +8,7 @@ Table of contents:
 
 [Microsprint 3](https://chat.openai.com/c/link-to-microsprint-3)
 
-## Members
+## Members 🧑‍🤝‍🧑
 
 Here's our fantastic team 🤘
 
