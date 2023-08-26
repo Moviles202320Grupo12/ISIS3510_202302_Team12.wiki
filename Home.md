@@ -9,3 +9,17 @@ Table of contents:
 [Microsprint 3](https://chat.openai.com/c/link-to-microsprint-3)
 
 ## Members
+
+Here's our fantastic team 🤘
+
+[Mateo Gutiérrez](https://github.com/MateoG404)
+
+[Diego Alejandro Gonzalez](https://github.com/Diego-Alejandro-Gonzalez-Vargas)
+
+[Juan Pablo Hidalgo](https://github.com/jp-hidalgo)
+
+[Santiago Paeres](https://github.com/spaeres)
+
+[Sergio Ramiréz](https://github.com/saramirezv)
+
+[Jaime Alfonso](https://github.com/JaimeAlfonsoR)
