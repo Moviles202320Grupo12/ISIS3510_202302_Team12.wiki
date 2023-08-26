@@ -33,6 +33,18 @@ After some discussion, we dicesed the main four ideas. The four categories and t
 # 2. How we select an Idea?
 ----
 
+In the divergence stage, creativity was encouraged to flourish. All participants were incentivized to contribute any ideas that arose, whether from the pre-existing idea pool or conceived on the spot. Both ideas that were already on the padlet and novel ideas outside of it were welcome in this stage. The primary premise was unrestricted expansion: the broader and more varied the spectrum of ideas, the richer the foundation for the subsequent stage.  
+
+Every idea generated during the divergence phase was deemed valuable, regardless of its origin. The inclusion of ideas outside the padlet ensured that no potential concept would go unnoticed. This approach opened the door to the possibility of unexpected innovations and unique perspectives that could enrich the process. It is important to mention that any idea that was not in the padlet was inmediatly uploaded by one of us.
+
+![DIVERGENCIA](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/a3ec05ff-2d64-4e38-8546-03aaf21af0a4)
+
+After the divergence stage, the convergence phase followed. Here, the focus shifted from limitless expansion to strategic evaluation. Previously generated ideas underwent rigorous analysis based on key criteria: utility, innovation, and implementation challenge. Each idea was evaluated based on its potential to address real needs, its ability to stand out in a saturated market, and the obstacles posed by its development.
+
+This convergence process allowed for a gradual refinement of ideas, narrowing down the initial set to a few that stood out for their transformative potential. The rigor of the evaluation ensured that only the most promising ideas progressed to the next stage of the process. As a result, four ideas emerged as the chosen ones to undergo more detailed interviews, with the confidence that each one had the potential to become an innovative and successful mobile application.
+
+![CONVERGENCIA](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/7e978f88-3034-4516-b0f5-265a6f3db39c)
+
 For the decision process, we first discussed four ideas and chose which ones caught our attention the most. These ideas were food wasting insdide the University, an app that gathers all the restaurants and places to eat around the campus and rate them, carpooling between cities and places around the cities and lastly an app that helps the students to get to a building, kind of a waze. After setting the four ideas we start doing interviews to different kind of people making questions about the ideas that we had and gathering a lot of information that could help us making a decision. Then, we took a vote and decided to focus only on the problem about the maps around the University. We started proposing different solutions to this problem and we had chosen and contributed pros and cons for the solution. 
 
 The following screenshot shows the voting results.
