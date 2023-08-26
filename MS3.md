@@ -30,6 +30,13 @@ After some discussion, we dicesed the main four ideas. The four categories and t
 * **The darling:** University Gastronomic Offer App.
 * **The long shot:** Reduce Food Waste App.
 
+Also, we consider important to mention that we develop a second brainstorm process for the featurs we want for any app we build in order to keep the users usage, so we do this brainstorm in draw.io:
+![BRAINSTORM FEATURES](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/f37a3ab5-af4c-4c03-bcf9-39e4df0c9288)
+finally, we do a convergent process to filter them and get only a few, as we see:
+
+![FILTERED](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/123b55f8-2757-4342-9e32-41b2651a596d)
+
+
 # 2. How we select an Idea?
 ----
 
