@@ -37,45 +37,35 @@ The following screenshot shows the voting results.
 
 ![voting results](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/72769799/8ef685b5-68c6-42b9-a8f9-8d960bccfd97)
 
-
-
 Once we had agreed on the solution we felt most comfortable with, we started thinking about how we could use the different sensors in mobile phones. We quickly decided that using GPS would be great for people to get to his building where they have class. Then, we continued proposing other ideas, including sensors, until we came up with the idea of using NFC sensors. With this last sensor we are trying to solve the issue of getting access to the app with the badge of the University.
 
 
 # 3. Empathy Maps
-[Max 2 points] You must deliver XY empathy maps. Remember that each empathy
-map should correspond to a different prospective user. You should answer each
-question from the template accordingly and relate it to the prospective users. You
-must use the template provided by the course.
-## FEATURE 1: Maps for newcomers [Diego Gonzalez]
+
+## FEATURE 1: Maps for newcomers by [Diego Alejandro Gonzalez](https://github.com/Diego-Alejandro-Gonzalez-Vargas)
 ![EMPATHY MAP 1](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/c84791dd-5a5f-40ac-8bf9-30c36e01a0e1)
 
-## FEATURE 2: Evacuation routes by [Diego Gonzalez]
+## FEATURE 2: Evacuation routes by [Diego Alejandro Gonzalez](https://github.com/Diego-Alejandro-Gonzalez-Vargas)
 ![EMPATHY MAP 2](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/3b6eb1e7-09d9-47c8-b4a2-aa549edd7f12)
 
-## FEATURE 3: Functionality by Disabled [Jaime Alfonso]
+## FEATURE 3: Functionality by Disabled [Jaime Alfonso](https://github.com/JaimeAlfonsoR)
 ![3](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/89108988/3b7939be-c8f2-4387-b4cc-99185c57e741)
 
-## FEATURE 4:Events near me by [Josue Rivera]
+## FEATURE 4:Events near me by [Josue Rivera](https://github.com/jmRiveral)
 ![emp map_2023-08-26_00-02-26](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/60269766/7f0d0947-6841-4366-8881-cd0e61e4ad02)
 
 
-## FEATURE 5: Lost properties  by [Mateo Gutiérrez Melo]
+## FEATURE 5: Lost properties  by [Mateo Gutiérrez](https://github.com/MateoG404)
 ![4](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/72769799/4de5e94e-e976-4481-ba4c-5b38303d8e63)
  
 
-
-
 # 4. Personas
-[Max 3 points] You must identify YX personas following the guidelines explained
-in the C2 workshop. Describe each one of them. You must use the template
-provided by the course.
 
-## 1. Personas 
+## 1. Personas by [Diego Alejandro Gonzalez](https://github.com/Diego-Alejandro-Gonzalez-Vargas) 
 
 ![First Personas](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/9b2a981c-3254-48a9-923b-f25a8c1bbd80)
 
-## 2. Personas 
+## 2. Personas by [Mateo Gutiérrez](https://github.com/MateoG404)
 ![Second Personas](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/72769799/6090785b-cd6a-4035-87c0-c2b95c3387ce)
 
 
