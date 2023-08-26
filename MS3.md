@@ -75,9 +75,10 @@ provided by the course.
 
 ## 1. Personas 
 
-![image](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/9b2a981c-3254-48a9-923b-f25a8c1bbd80)
+![First Personas](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/9b2a981c-3254-48a9-923b-f25a8c1bbd80)
 
 ## 2. Personas 
+![Second Personas](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/72769799/6090785b-cd6a-4035-87c0-c2b95c3387ce)
 
 
 # 5. SOLUTION EXPLANATION
