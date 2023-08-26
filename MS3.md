@@ -82,6 +82,8 @@ Once we had agreed on the solution we felt most comfortable with, we started thi
 
 ## Feature 6: Guest Lecturer by [Juan Pablo Hidalgo](https://github.com/jp-hidalgo)
  
+![Untitled_2023-08-26_04-11-24](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/7654e2ef-5340-47f8-9691-a641ff58f88a)
+
 
 # 4. Personas
 ---
