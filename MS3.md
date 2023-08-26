@@ -1,10 +1,5 @@
 # 1. Explanation and process of brainstorming
 
-[Max 1 point] You must deliver a thorough explanation and evidence of your
-brainstorming process. You must describe your process and list the ideas derived
-from it. Include evidence (e.g., screenshots) of this task and apply the concepts
-taught in class
-
 The brainstorming process involved an exploration of ideas, discarding those that already had similar alternatives and didn't generate a higher value proposition, while embracing those that had no existing alternatives (making them innovative) or that complemented existing alternatives but with a value proposition that generated greater value.
 
 We used the Four Categories method,explained in class, that entails dividing ideas according to their relative abstractness, ranging from the most rational choice to the 'long shot'. 
