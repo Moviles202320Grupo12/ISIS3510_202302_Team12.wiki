@@ -1,4 +1,5 @@
-# 1. EXPLANATION AND PROCESS OF BRAINSTORMING
+# 1. Explanation and process of brainstorming
+
 [Max 1 point] You must deliver a thorough explanation and evidence of your
 brainstorming process. You must describe your process and list the ideas derived
 from it. Include evidence (e.g., screenshots) of this task and apply the concepts
@@ -33,7 +34,7 @@ After some discussion, we dicesed the main four ideas. The four categories and t
 * **The darling:** University Gastronomic Offer App.
 * **The long shot:** Reduce Food Waste App.
 
-# 2. HOW WE SELECT AN IDEA?
+# 2. How we select an Idea?
 [Max 1 points] You must explain the decision process based on what you have
 learned to select one idea (i.e., converge and divergence strategies). Include the
 process that you used to choose the idea for the semester. It must be clear that
@@ -44,15 +45,15 @@ For the decision process, we first discussed four ideas and chose which ones cau
 Once we had agreed on the solution we felt most comfortable with, we started thinking about how we could use the different sensors in mobile phones. We quickly decided that using GPS would be great for people to get to his building where they have class. Then, we continued proposing other ideas, including sensors, until we came up with the idea of using NFC sensors. With this last sensor we are trying to solve the issue of getting access to the app with the badge of the University.
 
 
-# 3. EMPATHY MAPS
+# 3. Empathy Maps
 [Max 2 points] You must deliver XY empathy maps. Remember that each empathy
 map should correspond to a different prospective user. You should answer each
 question from the template accordingly and relate it to the prospective users. You
 must use the template provided by the course.
-## FEATURE 1: MAPS FOR NEWCOMERS [Diego Gonzalez]
+## FEATURE 1: Maps for newcomers [Diego Gonzalez]
 ![EMPATHY MAP 1](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/c84791dd-5a5f-40ac-8bf9-30c36e01a0e1)
 
-## FEATURE 2: EVACUATION ROUTES by [Diego Gonzalez]
+## FEATURE 2: Evacuation routes by [Diego Gonzalez]
 ![EMPATHY MAP 2](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/3b6eb1e7-09d9-47c8-b4a2-aa549edd7f12)
 
 ## FEATURE 3: Functionality by Disabled [Jaime Alfonso]
@@ -62,13 +63,13 @@ must use the template provided by the course.
 ![emp map_2023-08-26_00-02-26](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/60269766/7f0d0947-6841-4366-8881-cd0e61e4ad02)
 
 
-## FEATURE 5: LOST PROPERTY by [Mateo Gutiérrez Melo]
+## FEATURE 5: Lost properties  by [Mateo Gutiérrez Melo]
 ![4](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/72769799/4de5e94e-e976-4481-ba4c-5b38303d8e63)
  
 
 
 
-# 4. PERSONAS
+# 4. Personas
 [Max 3 points] You must identify YX personas following the guidelines explained
 in the C2 workshop. Describe each one of them. You must use the template
 provided by the course.
