@@ -82,7 +82,7 @@ provided by the course.
 ![Second Personas](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/72769799/6090785b-cd6a-4035-87c0-c2b95c3387ce)
 
 
-# 5. SOLUTION EXPLANATION
+# 5. Solution Explanation
 
 This section includes a persona map that outlines the various users of the app.
 
