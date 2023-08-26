@@ -72,7 +72,7 @@ Once we had agreed on the solution we felt most comfortable with, we started thi
 ![Second Personas](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/72769799/6090785b-cd6a-4035-87c0-c2b95c3387ce)
 
 ## 3. Personas
-![Third Personas](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69768847/fded2cbd-aea8-40e8-8818-9f04eed16b91)
+![Third Personas](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69768847/412e78a5-0c21-4980-bf7d-c6706e86b783)
 
 # 5. Solution Explanation
 
@@ -80,4 +80,5 @@ This section includes a persona map that outlines the various users of the app.
 
 ![1](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/12767e39-1f2b-4948-823f-1af881afdc9d)
 ![2](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/97ffea42-cd79-426c-b28d-b9de591c6f2e)
+
 
