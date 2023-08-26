@@ -1,4 +1,5 @@
 # 1. Explanation and process of brainstorming
+----
 
 The brainstorming process involved an exploration of ideas, discarding those that already had similar alternatives and didn't generate a higher value proposition, while embracing those that had no existing alternatives (making them innovative) or that complemented existing alternatives but with a value proposition that generated greater value.
 
@@ -30,6 +31,7 @@ After some discussion, we dicesed the main four ideas. The four categories and t
 * **The long shot:** Reduce Food Waste App.
 
 # 2. How we select an Idea?
+----
 
 For the decision process, we first discussed four ideas and chose which ones caught our attention the most. These ideas were food wasting insdide the University, an app that gathers all the restaurants and places to eat around the campus and rate them, carpooling between cities and places around the cities and lastly an app that helps the students to get to a building, kind of a waze. After setting the four ideas we start doing interviews to different kind of people making questions about the ideas that we had and gathering a lot of information that could help us making a decision. Then, we took a vote and decided to focus only on the problem about the maps around the University. We started proposing different solutions to this problem and we had chosen and contributed pros and cons for the solution. 
 
@@ -41,6 +43,7 @@ Once we had agreed on the solution we felt most comfortable with, we started thi
 
 
 # 3. Empathy Maps
+---
 
 ## Feature 1: Maps for newcomers by [Diego Alejandro Gonzalez](https://github.com/Diego-Alejandro-Gonzalez-Vargas)
 ![EMPATHY MAP 1](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/c84791dd-5a5f-40ac-8bf9-30c36e01a0e1)
@@ -60,6 +63,7 @@ Once we had agreed on the solution we felt most comfortable with, we started thi
  
 
 # 4. Personas
+---
 
 ## 1. Personas
 ![First Personas](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/9b2a981c-3254-48a9-923b-f25a8c1bbd80)
