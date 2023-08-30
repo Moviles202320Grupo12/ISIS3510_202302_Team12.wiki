@@ -1,3 +1,12 @@
+# 1. [Max 0 points] You have to write two short descriptions, one for the problem selected and the other for the proposed solution. 
+# 2. [Max 1 points] You have to add 1 extra persona (It must be an analytics persona)for the problem. An analytic persona is different from a perspective user
+# 3. [Max 2 points] You have to include a Problems-Alternative-Solutions (PAS) diagram in your report. It must have at least YX PAS.
+## DIEGO GONZALEZ
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/e77a2e18-7016-487b-abd0-3750c2bf0145)
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/33c6c41a-1784-48e8-a41b-1b063e59ad67)
+
+# 4. [Max 3 points] You have to provide a Context Canvas for the selected problem
+# 5. [Max 3 points] You have to deliver 10 business questions. 
 type 1
 
 is the time between searching for a route and it being available more than the goal time (10 seconds)
@@ -11,3 +20,5 @@ are there hotspots for lost/found items in the campus
 are there specific route differences between semesters or faculties
 
 are there specific times of the day that make it harder to move
+
+# 6. [Max 1 points] You must provide a VD Map. It must display all the 10 business questions (previously defined). The data sources used must be obtainable through the designed solution or must be publicly available.
