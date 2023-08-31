@@ -44,7 +44,7 @@ Types: 3/4/*
 ### 4. How long does it take to the user to specify the destination spot?
 Types: 2/4/*
 
-### 5. Is the app able to differentiate between classrooms in the same floor?
+### 5. What is the average app usage time without being in a trip?
 Types: 1/2/*
 
 
