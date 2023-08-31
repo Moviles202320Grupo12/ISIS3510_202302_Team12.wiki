@@ -4,7 +4,7 @@
 As we know every semester new students come to the University to study their careers. Altohugh the University have a campus map this map its not interactive and its it to difficult to read to the people that needs it. In addition, this map doesn´t have the classrooms in each building making it difficult to reach not only the builidng but also the classroom. To finish in the community of students we don´t have an app or group that help us searching for a place to eat or finding a nice place to study. 
 
 ## Solution
-
+The solution that we as a group propose and intend to develop is making an app that can be accesible for all the people that will come to the campus, helping them to find their final point whether it´s a building, a clasroom, a place to eat, a place to study and many other options, the most easiest and fastest way posibble. To achieve this we are developing an app that provides the information about the campus and helps the user, with an interactive experience, to get to his destination.
 
 
 # 2. [Max 1 points] You have to add 1 extra persona (It must be an analytics persona)for the problem. An analytic persona is different from a perspective user
