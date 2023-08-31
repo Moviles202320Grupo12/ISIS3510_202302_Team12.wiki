@@ -19,6 +19,7 @@ The solution that we as a group propose and intend to develop is making an app t
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/89108988/e8307f33-3cd2-490e-ab46-51d03e200434)
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/89108988/1fc0d5d3-c4c7-4c05-93d1-df124df6a0ed)
 ## SERGIO RAMÍREZ
+![PASSR1](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60227151/c2670983-d4a2-4737-9717-ec53831c746c)
 
 ## SANTIAGO PAERES
 ![PAS - ESPACIOS](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69610038/71827475-eef3-41dc-a6e6-825d267bbe83)
