@@ -66,10 +66,5 @@ Types: 3/2/*
 Types: 2/3/*
 
 
-are there hotspots for lost/found items in the campus
-
-
-
-are there specific times of the day that make it harder to move
 
 # 6. [Max 1 points] You must provide a VD Map. It must display all the 10 business questions (previously defined). The data sources used must be obtainable through the designed solution or must be publicly available.
