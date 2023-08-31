@@ -8,7 +8,7 @@
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69768847/c4cca1b9-45d7-4ee2-aa4b-e747a5ed60d5)
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69768847/a59a3ee0-c41e-4853-a14e-b5bc6f548492)
 ## JAIME ALFONSO
-![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/89108988/3ffee246-c6bf-47d7-8f1c-8461318e389a)
+
 
 
 # 4. [Max 3 points] You have to provide a Context Canvas for the selected problem.
