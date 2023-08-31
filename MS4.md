@@ -1,9 +1,9 @@
 # 1. [Max 0 points] You have to write two short descriptions, one for the problem selected and the other for the proposed solution. 
 
-Problem
+## Problem
+As we know every semester new students come to the University to study their careers. Altohugh the University have a campus map this map its not interactive and its it to difficult to read to the people that needs it. In addition, this map doesn´t have the classrooms in each building making it difficult to reach not only the builidng but also the classroom. To finish in the community of students we don´t have an app or group that help us searching for a place to eat or finding a nice place to study. 
 
-
-Solution
+## Solution
 
 
 
