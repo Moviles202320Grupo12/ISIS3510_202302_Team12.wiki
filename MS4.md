@@ -35,7 +35,7 @@ The reason this question is type 1 , is because the search time is directly rela
 ### 2. What are the favorite features of the users?
 
 Types: 3/2/*
-The reasoning of its typing is that the question asks about the features that are most liked by users, these directly question the experience the user is having with the app and at the same time now that we know the most liked features be can use the result as an analysis to see why are they so liked and in what should development can focus on.
+The reasoning of its typing is that the question asks about the features that are most liked by users, these directly question the experience the user is having with the app and at the same time now that we know the most liked features it's possible to use the result as an analysis to see why are they so liked and in what should development can focus on.
 
 
 ### 3. What kind of events are the most selected by users?
