@@ -4,6 +4,8 @@
 ## DIEGO GONZALEZ
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/e77a2e18-7016-487b-abd0-3750c2bf0145)
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/33c6c41a-1784-48e8-a41b-1b063e59ad67)
+## LUIS PLAZAS
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69768847/104d8983-0ef3-4f81-97e6-07f2fd39186b)
 
 # 4. [Max 3 points] You have to provide a Context Canvas for the selected problem
 # 5. [Max 3 points] You have to deliver 10 business questions. 
