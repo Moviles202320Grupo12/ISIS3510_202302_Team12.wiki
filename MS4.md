@@ -17,17 +17,50 @@
 ![CONTEXT CANVAS](https://dsm04pap001files.storage.live.com/y4mAZkzX15cIevr5FIqBrWYRJs0HD80mJj7XZLND9PK8vin_DZZGqVHqENzYsMbn0RMWaFMIUNpLnsWHw9mKV_9Endt1udiv7J0wWExF1xEqMPkkdZikgRXLQ7qSwTlO3eplJhVo6yW2NliZplfiJiar6rRM2jasbIZZMA0RftW3EJxBuZeR4_DGuw1ph5QdZqC8JXqHCd6MoKfS2inzixy46xWQbSQ_TysTfZDVngOx68?encodeFailures=1&width=4564&height=3344)
 
 # 5. [Max 3 points] You have to deliver 10 business questions. 
-type 1
 
-is the time between searching for a route and it being available more than the goal time (10 seconds)
+### 1. Is the time between searching for a route and it being available more than the goal time (10 seconds)?
 
-type 2
+Types: 1
 
-is the app able to differentiate between classrooms in the same floor
+### 2. What are the favorite features of the users?
+
+Types: 3/2/*
+
+### 3. What kind of events are the most selected by users?
+
+Types: 3/4/*
+
+### 4. How long does it take to the user to specify the destination spot?
+Types: 2/4/*
+
+### 5. Is the app able to differentiate between classrooms in the same floor?
+Types: 1/2/*
+
+
+### 6. Are there specific route differences between semesters or faculties?
+
+Types: 4/2/3/*
+
+### 7. Are there hotspots for lost/found items in the campus?
+
+Types: 4
+
+### 8. How many coupons are claimed by users?
+
+Types: 3
+
+### 9. How many users interacts with the app during of right after an earthquake?
+
+Types: 3/2/*
+
+### 10. Which is the most used way to log in?
+
+Types: 2/3/*
+
 
 are there hotspots for lost/found items in the campus
 
-are there specific route differences between semesters or faculties
+
 
 are there specific times of the day that make it harder to move
 
