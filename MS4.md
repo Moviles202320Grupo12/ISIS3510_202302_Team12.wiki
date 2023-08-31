@@ -1,4 +1,12 @@
 # 1. [Max 0 points] You have to write two short descriptions, one for the problem selected and the other for the proposed solution. 
+
+Problem
+
+
+Solution
+
+
+
 # 2. [Max 1 points] You have to add 1 extra persona (It must be an analytics persona)for the problem. An analytic persona is different from a perspective user
 # 3. [Max 2 points] You have to include a Problems-Alternative-Solutions (PAS) diagram in your report. It must have at least 16 PAS.
 ## DIEGO GONZALEZ
