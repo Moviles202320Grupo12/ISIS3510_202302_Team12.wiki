@@ -10,7 +10,7 @@
 
 # 4. [Max 3 points] You have to provide a Context Canvas for the selected problem.
 
-![CONTEXT CANVAS](https://app.gemoo.com/share/image-annotation/555910810352070656?codeId=Mp1ekRgGnyW0q&origin=imageurlgenerator)
+![CONTEXT CANVAS](https://1drv.ms/i/s!AhnXo_Qm4mllaoecs23YHWRSS2Q?e=3Vu7Pa)
 
 # 5. [Max 3 points] You have to deliver 10 business questions. 
 type 1
