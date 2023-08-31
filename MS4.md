@@ -74,4 +74,4 @@ Types: 2/3/*
 
 # 6. [Max 1 points] You must provide a VD Map. It must display all the 10 business questions (previously defined). The data sources used must be obtainable through the designed solution or must be publicly available.
 
-![VPMAP](https://dsm04pap001files.storage.live.com/y4moCanLUrQxjhac4awNpIYq1AulUDek_a1M_fYXRJZXscvhMt5sn_Kvq_S1nW-nDuD39ymDtBqKYMyI3m8Sk0T0V6EFNafi0SrSj9kkZDqN-hxfIV_7gXEDp6bVgbF21kOwQIyuyXcmWqQ5hOs22LqSfEX0NnZ6LaPzWXjvfK5jQQ3_t7aFrHkQ-L2-arvkJV4GvwEjnM7vv1-TNdwQkT6P4Ko_KfEZek2j2RECFPiOFw?encodeFailures=1&width=1245&height=836)
+![VPMAP](https://dsm04pap001files.storage.live.com/y4mpu8v14aXM8j_Xc49RV7vc0vvt92gu1B8Cto7pqg8wPLb1_NGljs6viLCU_W5A4vdNo1N-1hRhUWAl9Eltg0uLopGHdIs_dytTuNcgl7klp08LnylqfNkYTwrNTMVgW975UYycLwtUMF5qxzes1At0VjBqChecSDM3TCbWAgJb9PKqd-omxWynpLzii9RYtA4tr-xsNNldnOiRBZjn_ftnA0-HN_5qFlRutcmbQDn-T4?encodeFailures=1&width=1245&height=836)
