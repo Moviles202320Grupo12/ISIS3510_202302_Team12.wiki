@@ -10,7 +10,7 @@
 
 # 4. [Max 3 points] You have to provide a Context Canvas for the selected problem.
 
-![CONTEXT CANVAS](https://1drv.ms/i/s!AhnXo_Qm4mllaoecs23YHWRSS2Q?e=3Vu7Pa)
+![CONTEXT CANVAS](https://dsm04pap001files.storage.live.com/y4mAZkzX15cIevr5FIqBrWYRJs0HD80mJj7XZLND9PK8vin_DZZGqVHqENzYsMbn0RMWaFMIUNpLnsWHw9mKV_9Endt1udiv7J0wWExF1xEqMPkkdZikgRXLQ7qSwTlO3eplJhVo6yW2NliZplfiJiar6rRM2jasbIZZMA0RftW3EJxBuZeR4_DGuw1ph5QdZqC8JXqHCd6MoKfS2inzixy46xWQbSQ_TysTfZDVngOx68?encodeFailures=1&width=4564&height=3344)
 
 # 5. [Max 3 points] You have to deliver 10 business questions. 
 type 1
