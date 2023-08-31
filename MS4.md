@@ -18,6 +18,7 @@ The solution that we as a group propose and intend to develop is making an app t
 ## JAIME ALFONSO
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/89108988/e8307f33-3cd2-490e-ab46-51d03e200434)
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/89108988/1fc0d5d3-c4c7-4c05-93d1-df124df6a0ed)
+## SERGIO RAMÍREZ
 
 
 # 4. [Max 3 points] You have to provide a Context Canvas for the selected problem.
