@@ -29,10 +29,13 @@ The solution that we as a group propose and intend to develop is making an app t
 ### 1. Is the time between searching for a route and it being available more than the goal time (10 seconds)?
 
 Types: 1
+The reason this question is type 1 , is because the search time is directly related to the performance, the stability , and the sensors(GPS) of the device. This question is of extreme importance because the function of searching a route is one of the main characteristics and points of the proposed app.
+
 
 ### 2. What are the favorite features of the users?
 
 Types: 3/2/*
+
 
 ### 3. What kind of events are the most selected by users?
 
