@@ -1,6 +1,6 @@
 # 1. [Max 0 points] You have to write two short descriptions, one for the problem selected and the other for the proposed solution. 
 # 2. [Max 1 points] You have to add 1 extra persona (It must be an analytics persona)for the problem. An analytic persona is different from a perspective user
-# 3. [Max 2 points] You have to include a Problems-Alternative-Solutions (PAS) diagram in your report. It must have at least YX PAS.
+# 3. [Max 2 points] You have to include a Problems-Alternative-Solutions (PAS) diagram in your report. It must have at least 16 PAS.
 ## DIEGO GONZALEZ
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/e77a2e18-7016-487b-abd0-3750c2bf0145)
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/33c6c41a-1784-48e8-a41b-1b063e59ad67)
