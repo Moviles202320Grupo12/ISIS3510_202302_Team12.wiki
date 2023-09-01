@@ -23,7 +23,7 @@ The solution that we as a group propose and intend to develop is making an app t
 ![PAS2 drawio](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60227151/8c97bf66-37bb-4a6d-82ce-9e1e43d15801)
 ## SANTIAGO PAERES
 ![PAS - ESPACIOS](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69610038/71827475-eef3-41dc-a6e6-825d267bbe83)
-![PAS - REALIDAD AUMENTADA](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69610038/bf2dd42d-a23d-4d10-835a-517a6441f0b5)
+![PAS - REALIDAD AUMENTADA](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69610038/8e60c42b-c167-4b92-a5fb-8fdbf72c1e8c)
 ## JOSUE RIVERA
 ![PAS-STEPS](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/3f08321a-e47f-4841-87f8-4568f5870b9a)
 
