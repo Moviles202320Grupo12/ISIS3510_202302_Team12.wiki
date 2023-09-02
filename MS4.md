@@ -31,7 +31,8 @@ The solution that we as a group propose and intend to develop is making an app t
 ![PAS-STEPS](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/3f08321a-e47f-4841-87f8-4568f5870b9a)
 ![pas-found lost object](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/a4c633df-4778-47b9-a87c-42c81f42cf30)
 ## Juan Pablo Hidalgo
-![PAS drawio](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/abf72432-3f67-4bc8-a0ed-71bcc35ae963)
+![PAS drawio(1)](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/90370edb-4f87-42d8-914d-fae852985fcd)
+
 
 # 4. [Max 3 points] You have to provide a Context Canvas for the selected problem.
 
