@@ -29,6 +29,7 @@ The solution that we as a group propose and intend to develop is making an app t
 ![PAS - REALIDAD AUMENTADA](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69610038/7a9277c7-6c5d-41d9-bf0b-63f73c43e3d1)
 ## JOSUE RIVERA
 ![PAS-STEPS](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/3f08321a-e47f-4841-87f8-4568f5870b9a)
+![pas-found lost object](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/a4c633df-4778-47b9-a87c-42c81f42cf30)
 
 
 # 4. [Max 3 points] You have to provide a Context Canvas for the selected problem.
