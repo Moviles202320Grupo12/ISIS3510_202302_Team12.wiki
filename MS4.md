@@ -32,9 +32,7 @@ The solution that we as a group propose and intend to develop is making an app t
 ![pas-found lost object](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/a4c633df-4778-47b9-a87c-42c81f42cf30)
 ## Juan Pablo Hidalgo
 ![PAS drawio(1)](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/90370edb-4f87-42d8-914d-fae852985fcd)
-![PAS2 drawio](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/c7e23ba2-ce42-4fa1-990f-4618d74922e3)
-
-
+![PAS drawio(2)](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/985a416d-c0df-45e4-bc3c-81cf597ee692)
 
 # 4. [Max 3 points] You have to provide a Context Canvas for the selected problem.
 
