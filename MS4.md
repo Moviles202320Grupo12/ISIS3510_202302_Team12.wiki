@@ -31,7 +31,7 @@ The solution that we as a group propose and intend to develop is making an app t
 ![PAS-STEPS](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/3f08321a-e47f-4841-87f8-4568f5870b9a)
 ![pas-found lost object](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/a4c633df-4778-47b9-a87c-42c81f42cf30)
 ## Juan Pablo Hidalgo
-![PAS drawio(1)](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/90370edb-4f87-42d8-914d-fae852985fcd
+![PAS drawio(1)](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/90370edb-4f87-42d8-914d-fae852985fcd)
 ![PAS2 drawio](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/c7e23ba2-ce42-4fa1-990f-4618d74922e3)
 
 
