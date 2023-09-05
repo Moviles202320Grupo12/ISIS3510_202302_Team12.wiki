@@ -95,6 +95,10 @@ Context canvas template: Routes Search --- <Given that I am a newcomer in the Lo
 ### FS 2: Publish Lost Property
 Context canvas template: Publish Lost Property --- <Given that I found something that is not mine, I need to publish it in the app, so I can find the owner quickly>(Pressing the "+" button)
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/c59d31bb-8f9a-4c60-aabb-d01f5cfd2877)
+##JAIME ALFONSO
+### FS 3: Evacuation Routes Search
+Context canvas template: Evacuation Routes Search --- <>(Typing on the keyboard)
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/89108988/5d43f9c5-63a1-46b7-b247-40b6d4d94215)
 
 
 # 11. Quality Scenarios
@@ -107,6 +111,7 @@ system reaction).
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/8d280bed-173f-4332-8daa-31da53cb121e)
 ### QS 2: Internet during the login
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/c6c7d516-1c77-4442-985b-b25e017097a8)
+
 
 
 
