@@ -98,8 +98,12 @@ Context canvas template: Publish Lost Property --- <Given that I found something
 
 ## JAIME ALFONSO
 ### FS 3: Evacuation Routes Search
-Context canvas template: Evacuation Routes Search --- <>(Typing on the keyboard)
+Context canvas template: Evacuation Routes Search --- <Given that an earthquake happens, I need a route to get to a specific meeting point, without having anything so I can arrive quickly there>(Typing on the keyboard)
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/89108988/5d43f9c5-63a1-46b7-b247-40b6d4d94215)
+### FS 4: Evacuation Routes Search
+Context canvas template: Rating places --- <Given that I visit a specific place in Los Andes University, I want to rate the location, so that other can see my opinion about been there>(Typing on the keyboard)
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/89108988/087e6b13-0a80-4c86-a374-cced3c2fa5bd)
+
 
 
 # 11. Quality Scenarios
