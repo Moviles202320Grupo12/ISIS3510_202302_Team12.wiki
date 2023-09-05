@@ -7,6 +7,7 @@ Table of contents:
 [Microsprint 2](https://chat.openai.com/c/link-to-microsprint-2)
 
 [Microsprint 3](https://chat.openai.com/c/link-to-microsprint-3)
+[Microsprint 4](lkcmslkmcsdc)
 
 ## Members 🧑‍🤝‍🧑
 
