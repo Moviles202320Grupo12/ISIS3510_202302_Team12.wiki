@@ -43,10 +43,10 @@ scenarios are described using the book’s framework (user action, system
 response, and execution context).
 ## DIEGO GONZALEZ
 ### FS 1: Routes Search
-Context canvas template: <Routes Search> --- <Given that I am a newcomer in the Los Andes University, I need a route to arrive to a specific classroom, so I can take my class on time>(Typing on the keyboard)
+Context canvas template: Routes Search --- <Given that I am a newcomer in the Los Andes University, I need a route to arrive to a specific classroom, so I can take my class on time>(Typing on the keyboard)
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/47accf1a-7ec4-4ce9-9b38-fd7faeb21f82)
 ### FS 2: Publish Lost Property
-Context canvas template: <Publish Lost Property> --- <Given that I found something that is not mine, I need to publish it in the app, so I can find the owner quickly>(Pressing the "+" button)
+Context canvas template: Publish Lost Property --- <Given that I found something that is not mine, I need to publish it in the app, so I can find the owner quickly>(Pressing the "+" button)
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/c59d31bb-8f9a-4c60-aabb-d01f5cfd2877)
 
 
