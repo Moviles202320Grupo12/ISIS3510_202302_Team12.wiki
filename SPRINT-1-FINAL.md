@@ -37,6 +37,30 @@ canvas must include all the content specified on the MS3-O1 template.
 [Max 5 points] Describe XZ personas for your problem. (This is evaluated
 in the Wiki) Each persona description should include at least the following: You must use
 the template provided by the course.
+## Prospective Personas
+# 4. Personas
+---
+
+## 1. Personas
+![First Personas](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/9b2a981c-3254-48a9-923b-f25a8c1bbd80)
+
+## 2. Personas 
+![Second Personas](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/72769799/6090785b-cd6a-4035-87c0-c2b95c3387ce)
+
+## 3. Personas
+![Third Personas](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69768847/412e78a5-0c21-4980-bf7d-c6706e86b783)
+
+## 4. Personas
+![fourth persona](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/78937b87-fd0f-44b8-b105-7ccacf6416ce)
+
+
+## 5. Personas
+![Fifth Personas](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/89108988/f6190001-86d8-4f92-aea0-76e7269aeec9)
+
+## 6. Personas
+![6th Persona](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/e44349a4-9815-473b-a55e-a4a91fc127a2)
+
+## Analytics Persona
 
 # 5. Empathy Maps
 [Max 5 points] Describe XY empathy maps for your problem. You must
