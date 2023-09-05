@@ -38,8 +38,6 @@ canvas must include all the content specified on the MS3-O1 template.
 in the Wiki) Each persona description should include at least the following: You must use
 the template provided by the course.
 ## Prospective Personas
-# 4. Personas
----
 
 ## 1. Personas
 ![First Personas](https://github.com/Moviles202320Grupo12/MovilesGrupo12/assets/82412798/9b2a981c-3254-48a9-923b-f25a8c1bbd80)
