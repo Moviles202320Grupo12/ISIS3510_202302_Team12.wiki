@@ -9,6 +9,7 @@ evaluated in the Wiki)
 # 3. Context Canvas
 [Max 5 points] Provide a Context Canvas for your solution. The context
 canvas must include all the content specified on the MS3-O1 template.
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/03bac18d-7a2a-4439-88f6-e7971c5ed91c)
 
 # 4. Personas
 [Max 5 points] Describe XZ personas for your problem. (This is evaluated
