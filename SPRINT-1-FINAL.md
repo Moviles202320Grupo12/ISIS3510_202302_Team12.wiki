@@ -72,6 +72,8 @@ Wiki).
 [Max 10 points] Provide a total of 14 business questions using the following
 restrictions
 ## a. At least 2 type 1 questions
+### 1. Is the time between searching for a route and it being available more than the goal time (10 seconds)?
+
 ## b. At least 4 type 2 questions
 ## c. At least 4 type 3 questions
 ## d. At least 2 type 4 questions
