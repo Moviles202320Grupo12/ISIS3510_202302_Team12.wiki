@@ -5,6 +5,28 @@ revenue model and the value proposal of the proposed solution
 # 2. PAS
 [Max 5 points] Describe your problem with the YX PAS structure. (This is
 evaluated in the Wiki)
+## DIEGO GONZALEZ
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/e77a2e18-7016-487b-abd0-3750c2bf0145)
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/33c6c41a-1784-48e8-a41b-1b063e59ad67)
+## LUIS PLAZAS
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69768847/c4cca1b9-45d7-4ee2-aa4b-e747a5ed60d5)
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69768847/a59a3ee0-c41e-4853-a14e-b5bc6f548492)
+## JAIME ALFONSO
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/89108988/e8307f33-3cd2-490e-ab46-51d03e200434)
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/89108988/1fc0d5d3-c4c7-4c05-93d1-df124df6a0ed)
+## SERGIO RAMÍREZ
+![PAS](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60227151/c395e5c7-6dac-43ef-bdb0-b18601b88b25)
+![PAS2 drawio](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60227151/8c97bf66-37bb-4a6d-82ce-9e1e43d15801)
+## SANTIAGO PAERES
+![PAS - ESPACIOS](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69610038/71827475-eef3-41dc-a6e6-825d267bbe83)
+![PAS - REALIDAD AUMENTADA](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69610038/7a9277c7-6c5d-41d9-bf0b-63f73c43e3d1)
+## JOSUE RIVERA
+![PAS-STEPS](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/3f08321a-e47f-4841-87f8-4568f5870b9a)
+![pas-found lost object](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/a4c633df-4778-47b9-a87c-42c81f42cf30)
+## Juan Pablo Hidalgo
+![PAS drawio(1)](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/90370edb-4f87-42d8-914d-fae852985fcd)
+![PAS drawio(2)](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/985a416d-c0df-45e4-bc3c-81cf597ee692)
+
 
 # 3. Context Canvas
 [Max 5 points] Provide a Context Canvas for your solution. The context
