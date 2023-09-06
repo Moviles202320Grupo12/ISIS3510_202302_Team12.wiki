@@ -123,7 +123,9 @@ Context canvas template: Evacuation Routes Search --- <Given that an earthquake 
 Context canvas template: Rating places --- <Given that I visit a specific place in Los Andes University, I want to rate the location, so that others can see my opinion about being there>(Typing on the keyboard)
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/89108988/087e6b13-0a80-4c86-a374-cced3c2fa5bd)
 
-
+## Josue Rivera
+### FS 5: Events Feed
+### FS 6: Find Lost Property
 
 # 11. Quality Scenarios
 [Max 5 points] Provide QS quality scenarios for your solution. These
