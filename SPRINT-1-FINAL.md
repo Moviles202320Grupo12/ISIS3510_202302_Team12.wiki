@@ -88,10 +88,13 @@ restrictions
 ## d. At least 2 type 4 questions
 ### 1. Are there specific route differences between semesters or faculties?
 ### 2. Are there hot spots for lost/found items on the campus?
+### 3. Which are the most visited places in the university?
+### 4. Which are the favorite places for Uniandes students?
 
 ## e. At least 2 type 5 questions
-### 1. Which are the most visited places in the university?
-### 2. Which are the favorite places for Uniandes students?
+### 1. What is the average app usage time?
+### 2. Do the users actually visit the restaurants where they have coupons?
+### 3. What is the distribution of people asking for lost items vs people publishing found objects?
 
 # 8. VD Map
 [Max 10 points] Provide a VD Map for your solution. The VD Map must
