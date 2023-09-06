@@ -116,6 +116,10 @@ system reaction).
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/8d280bed-173f-4332-8daa-31da53cb121e)
 ### QS 2: Internet during the login
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/c6c7d516-1c77-4442-985b-b25e017097a8)
+## JAIME ALFONSO
+### QS 3: Blind People
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/89108988/8bc3f84f-2826-4fd1-8693-5c70ab50e602)
+
 
 
 
