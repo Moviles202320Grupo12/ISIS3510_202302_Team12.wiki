@@ -121,8 +121,10 @@ system reaction).
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/89108988/8bc3f84f-2826-4fd1-8693-5c70ab50e602)
 ### QS 4: Foreigns
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/89108988/57e2fef1-f16b-43eb-be8e-0b5bbe025aeb)
-
-
+## SERGIO RAMÍREZ
+### QS 5: Download of the app
+![templateFunctional1](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60227151/0ef5fbe1-10ee-4757-b3e4-a10de2678c82)
+### QS 6: 
 
 
 
