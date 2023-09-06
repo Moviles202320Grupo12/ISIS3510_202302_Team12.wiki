@@ -6,8 +6,8 @@ Table of contents:
 
 [Microsprint 2](https://chat.openai.com/c/link-to-microsprint-2)
 
-[Microsprint 3](https://chat.openai.com/c/link-to-microsprint-3)
-[Microsprint 4](lkcmslkmcsdc)
+[Microsprint 3](https://chat.openai.com/c/link-to-microsprint-3)  
+[Microsprint 4](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/wiki/MS4)
 
 ## Members 🧑‍🤝‍🧑
 
