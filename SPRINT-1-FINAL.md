@@ -77,7 +77,7 @@ restrictions
 ### 1. How long does it take for the user to specify the destination spot?
 ### 2. Which is the most used way to log in?
 ### 3. What are the favorite features of the users?
-### 4. How many times does the user have to change the final location after typing it on the app
+### 4. How many times does the user have to change the final location after typing it on the app ?
 
 ## c. At least 4 type 3 questions
 ### 1. How many users interact with the app during or right after an earthquake?
@@ -90,6 +90,8 @@ restrictions
 ### 2. Are there hot spots for lost/found items on the campus?
 
 ## e. At least 2 type 5 questions
+### 1. Which are the most visited places in the university?
+### 2. Which are the favorite places for Uniandes students?
 
 # 8. VD Map
 [Max 10 points] Provide a VD Map for your solution. The VD Map must
