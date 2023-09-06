@@ -124,8 +124,11 @@ Context canvas template: Rating places --- <Given that I visit a specific place 
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/89108988/087e6b13-0a80-4c86-a374-cced3c2fa5bd)
 
 ## Josue Rivera
-### FS 5: Events Feed
+### FS 5: Event notification
+context canvas template: Events Feed --- <Given that I am at the university , i wish to be notified about events that are happening near me.>(Pressing the "+" button)
+
 ### FS 6: Find Lost Property
+context canvas template: Lost Property --- <Given that I lost an object i can create a post in the app with details of the object that im looking to recover.>(Pressing the "+" button)
 
 # 11. Quality Scenarios
 [Max 5 points] Provide QS quality scenarios for your solution. These
