@@ -25,7 +25,7 @@ evaluated in the Wiki)
 ![pas-found lost object](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/a4c633df-4778-47b9-a87c-42c81f42cf30)
 ## Juan Pablo Hidalgo
 ![PAS drawio(1)](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/90370edb-4f87-42d8-914d-fae852985fcd)
-![PAS drawio(2)](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/985a416d-c0df-45e4-bc3c-81cf597ee692)
+![PAS draw(2)](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/985a416d-c0df-45e4-bc3c-81cf597ee692)
 
 
 # 3. Context Canvas
@@ -74,15 +74,20 @@ restrictions
 ### 2. What is the operating system of the devices on which the application is installed?
 
 ## b. At least 4 type 2 questions
-### 1. How long does it take to the user to specify the destination spot?
-### 
+### 1. How long does it take for the user to specify the destination spot?
+### 2. Which is the most used way to log in?
+### 3. What are the favorite features of the users?
+### 4. How many times does the user have to change the final location after typing it on the app
+
 ## c. At least 4 type 3 questions
-### 1. What are the favorite features of the users?
+### 1. How many users interact with the app during or right after an earthquake?
 ### 2. What kind of events are the most selected by users?
-### 3. What is the average app usage time without being in a trip?
+### 3. What is the average app usage time without being on a trip?
+### 4. How many coupons are claimed by users?
 
 ## d. At least 2 type 4 questions
 ### 1. Are there specific route differences between semesters or faculties?
+### 2. Are there hot spots for lost/found items on the campus?
 
 ## e. At least 2 type 5 questions
 
@@ -99,7 +104,7 @@ scenarios are described using the book’s framework (user action, system
 response, and execution context).
 ## DIEGO GONZALEZ
 ### FS 1: Routes Search
-Context canvas template: Routes Search --- <Given that I am a newcomer in the Los Andes University, I need a route to arrive to a specific classroom, so I can take my class on time>(Typing on the keyboard)
+Context canvas template: Routes Search --- <Given that I am a newcomer at Los Andes University, I need a route to arrive at a specific classroom, so I can take my class on time>(Typing on the keyboard)
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/47accf1a-7ec4-4ce9-9b38-fd7faeb21f82)
 ### FS 2: Publish Lost Property
 Context canvas template: Publish Lost Property --- <Given that I found something that is not mine, I need to publish it in the app, so I can find the owner quickly>(Pressing the "+" button)
@@ -110,7 +115,7 @@ Context canvas template: Publish Lost Property --- <Given that I found something
 Context canvas template: Evacuation Routes Search --- <Given that an earthquake happens, I need a route to get to a specific meeting point, without having anything so I can arrive quickly there>(Typing on the keyboard)
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/89108988/5d43f9c5-63a1-46b7-b247-40b6d4d94215)
 ### FS 4: Rating places
-Context canvas template: Rating places --- <Given that I visit a specific place in Los Andes University, I want to rate the location, so that other can see my opinion about been there>(Typing on the keyboard)
+Context canvas template: Rating places --- <Given that I visit a specific place in Los Andes University, I want to rate the location, so that others can see my opinion about being there>(Typing on the keyboard)
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/89108988/087e6b13-0a80-4c86-a374-cced3c2fa5bd)
 
 
