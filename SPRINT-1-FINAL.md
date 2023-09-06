@@ -71,10 +71,19 @@ Wiki).
 restrictions
 ## a. At least 2 type 1 questions
 ### 1. Is the time between searching for a route and it being available more than the goal time (10 seconds)?
+### 2. What is the operating system of the devices on which the application is installed?
 
 ## b. At least 4 type 2 questions
+### 1. How long does it take to the user to specify the destination spot?
+### 
 ## c. At least 4 type 3 questions
+### 1. What are the favorite features of the users?
+### 2. What kind of events are the most selected by users?
+### 3. What is the average app usage time without being in a trip?
+
 ## d. At least 2 type 4 questions
+### 1. Are there specific route differences between semesters or faculties?
+
 ## e. At least 2 type 5 questions
 
 # 8. VD Map
