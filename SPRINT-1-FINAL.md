@@ -124,7 +124,9 @@ system reaction).
 ## SERGIO RAMÍREZ
 ### QS 5: New user on the app
 ![QualityTemplate drawio](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60227151/a2d929c4-00f7-4a1c-ab42-56bf64e55651)
-### QS 6: 
+### QS 6: User forgot password
+![QualityTemplate](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60227151/94b0e1e9-2a2f-40fa-9ff3-7e18a4e677b1)
+
 
 
 
