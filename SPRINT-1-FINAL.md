@@ -83,7 +83,7 @@ restrictions
 
 ## c. At least 4 type 3 questions
 ### 1. How many users interact with the app during or right after an earthquake?
-### 2. What kind of events are the most selected by users?
+### 2. How many users go to events advertised by the app in a month?
 ### 3. What is the average app usage time without being on a trip?
 ### 4. How many coupons are claimed by users?
 
@@ -95,7 +95,7 @@ restrictions
 
 ## e. At least 2 type 5 questions
 ### 1. What is the average app usage time?
-### 2. How many users go to events advertised by the app in a month?
+### 2. What kind of events are the most selected by users?
 ### 3. What is the distribution of people asking for lost items vs. people publishing found objects?
 
 # 8. VD Map
