@@ -79,7 +79,7 @@ restrictions
 ### 3. What are the favorite features of the users?
 ### 4. How much time does it take to register in the app?
 ### 5. How much time does it take to publish something?
-### 4. How many times does the user have to change the final location after typing it on the app?
+### 6. How many times does the user have to change the final location after typing it on the app?
 
 ## c. At least 4 type 3 questions
 ### 1. How many users interact with the app during or right after an earthquake?
