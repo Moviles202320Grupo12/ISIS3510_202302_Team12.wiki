@@ -133,10 +133,12 @@ context canvas template: Lost Property --- <Given that I lost an object i can cr
 ## LUIS PLAZAS
 ### FS 7: Check Walking points
 Context canvas template: Walking points --- <Given that I am  at Los Andes University, I need to see how many walking points do I have>(Browsing the menu)
+
 ![fs1](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69768847/cef96795-0769-499f-8557-979e68dc4d4c)
 
 ### FS 8: Check coupons
 Context canvas template: Publish Lost Property --- <Given that I have certain walking points, I need to see what coupons can I reedem>(Pressing the "Coupons" button)
+
 ![fs2](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69768847/f10279ad-660d-406d-8d92-c54325af5166)
 
 # 11. Quality Scenarios
