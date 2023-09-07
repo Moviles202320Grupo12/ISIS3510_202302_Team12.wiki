@@ -103,7 +103,9 @@ restrictions
 display all 14 business questions, and the data sources used on it must be
 obtainable through the designed solution or be publicly available. This task
 will also be graded considering the quality of the provided business
-questions 
+questions  
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/3b3a5c7d-50ec-4188-b1ae-0c23f76aaa4d)
+
 
 # 10. Functional Escenarios
 [Max 5 points] Provide FS functional scenarios for your solution. These
