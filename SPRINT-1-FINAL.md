@@ -150,6 +150,7 @@ Context canvas template: Ratings --- <Given that I'm at a certain point or locat
 ### FS 10: See the recommendations about a restaurant
 Context canvas template: Restaurants recommendations --- <Given that I'm at the University and i want some food i want to know the recommendations and revies of any restaurant nearby> (Touch a specific restaurant)
 
+![templateFunctional_2 drawio](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60227151/554a3ddc-6c42-4c24-a00f-239150f25706)
 
 # 11. Quality Scenarios
 [Max 5 points] Provide QS quality scenarios for your solution. These
