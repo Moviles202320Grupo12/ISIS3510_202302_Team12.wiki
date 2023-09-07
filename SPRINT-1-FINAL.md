@@ -142,8 +142,11 @@ Context canvas template: Publish Lost Property --- <Given that I have certain wa
 ![fs2](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69768847/f10279ad-660d-406d-8d92-c54325af5166)
 
 ## SERGIO RAMÍREZ
-### FS 7: Rate a place or a location in the University 
+### FS 9: Rate a place or a location in the University 
 Context canvas template: Ratings --- <Given that I'm at a certain point or location in the University i want to rate this place to other people to know what i think about the place> (Tap and rate the place with the stars)
+
+### FS 10: See the recommendations about a restaurant
+Context canvas template: Restaurants recommendations --- <Given that I'm at the University and i want some food i want to know the recommendations and revies of any restaurant nearby> (Touch a specific restaurant)
 
 
 # 11. Quality Scenarios
