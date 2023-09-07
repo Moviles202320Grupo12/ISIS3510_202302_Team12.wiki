@@ -1,6 +1,11 @@
 # 1. Problem Description
 [Max 5 points] Describe the selected problem, the proposed solution, its
 revenue model and the value proposal of the proposed solution
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/4db68d0f-5e78-443e-84a4-80cf3ab80ed4)
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/f1bc2cbe-0b91-43c7-987d-7900262a25a9)
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/d596d9f5-9b72-41e2-a0c5-11fd530291d4)
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/82412798/9ecddac0-c03b-47a2-9dc5-cdac51f8fe54)
+
 
 # 2. PAS
 [Max 5 points] Describe your problem with the YX PAS structure. (This is
