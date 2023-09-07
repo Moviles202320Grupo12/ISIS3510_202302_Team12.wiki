@@ -77,7 +77,9 @@ restrictions
 ### 1. How long does it take for the user to specify the destination spot?
 ### 2. Which is the most used way to log in?
 ### 3. What are the favorite features of the users?
-### 4. How many times does the user have to change the final location after typing it on the app ?
+### 4. How much time does it take to register in the app?
+### 5. How much time does it take to publish something?
+### 4. How many times does the user have to change the final location after typing it on the app?
 
 ## c. At least 4 type 3 questions
 ### 1. How many users interact with the app during or right after an earthquake?
@@ -94,7 +96,7 @@ restrictions
 ## e. At least 2 type 5 questions
 ### 1. What is the average app usage time?
 ### 2. How many users go to events advertised by the app in a month?
-### 3. What is the distribution of people asking for lost items vs people publishing found objects?
+### 3. What is the distribution of people asking for lost items vs. people publishing found objects?
 
 # 8. VD Map
 [Max 10 points] Provide a VD Map for your solution. The VD Map must
@@ -125,14 +127,14 @@ Context canvas template: Rating places --- <Given that I visit a specific place 
 
 ## Josue Rivera
 ### FS 5: Event notification
-context canvas template: Events Feed --- <Given that I am at the university , i wish to be notified about events that are happening near me.>(Pressing the "+" button)
+Context canvas template: Events Feed --- <Given that I am at the university, i wish to be notified about events that are happening near me.>(Pressing the "+" button)
 
 ### FS 6: Find Lost Property
-context canvas template: Lost Property --- <Given that I lost an object i can create a post in the app with details of the object that im looking to recover.>(Pressing the "+" button)
+Context canvas template: Lost Property --- <Given that I lost an object I can create a post in the app with details of the object that I'm looking to recover.>(Pressing the "+" button)
 
 ## LUIS PLAZAS
 ### FS 7: Check Walking points
-Context canvas template: Walking points --- <Given that I am  at Los Andes University, I need to see how many walking points do I have>(Browsing the menu)
+Context canvas template: Walking points --- <Given that I am  at Los Andes University, I need to see how many walking points I have>(Browsing the menu)
 
 ![fs1](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69768847/cef96795-0769-499f-8557-979e68dc4d4c)
 
@@ -143,12 +145,12 @@ Context canvas template: Publish Lost Property --- <Given that I have certain wa
 
 ## SERGIO RAMÍREZ
 ### FS 9: Rate a place or a location in the University 
-Context canvas template: Ratings --- <Given that I'm at a certain point or location in the University i want to rate this place to other people to know what i think about the place> (Tap and rate the place with the stars)
+Context canvas template: Ratings --- <Given that I'm at a certain point or location in the University I want to rate this place to other people to know what I think about the place> (Tap and rate the place with the stars)
 
 ![templateFunctional_1 drawio](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60227151/2669dacb-152c-44a4-8cc2-500214e35ce7)
 
 ### FS 10: See the recommendations about a restaurant
-Context canvas template: Restaurants recommendations --- <Given that I'm at the University and i want some food i want to know the recommendations and revies of any restaurant nearby> (Touch a specific restaurant)
+Context canvas template: Restaurants recommendations --- <Given that I'm at the University and I want some food I want to know the recommendations and reviews of any restaurant nearby> (Touch a specific restaurant)
 
 ![templateFunctional_2 drawio](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60227151/554a3ddc-6c42-4c24-a00f-239150f25706)
 
@@ -173,9 +175,9 @@ system reaction).
 ### QS 6: User forgot password
 ![QualityTemplate](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60227151/94b0e1e9-2a2f-40fa-9ff3-7e18a4e677b1)
 ## LUIS PLAZAS
-### QS 7: App needs to be updated
+### QS 7: The app needs to be updated
 ![qs1](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69768847/32fce4f6-8fe0-410f-ac13-d0327913a8cf)
-### QS 8: App stops working
+### QS 8: The app stops working
 ![qs2](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69768847/62364917-c6ba-409f-8cb6-c15245274d31)
 
 
