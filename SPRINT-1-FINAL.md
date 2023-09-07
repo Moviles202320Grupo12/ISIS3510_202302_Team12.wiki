@@ -153,8 +153,8 @@ system reaction).
 ## LUIS PLAZAS
 ### QS 7: App needs to be updated
 ![qs1](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69768847/32fce4f6-8fe0-410f-ac13-d0327913a8cf)
-### QS 6: User forgot password
-![QualityTemplate](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60227151/94b0e1e9-2a2f-40fa-9ff3-7e18a4e677b1)
+### QS 8: App stops working
+![qs2](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69768847/62364917-c6ba-409f-8cb6-c15245274d31)
 
 
 
