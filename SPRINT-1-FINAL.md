@@ -65,6 +65,7 @@ the template provided by the course.
 
 ## Analytics Persona
 
+![PERSONA](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69610038/b6abb16c-0a52-4cd8-8a74-edcd639f604c)
 # 5. Empathy Maps
 [Max 5 points] Describe XY empathy maps for your problem. You must
 include an answer for the Thinks, Sees, Feels, and Does sections relating
