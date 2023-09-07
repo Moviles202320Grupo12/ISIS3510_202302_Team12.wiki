@@ -93,7 +93,7 @@ restrictions
 
 ## e. At least 2 type 5 questions
 ### 1. What is the average app usage time?
-### 2. Do the users actually visit the restaurants where they have coupons?
+### 2. How many users go to events advertised by the app in a month?
 ### 3. What is the distribution of people asking for lost items vs people publishing found objects?
 
 # 8. VD Map
