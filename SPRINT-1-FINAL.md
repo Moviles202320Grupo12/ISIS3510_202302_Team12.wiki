@@ -280,7 +280,7 @@ system reaction).
 - 1 empathy map
 - 2 Functional Scenarios
 - 2 Quality Scenarios
-- Helped with the general orthography mistakes
+- Helped with the general spelling mistakes
 
 ### Jaime Alfonso
 
