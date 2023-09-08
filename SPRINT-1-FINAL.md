@@ -276,7 +276,7 @@ system reaction).
 
 - 1 Persona
 - 2 PAS
-- the justification of the bussiness questions
+- the justification of the business questions
 - 1 empathy map
 - 2 Functional Scenarios
 - 2 Quality Scenarios
@@ -292,10 +292,10 @@ system reaction).
 
 ### Sergio Ramírez
 
-
 - 2 PAS
 - 2 Functional Scenarios
 - 2 Quality Scenarios
+- Initial writing of the description of the problem and solution
 
 
 
