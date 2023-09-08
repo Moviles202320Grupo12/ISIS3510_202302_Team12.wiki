@@ -160,6 +160,8 @@ Context canvas template: Events Feed --- <Given that I am at the university, i w
 
 ### FS 6: Find Lost Property
 Context canvas template: Lost Property --- <Given that I lost an object I can create a post in the app with details of the object that I'm looking to recover.>(Pressing the "+" button)
+![imagen](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/45e8d22c-5794-4cfc-b2a3-56ffea2d9e95)
+
 
 ## LUIS PLAZAS
 ### FS 7: Check Walking points
