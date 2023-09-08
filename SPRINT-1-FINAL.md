@@ -228,5 +228,20 @@ system reaction).
 
 ![QualityTemplate](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69610038/a0e7163c-6594-4bf5-bb5b-63cca872841d)
 
+# Contribution to the team:
+
+### DIEGO GONZALEZ
+- Graphs for Solution, Problem, value proposition & revenue model
+- 2 PAS
+- Context Canvas
+- 1 prospective persona
+- 2 empathy maps
+- Add business questions
+- VD MAP
+- 2 Functional Scenarios
+- 2 Quality Scenarios
+
+
+
 
 
