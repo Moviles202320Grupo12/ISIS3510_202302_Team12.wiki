@@ -189,6 +189,7 @@ Context canvas template: Restaurants recommendations --- <Given that I'm at the 
 ![templateFunctional_2 drawio](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60227151/554a3ddc-6c42-4c24-a00f-239150f25706)
 
 
+## SANTIAGO PAERES
 ### FS 11: 
 Context canvas template:Routes Search: Given that I am a student in the Los Andes Universiy, I need a route to arrive to a specific classroom as quick as possible, even though my phone's battery is low» (Typing on the keyboard)
 
