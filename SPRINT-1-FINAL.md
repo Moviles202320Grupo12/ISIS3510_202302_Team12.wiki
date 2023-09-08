@@ -191,7 +191,10 @@ Context canvas template: Restaurants recommendations --- <Given that I'm at the 
 
 ## SANTIAGO PAERES
 ### FS 11: 
-Context canvas template:Routes Search: Given that I am a student in the Los Andes Universiy, I need a route to arrive to a specific classroom as quick as possible, even though my phone's battery is low» (Typing on the keyboard)
+Context canvas template: Evacuation Routes Search --- <Given that an emergency occurs and that I'm currently using the navigation feature, I need to know the closest evacuation route>
+
+![templateFunctional-2](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69610038/a8cd49b4-920e-4c68-8ac2-1ca4547912ab)
+
 
 # 11. Quality Scenarios
 [Max 5 points] Provide QS quality scenarios for your solution. These
