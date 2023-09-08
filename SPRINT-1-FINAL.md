@@ -214,6 +214,12 @@ system reaction).
 ### QS 8: The app stops working
 ![qs2](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69768847/62364917-c6ba-409f-8cb6-c15245274d31)
 
+## Josue Rivera
+### QS 9: The app needs generates an error
+
+### QS 10: Wheel chair users
+
+
 
 
 
