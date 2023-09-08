@@ -215,7 +215,7 @@ system reaction).
 ![qs2](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69768847/62364917-c6ba-409f-8cb6-c15245274d31)
 
 ## Josue Rivera
-### QS 9: The app needs generates an error
+### QS 9: The sensors stop working
 ![qt9](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/83ada7ef-6647-4dd1-b47e-8402e1bf40cd)
 
 ### QS 10: Wheel chair users
