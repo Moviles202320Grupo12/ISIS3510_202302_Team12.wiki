@@ -190,7 +190,7 @@ Context canvas template: Restaurants recommendations --- <Given that I'm at the 
 
 
 ## SANTIAGO PAERES
-### FS 11: 
+### FS 11: Route change due to emergency
 Context canvas template: Evacuation Routes Search --- <Given that an emergency occurs and that I'm currently using the app's navigation feature, I need to know the closest evacuation route> (Push notification)
 
 ![templateFunctional-2](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69610038/a8cd49b4-920e-4c68-8ac2-1ca4547912ab)
