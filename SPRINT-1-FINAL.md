@@ -251,6 +251,13 @@ system reaction).
 - 2 Quality Scenarios
 
 
+### SANTIAGO PAERES
+- 1 Journey Map
+- 1 Analytical Persona
+- 2 PAS
+- Explanation of brainstorming process
+- 2 Functional Scenarios
+- 2 Quality Scenarios
 
 
 
