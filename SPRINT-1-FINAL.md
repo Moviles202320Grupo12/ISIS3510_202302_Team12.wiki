@@ -228,6 +228,10 @@ system reaction).
 
 ![QualityTemplate](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69610038/a0e7163c-6594-4bf5-bb5b-63cca872841d)
 
+# Ethics component video evidence
+
+[uploaded video](https://youtu.be/IVXvVZUu6ps)
+
 # Contribution to the team:
 
 ### DIEGO GONZALEZ
@@ -240,6 +244,8 @@ system reaction).
 - VD MAP
 - 2 Functional Scenarios
 - 2 Quality Scenarios
+
+
 
 
 
