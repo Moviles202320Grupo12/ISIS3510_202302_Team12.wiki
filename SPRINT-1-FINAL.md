@@ -222,6 +222,11 @@ system reaction).
 
 ![qt10](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/462dae87-edb8-4bb2-99a9-e73ee69531c1)
 
+## Santiago Paeres
+
+### QS 11:Sudden event on campus
+
+![QualityTemplate](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69610038/a0e7163c-6594-4bf5-bb5b-63cca872841d)
 
 
 
