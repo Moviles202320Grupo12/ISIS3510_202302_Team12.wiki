@@ -156,7 +156,9 @@ Context canvas template: Rating places --- <Given that I visit a specific place 
 
 ## Josue Rivera
 ### FS 5: Event notification
-Context canvas template: Events Feed --- <Given that I am at the university, i wish to be notified about events that are happening near me.>(Pressing the "+" button)
+Context canvas template: Events Feed --- <Given that I am at the university, i wish to be notified about events that are happening near me.>(the app has permissions )
+![imagen](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/ad664065-0172-4b73-b6c4-172cd1021714)
+
 
 ### FS 6: Find Lost Property
 Context canvas template: Lost Property --- <Given that I lost an object I can create a post in the app with details of the object that I'm looking to recover.>(Pressing the "+" button)
