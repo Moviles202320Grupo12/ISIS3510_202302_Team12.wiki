@@ -228,6 +228,11 @@ system reaction).
 
 ![QualityTemplate](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69610038/a0e7163c-6594-4bf5-bb5b-63cca872841d)
 
+
+### QS 12: Memory Management 
+
+![QualityTemplate 2](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69610038/4e050df3-06ac-42e0-99e4-d361186ab613)
+
 # Ethics component video evidence
 
 [uploaded video](https://youtu.be/IVXvVZUu6ps)
