@@ -290,6 +290,12 @@ system reaction).
 - 2 Functional Scenarios
 - 2 Quality Scenarios
 
+### Sergio Ramírez
+
+
+- 2 PAS
+- 2 Functional Scenarios
+- 2 Quality Scenarios
 
 
 
