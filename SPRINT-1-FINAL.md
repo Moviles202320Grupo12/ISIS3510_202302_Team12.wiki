@@ -216,10 +216,11 @@ system reaction).
 
 ## Josue Rivera
 ### QS 9: The app needs generates an error
+![qt9](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/83ada7ef-6647-4dd1-b47e-8402e1bf40cd)
 
 ### QS 10: Wheel chair users
 
-![imagen](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/462dae87-edb8-4bb2-99a9-e73ee69531c1)
+![qt10](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/462dae87-edb8-4bb2-99a9-e73ee69531c1)
 
 
 
