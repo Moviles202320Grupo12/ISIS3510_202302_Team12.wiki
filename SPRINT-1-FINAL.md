@@ -267,7 +267,15 @@ system reaction).
 - 2 Functional Scenarios
 - 2 Quality Scenarios
 
+### Josue Rivera
 
+- 1 Persona
+- 2 PAS
+- the justification of the bussiness questions
+- 1 empathy map
+- 2 Functional Scenarios
+- 2 Quality Scenarios
+- Helped with the general orthography mistakes
 
 
 
