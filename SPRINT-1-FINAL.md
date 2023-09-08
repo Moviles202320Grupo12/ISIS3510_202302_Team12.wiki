@@ -219,6 +219,7 @@ system reaction).
 
 ### QS 10: Wheel chair users
 
+![imagen](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/60269766/462dae87-edb8-4bb2-99a9-e73ee69531c1)
 
 
 
