@@ -282,5 +282,14 @@ system reaction).
 - 2 Quality Scenarios
 - Helped with the general orthography mistakes
 
+### Jaime Alfonso
+
+- 1 Prospective Persona
+- 2 PAS
+- 1 Empathy Map
+- 2 Functional Scenarios
+- 2 Quality Scenarios
+
+
 
 
