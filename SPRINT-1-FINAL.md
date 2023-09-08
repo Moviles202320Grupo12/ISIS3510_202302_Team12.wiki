@@ -196,7 +196,7 @@ Context canvas template: Evacuation Routes Search --- <Given that an emergency o
 ![templateFunctional-2](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69610038/a8cd49b4-920e-4c68-8ac2-1ca4547912ab)
 
 ### FS 12: Filter ratings
-Context canvas template: <Given that I'm a student using the campus navigation app, I want to be able to filter and view the best or worst-rated places on campus, so I can make informed decisions about where to study, eat, or spend my time based on the community's feedback> (Using the filter options)
+Context canvas template: Ratings --- <Given that I'm a student using the campus navigation app, I want to be able to filter and view the best or worst-rated places on campus, so I can make informed decisions about where to study, eat, or spend my time based on the community's feedback> (Using the filter options)
 ![templateFunctional 2-2](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69610038/26a299d2-a0e1-45bc-8e1b-2c1a894596e0)
 
 
