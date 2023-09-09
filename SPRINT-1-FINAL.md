@@ -276,7 +276,7 @@ system reaction).
 
 ## Mateo Gutierrez Melo
 
-### QS 15 : Restaurants recommendations
+### QS 15 : GPS doesn't work
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/72769799/3e1bd91e-ea9e-4ca3-8535-1a2bf378950c)
 
 
