@@ -359,3 +359,17 @@ system reaction).
 - 2 Functional Scenarios
 - 2 Quality Scenarios
 
+### Commits 
+This table displays the number of commits made by each person
+| Commits | User                          |
+| ------- | -----------------------------|
+| 71      | Diego-Alejandro-Gonzalez-Vargas |
+| 54      | Mateo Gutierrez Melo          |
+| 43      | Santiago Paeres               |
+| 26      | saramirezv                    |
+| 22      | JaimeAlfonsoR                 |
+| 21      | jmRiveral                     |
+| 19      | jp-hidalgo                    |
+| 10      | lplazasp                      |
+ 
+
