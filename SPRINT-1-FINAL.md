@@ -340,7 +340,13 @@ system reaction).
 - 1 Empathy map
 - 2 Functional Scenarios
 - 2 Quality Scenarios
-- editing on the ethics video
+- Editing on the ethics video
 
+## Mateo Gutierrez Melo
+
+- 1 Empathy Map
+- 2 Functional Scenarios
+- 2 Quality Scenarios
+- 1 Prospective Personas
 
 
