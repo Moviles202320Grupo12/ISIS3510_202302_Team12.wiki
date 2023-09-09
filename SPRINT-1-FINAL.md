@@ -246,6 +246,15 @@ system reaction).
 
 ![QualityTemplate 2](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/69610038/4e050df3-06ac-42e0-99e4-d361186ab613)
 
+## Juan Pablo Hidalgo
+
+### QS 13: New Route
+![QualityTemplate drawio](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/297d6e07-822f-4bfa-ba6f-02a0e30151cd)
+
+### QS 14: New event while pathing between two points
+![QualityTemplate drawio(1)](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/09ab0acc-4dd9-42f0-83a5-23e63f88b8ac)
+
+
 # Ethics component video evidence
 
 [uploaded video](https://youtu.be/IVXvVZUu6ps)
