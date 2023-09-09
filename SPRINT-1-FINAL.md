@@ -297,5 +297,13 @@ system reaction).
 - 2 Quality Scenarios
 - Initial writing of the description of the problem and solution
 
+## Juan Pablo Hidalgo
+- 2 Pas
+- 1 Prospective persona
+- 1 Empathy map
+- 2 Functional Scenarios
+- 2 Quality Scenarios
+- editing on the ethics video
+
 
 
