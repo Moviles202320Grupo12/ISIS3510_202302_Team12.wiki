@@ -216,6 +216,9 @@ Context canvas template: Services --- <Given that a team is spread out in the un
 Context canvas template: Find Lost Property --- <Given I'm a student at the University and I lost some things and I found those things in the section of "lost things" in the app. I select the thing and contact the person to retrieve the things>
 ![Screenshot from 2023-09-08 21-59-20](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/72769799/918d8588-6474-4067-9aa5-7e998c1740c0)
 
+### FS 16 : Restaurants Recommendations with special deals
+Context canvas template: Restaurant Recommendations --- <Given I am a university student, I am looking to discover restaurants in close proximity that offer special deals or discounts.>
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/72769799/6d8a551b-3631-445d-b523-7eb85b14821a)
 
 
 # 11. Quality Scenarios
