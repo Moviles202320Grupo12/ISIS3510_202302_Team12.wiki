@@ -274,6 +274,11 @@ system reaction).
 ### QS 14: New event while pathing between two points
 ![QualityTemplate drawio(1)](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/09ab0acc-4dd9-42f0-83a5-23e63f88b8ac)
 
+## Mateo Gutierrez Melo
+
+### QS 15 : Restaurants recommendations
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/72769799/3e1bd91e-ea9e-4ca3-8535-1a2bf378950c)
+
 
 # Ethics component video evidence
 
