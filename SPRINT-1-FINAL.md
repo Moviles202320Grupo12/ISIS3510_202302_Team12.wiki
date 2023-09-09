@@ -206,7 +206,7 @@ Context canvas template: Ratings --- <Given that I'm a student using the campus 
 Context canvas template: Services --- <Given that I'm a student or faculty member using the app, I should be able to create detours to eat something while routing between two points, so I can eat given the limited time between classes> (Using the filter option to find food sources) 
 ![templateFunctional drawio(1)](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/c88739ac-bc84-4150-9655-e9dc33dc5b9b)
 
-### FS 14: 
+### FS 14: Services
 Context canvas template: Services --- <Given that a team is spread out in the university campus, there should be an option to find a place that is optimal for the most users, so they can arrive on time and be efficient with their work> (Using average distance and time needed)
 ![templateFunctional drawio(2)](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/36314124/83a22140-2cc0-4a95-8a0a-635d654ea899)
 
