@@ -279,6 +279,9 @@ system reaction).
 ### QS 15 : GPS doesn't work
 ![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/72769799/3e1bd91e-ea9e-4ca3-8535-1a2bf378950c)
 
+### QS 16: User Data Security
+
+![image](https://github.com/Moviles202320Grupo12/ISIS3510_202302_Team12/assets/72769799/497a6af1-4a0a-4305-8fbd-196ce79e4ca4)
 
 # Ethics component video evidence
 
