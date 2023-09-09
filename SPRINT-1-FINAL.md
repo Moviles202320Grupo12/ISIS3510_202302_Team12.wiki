@@ -348,5 +348,8 @@ system reaction).
 - 2 Functional Scenarios
 - 2 Quality Scenarios
 - 1 Prospective Personas
+- Creation and edition backlog task
+- Improve the format of the wiki (Introduction, MS2, MS3 & M4)
+- Get information and statics about the git repository (Flutter)
 
 
