@@ -352,4 +352,10 @@ system reaction).
 - Improve the format of the wiki (Introduction, MS2, MS3 & M4)
 - Get information and statics about the git repository (Flutter)
 
+## Luis Felipe Plazas
+- 2 Pas
+- 1 Prospective persona
+- Help with the creation of Bussiness questions
+- 2 Functional Scenarios
+- 2 Quality Scenarios
 
