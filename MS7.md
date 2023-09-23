@@ -8,7 +8,7 @@ deliverable, and you score all the points, then you deliver the same value propo
 
 # 2. [Max 20 points] At this point you have define all the important aspects of UI/UX (e.g., (i) colour palette and its rationale; (ii) Fonts; (iii) choosen icons; (iv) UI prototype; (v) navigational patterns.). Now you have to fully apply these aspects and concepts into your prototype. You have to implement and show us these aspects in 2*X views. X is the number of members of your group.
 
-##VIEWS FOR THE FLUTTER TEAM
+## VIEWS FOR THE FLUTTER TEAM
 TO ACCESS THEM, YOU MIGHT HAVE TO ACCESS TO THE DIFFERENT BRANCHES, WHERE EACH PERSON DEVELOPS ITS VIEWS  
 ### DIEGO GONZALEZ VIEWS - LOGIN/REGISTER/LAND PAGE
 https://github.com/Moviles202320Grupo12/Unimaps_Flutter
